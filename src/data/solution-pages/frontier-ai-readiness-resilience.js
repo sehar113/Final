@@ -1,0 +1,125 @@
+// /solutions/frontier-ai-readiness-resilience
+export default {
+  slug: 'frontier-ai-readiness-resilience',
+  navLabel: 'Frontier AI Readiness & Resilience',
+  quoteLabel: 'defence against AI-powered attacks',
+  metaTitle: 'Defend Against AI-Powered Cyberattacks: A Plan | AbSol',
+  metaDescription: 'How to defend against AI-powered attacks: shrink your exposure, patch faster, use strong identity, detect early and recover quickly. A practical resilience plan.',
+  keywords: ['AI-powered cyberattacks', 'defend against AI attacks', 'frontier AI resilience', 'AI phishing defence', 'cyber resilience plan', 'NCSC frontier AI'],
+  eyebrow: 'Solutions · Defend with AI',
+  title: 'AI-powered attacks:',
+  titleAccent: 'build defences that hold',
+  lead: 'You do not need a secret weapon. You need strong basics that work at a higher speed.',
+  intro: 'This solution brings together five defences that matter most when attackers use capable AI: less exposure, faster fixes, stronger identity, earlier detection and tested recovery.',
+  hero: {
+    kind: 'layers', title: 'Five layers of resilience', alt: 'Five layers of defence, from smaller exposure to tested recovery',
+    items: [{ t: 'Smaller exposure', note: 'Less to find', s: 'ok' }, { t: 'Faster fixes', note: 'Hours for public systems', s: 'high' }, { t: 'Strong identity', note: 'Passkeys and MFA', s: 'ok' }, { t: 'Early detection', note: 'Day and night', s: 'ok' }, { t: 'Tested recovery', note: 'Clean backups', s: 'ok' }],
+  },
+  what: {
+    title: 'What has *really changed?*',
+    paragraphs: [
+      'Attackers use AI to write convincing messages in any language, to study targets and to produce code. The newest models can also find weaknesses and combine them into a route through a network. Tests described by the UK’s National Cyber Security Centre in December 2026 showed a model breaking into a simulated hardened network by linking many small steps.',
+      'The same agency was clear that familiar advice still works. Organisations with little exposure, quick patching, strong sign-in and tested backups are far harder to hurt, whoever or whatever is attacking.',
+    ],
+    points: [
+      { title: 'More convincing', desc: 'Messages and voices that sound right, in Arabic too.' },
+      { title: 'Faster', desc: 'Less time between a public flaw and an attack.' },
+      { title: 'Persistent', desc: 'Automated tools try again without getting tired.' },
+      { title: 'Available', desc: 'Capable tools reach attackers with less skill.' },
+    ],
+  },
+  why: {
+    title: 'Where older plans *fall short*',
+    sub: 'Three assumptions that no longer hold.',
+    items: [
+      { title: '“We will notice bad grammar”', desc: 'Phishing is now well written and personal. Staff need a checking process, not only a sharp eye.' },
+      { title: '“We patch once a month”', desc: 'For systems on the internet, a month is a long time. Urgent fixes need their own fast route.' },
+      { title: '“Nobody would target us”', desc: 'Automation makes every organisation worth a try. Attackers can look for an open door first and choose the victim later.' },
+    ],
+  },
+  features: {
+    title: 'A plan for *stronger resilience*',
+    sub: 'Each layer reduces the load on the next one.',
+    items: [
+      {
+        title: 'Shrink what attackers can see',
+        desc: 'Take services off the internet when they do not need to be there. Put the rest behind strong sign-in, name an owner for each one and check the list every week.',
+        points: ['Continuous search for exposed systems', 'Remote access behind identity checks', 'Old and unsupported systems removed or separated'],
+        link: { label: 'About exposure management', href: '/platform/exposure-management' },
+        visual: { kind: 'radar', title: 'Seen from the internet', items: [{ t: 'Old test server', s: 'high' }, { t: 'Admin page of a firewall', s: 'high' }, { t: 'Legacy VPN', s: 'med' }, { t: 'Main website', s: 'ok' }, { t: 'Email gateway', s: 'ok' }] },
+      },
+      {
+        title: 'Fix urgent issues in hours',
+        desc: 'Create a fast lane for public-facing systems and actively exploited flaws. Approvals, tests and rollback steps are agreed beforehand, so the team can act the same day.',
+        points: ['Alerts matched to your own inventory', 'Automatic updates where they are safe', 'Temporary blocks until the patch is ready'],
+        link: { label: 'About IT automation', href: '/platform/it-automation' },
+        visual: { kind: 'timeline', title: 'Fast lane in action', items: [{ time: '08:10', t: 'Exploited flaw announced', s: 'high' }, { time: '08:40', t: 'Two affected systems found', s: 'med' }, { time: '09:30', t: 'Access limited to the VPN', s: 'ok' }, { time: '13:00', t: 'Patch tested', s: 'ok' }, { time: '15:20', t: 'Patched and verified', s: 'ok' }] },
+      },
+      {
+        title: 'Make stolen passwords useless',
+        desc: 'Use passkeys or security keys for administrators and remote access, and MFA everywhere else. Add a call-back rule for payments and password resets, because a voice or video can be faked.',
+        points: ['Phishing-resistant sign-in', 'Separate administrator accounts and devices', 'A second channel to confirm unusual requests'],
+        link: { label: 'About identity and access management', href: '/cybersecurity-services/identity-access-management' },
+        visual: { kind: 'chat', title: 'A call that sounded real', items: [{ who: '“Finance director”', t: 'I am boarding now. Please send the supplier payment before four.' }, { who: 'Accountant', me: true, t: 'I will call you back on the office number to confirm, as our rule says.' }], result: [{ t: 'Call-back rule used', s: 'ok' }, { t: 'Fraud avoided', s: 'ok' }] },
+      },
+      {
+        title: 'Detect early and recover fast',
+        desc: 'Use automation on your side as well. Raptor Eye connects events across devices, identity, network and cloud, and playbooks contain the clear cases. Separate, tested backups make sure that a bad day stays a bad day and does not become a bad month.',
+        points: ['24/7 monitoring by analysts', 'Automatic isolation for agreed cases', 'Regular restore tests and exercises'],
+        link: { label: 'About SOC management', href: '/soc-management' },
+        visual: { kind: 'flow', title: 'Signals become action', left: ['Laptop', 'Login', 'Cloud', 'Network'], center: 'Raptor Eye', does: ['Connect', 'Confirm'], right: ['Isolate', 'Reset', 'Restore'], hot: 'Isolate' },
+      },
+    ],
+  },
+  steps: {
+    title: 'Your first *90 days*',
+    items: [
+      { title: 'Week 1', desc: 'List internet-facing systems and administrator accounts.' },
+      { title: 'Week 2 to 4', desc: 'Remove what is not needed and protect remote access.' },
+      { title: 'Month 2', desc: 'Set up the fast lane for patches and test a restore.' },
+      { title: 'Month 3', desc: 'Close monitoring gaps and run an exercise.' },
+      { title: 'After that', desc: 'Review every quarter and test again.' },
+    ],
+  },
+  useCases: {
+    title: 'What this solution *prepares you for*',
+    items: [
+      { title: 'Perfectly written phishing', desc: 'Personal messages based on public information.' },
+      { title: 'Cloned voices and video', desc: 'Urgent requests that appear to come from a manager.' },
+      { title: 'Rapid use of new flaws', desc: 'Attacks that begin soon after a public notice.' },
+      { title: 'Mass password attempts', desc: 'Tools that adapt when they are blocked.' },
+      { title: 'Malware that changes shape', desc: 'Code that looks different on every device.' },
+      { title: 'Attacks on small suppliers', desc: 'A route into the larger companies they serve.' },
+    ],
+  },
+  compare: {
+    title: 'Ordinary defence *vs resilient defence*',
+    cols: ['', 'Yesterday', 'Resilient'],
+    rows: [
+      ['Exposure', 'Checked once a year', 'Checked continuously'],
+      ['Urgent patches', 'Next monthly window', 'Same day for public systems'],
+      ['Sign-in', 'Password and SMS code', 'Passkeys for critical access'],
+      ['Phishing', 'Rely on staff to spot it', 'Technical checks and a call-back rule'],
+      ['Monitoring', 'Office hours', 'Day and night'],
+      ['Backups', 'Exist', 'Separate and tested'],
+    ],
+  },
+  delivery: {
+    title: 'Start with *the assessment*',
+    text: 'If you are not sure which layer is weakest, the readiness service gives you the answer and a plan.',
+    items: [
+      { type: 'Service', title: 'Frontier AI Readiness and Resilience Service', desc: 'The hands-on assessment that goes with this solution.', href: '/services/frontier-ai-readiness-resilience' },
+      { type: 'Raptor Eye', title: 'Detection and response platform', desc: 'Correlation, playbooks and patching in one place.', href: '/services/raptor-eye' },
+      { type: 'Service', title: 'Security awareness and training', desc: 'Practise with realistic phishing and voice fraud examples.', href: '/cybersecurity-services/security-awareness-training' },
+      { type: 'Service', title: 'Incident response', desc: 'Help when something gets through.', href: '/services/incident-response' },
+    ],
+  },
+  faqs: [
+    { q: 'What is an AI-powered cyberattack?', a: 'It is an attack in which AI helps with one or more steps, such as writing messages, finding weaknesses, creating code or choosing the next move.' },
+    { q: 'Can normal security tools stop AI-powered attacks?', a: 'They help a great deal when they are configured well. AI changes the speed and the scale, but attackers still need an open door, a stolen account or a mistake.' },
+    { q: 'Do we need AI for defence too?', a: 'It is useful for sorting alerts and finding patterns. Put the basics in place first, then use AI to help your analysts work faster.' },
+    { q: 'What is the single best first step?', a: 'Make a list of everything you have on the internet and remove what does not need to be there. Then protect administrator accounts with phishing-resistant sign-in.' },
+    { q: 'How do we protect ourselves from deepfake calls?', a: 'Agree on a rule that no payment, password reset or change of bank details is made on the basis of a call or video alone. Confirm through a known number or in person.' },
+    { q: 'What is the difference between this page and the readiness service?', a: 'This page describes the overall defence plan. The service is the hands-on assessment in which our team measures your readiness and helps you improve it.' },
+  ],
+};

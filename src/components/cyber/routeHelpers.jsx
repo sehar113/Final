@@ -5,15 +5,15 @@ import { SITE_URL } from '../../data/site';
 const OG = '/images/og/og-global.jpg';
 const faqLd = (faqs) => (faqs?.length ? [{ '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []);
 
-export function meta({ path, title, description, keywords, alt }) {
+export function meta({ path, title, description, keywords, alt, image = OG }) {
   const url = `${SITE_URL}${path}`;
   return {
     title,
     description,
     keywords,
     alternates: { canonical: url },
-    openGraph: { type: 'website', url, title, description, images: [{ url: OG, width: 1200, height: 630, alt: alt || title }] },
-    twitter: { card: 'summary_large_image', images: [OG] },
+    openGraph: { type: 'website', url, title, description, images: [{ url: image, width: 1200, height: 630, alt: alt || title }] },
+    twitter: { card: 'summary_large_image', images: [image] },
   };
 }
 
@@ -76,6 +76,40 @@ export function detailLd({ path, name, description, parent, offers = [], faqs, t
         ],
       },
       ...faqLd(faqs),
+    ],
+  };
+}
+
+/** Blog article: BlogPosting + BreadcrumbList + FAQPage. */
+export function articleLd({ post, parent, image }) {
+  const url = `${SITE_URL}${post.path}`;
+  const org = { '@id': `${SITE_URL}/#organization` };
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        headline: post.title,
+        description: post.metaDescription,
+        image: `${SITE_URL}${image}`,
+        datePublished: post.date,
+        dateModified: post.updated || post.date,
+        articleSection: post.category,
+        keywords: post.keywords.join(', '),
+        inLanguage: 'en',
+        mainEntityOfPage: url,
+        author: org,
+        publisher: org,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: parent.name, item: `${SITE_URL}${parent.path}` },
+          { '@type': 'ListItem', position: 3, name: post.title, item: url },
+        ],
+      },
+      ...faqLd(post.faqs),
     ],
   };
 }

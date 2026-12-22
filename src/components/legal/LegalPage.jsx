@@ -71,7 +71,7 @@ export default function LegalPage({ path, name, titleStart, titleAccent, eyebrow
 
             <div className="rounded-2xl bg-paper-2 p-6 text-[14.5px] leading-relaxed text-ink/75">
               <strong className="block text-ink">Questions about this page</strong>
-              Absolute Solutions, King Abdullah Road, Exit 10, P.O. Box 7021, Code 12482, Riyadh, Saudi Arabia ·{' '}
+              Absolute Solutions, 18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia ·{' '}
               <a href={`mailto:${SALES_EMAIL}`} className="text-brand underline">
                 {SALES_EMAIL}
               </a>{' '}

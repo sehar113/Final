@@ -67,7 +67,7 @@ function Services({ hub, pages, basePath }) {
           {pages.map((p, i) => (
             <a
               key={p.slug}
-              href={`${basePath}/${p.slug}`}
+              href={p.href || `${basePath}/${p.slug}`}
               className="reveal group relative flex flex-col overflow-hidden rounded-[28px] border border-white/[0.08] bg-ink p-7 transition-colors duration-500 hover:border-brand/40 sm:p-8"
               style={{ '--d': `${Math.min(i, 5) * 60}ms` }}
             >

@@ -7,7 +7,6 @@ import { REGIONS } from '../../data/regions';
 const AR_SERVICE_LINKS = [
   { label: 'تقييم الثغرات واختبار الاختراق (VAPT)', href: '/vapt' },
   { label: 'إدارة مركز العمليات الأمنية (SOC)', href: '/soc-management' },
-  { label: 'منصة رابتور آي', href: '/products/raptor-eye' },
   { label: 'القطاعات', href: 'https://www.raptoreye.net/' },
 ];
 
@@ -41,11 +40,22 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
   }, []);
 
   useEffect(() => {
-    document.documentElement.style.overflow = mobile ? 'hidden' : '';
+    const root = document.documentElement;
+    root.style.overflow = mobile ? 'hidden' : '';
+    root.toggleAttribute('data-menu-open', mobile); // globals.css hides the cookie banner and WhatsApp button
     return () => {
-      document.documentElement.style.overflow = '';
+      root.style.overflow = '';
+      root.removeAttribute('data-menu-open');
     };
   }, [mobile]);
+
+  // Turning a tablet can switch to the desktop bar: close the sheet so the page scrolls again.
+  useEffect(() => {
+    const desktop = window.matchMedia('(min-width: 1024px)');
+    const onChange = () => desktop.matches && setMobile(false);
+    desktop.addEventListener('change', onChange);
+    return () => desktop.removeEventListener('change', onChange);
+  }, []);
 
   useEffect(() => {
     setMobile(false);
@@ -66,20 +76,20 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
       <div className="pointer-events-auto relative w-full max-w-[1060px]" onMouseLeave={leave}>
         <nav
           aria-label="القائمة الرئيسية"
-          className={`flex h-[64px] items-center justify-between gap-3 rounded-[22px] border px-4 backdrop-blur-xl transition-all duration-300 ${
+          className={`flex h-[64px] items-center justify-between gap-3 rounded-[22px] border px-4 max-[350px]:gap-2 max-[350px]:px-2.5 backdrop-blur-xl transition-all duration-300 ${
             scrolled || openMenu
               ? 'border-white/10 bg-ink-3/90 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.92)]'
               : 'border-white/[0.08] bg-ink-3/75'
           }`}
         >
-          <a href="/ar" className="flex shrink-0 items-center" aria-label="Absolute Solutions الرئيسية">
+          <a href="/ar" className="flex h-11 shrink-0 items-center" aria-label="Absolute Solutions الرئيسية">
             <img
               src="/images/Logo.webp"
               alt="Absolute Solutions"
               width={152}
               height={38}
               decoding="async"
-              className="h-8 w-auto brightness-[1.2] saturate-[1.25] sm:h-9"
+              className="h-8 w-auto brightness-[1.2] saturate-[1.25] max-[350px]:h-7 sm:h-9"
             />
           </a>
 
@@ -134,7 +144,7 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
             </a>
             <a
               href={contactHref}
-              className="inline-flex h-11 items-center rounded-[14px] bg-brand px-5 text-[14px] font-medium text-white transition-colors hover:bg-brand-hover"
+              className="inline-flex h-11 items-center whitespace-nowrap rounded-[14px] bg-brand px-5 text-[14px] max-[350px]:px-3 font-medium text-white transition-colors hover:bg-brand-hover"
             >
               تواصل معنا
             </a>
@@ -188,7 +198,7 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
             href={enHref}
             lang="en"
             dir="ltr"
-            className="rounded-lg border border-white/15 px-3 py-1.5 text-[13px] font-medium text-white"
+            className="rounded-lg border border-white/15 px-3 py-2.5 text-[13px] font-medium text-white"
           >
             English (KSA)
           </a>

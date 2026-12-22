@@ -20,27 +20,32 @@ const TARGETS = [
   'src/app/(en)/[segment]',
   'src/app/(ar)/ar/[category]',
   'src/app/(en)/cybersecurity',
-  'src/app/(en)/solutions',
   'src/app/(en)/ai',
   'src/app/(en)/software-development',
   'src/app/(en)/guides',
   'src/app/(ar)/ar/guides',
-  'src/app/(en)/industries', // moved to raptoreye.net
+  'src/app/(en)/industries', // now /solutions/<industry>
   // Dec 2026 restructure: one VAPT page and one SOC Management page
   'src/app/(en)/security-assessment-testing',
   'src/app/(en)/soc-services',
-  'src/app/(en)/cybersecurity-services',
   'src/app/(en)/cybersecurity-solutions',
   'src/components/assessment/AssessmentPage.jsx',
-  'src/components/cyber/CyberServicePage.jsx',
   'src/components/cyber/CyberSolutionPage.jsx',
-  'src/components/cyber/PracticeHub.jsx',
-  'src/data/cyber-services.js',
   'src/data/cyber-solutions.js',
   'src/app/(en)/about/leadership', // team section removed
   'src/components/about/LeadershipView.jsx',
   'src/data/team.js',
   'public/images/teams',
+  // Raptor Eye page moved to /services/raptor-eye
+  'src/app/(en)/products',
+  'src/components/product/RaptorEyePage.jsx',
+  'src/data/products.js',
+  // "Coming soon" page: every menu link now has its own page
+  'src/components/ui/ComingSoonPage.jsx',
+  // Draft of that page under a wrong name
+  'src/app/(en)/services/raptor-ai',
+  'src/components/product/RaptorAiPage.jsx',
+  'src/data/raptor-ai.js',
   // Components only the retired pages used
   'src/components/solution',
   'src/components/regional',

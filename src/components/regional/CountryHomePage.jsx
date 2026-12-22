@@ -28,7 +28,7 @@ const MARKET_COPY = {
     servicesHeading: '27 enterprise solutions engineered for Saudi Arabia',
     servicesSub:
       'Browse by category or explore our flagship Arabic & English platforms — deployed on-premise in KSA or on Saudi-resident cloud.',
-    proofTitle: 'Local delivery from King Abdullah Road, Riyadh',
+    proofTitle: 'Local delivery from Al-Faisaliah Tower, Riyadh',
     proofPoints: [
       'Permanent Riyadh headquarters staffed with bilingual solution architects and support engineers',
       'Designed to help Saudi banks, hospitals and enterprises align with ZATCA Phase 2, NCA ECC, SAMA and PDPL',
@@ -52,7 +52,7 @@ const MARKET_COPY = {
       'اختر النظام المناسب لمؤسستك مع إمكانية الاستضافة داخل المملكة والتكامل مع أنظمة زاتكا وأبشر وSAP وOracle.',
     proofTitle: 'تنفيذ ودعم محلي من مكتبنا في الرياض',
     proofPoints: [
-      'مقر رئيسي دائم في الرياض بطريق الملك عبدالله (مخرج 10) وفريق هندسي ثنائي اللغة',
+      'مقر رئيسي دائم في الرياض ببرج الفيصلية (الطابق 18) وفريق هندسي ثنائي اللغة',
       'أنظمة مصممة لمساعدة الجهات على التوافق مع زاتكا المرحلة الثانية، ضوابط NCA ECC، ساما ونظام حماية البيانات الشخصية',
       'تدريب ميداني وتوثيق كامل باللغة العربية ودعم فني خلال ساعات العمل السعودية',
     ],

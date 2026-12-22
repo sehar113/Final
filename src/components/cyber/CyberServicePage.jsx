@@ -7,8 +7,8 @@ import { CONTAINER, BTN_PRIMARY, BTN_GREY, Eyebrow, SectionHead } from '../ui/pr
 import { Icon, Breadcrumb, GridTexture, RelatedServices, QuoteSection } from './shared';
 
 /*
- * Template for every service page except VAPT (which has its own layout):
- * cybersecurity (src/data/cyber/services.js), AI (src/data/ai.js) and software (src/data/software.js).
+ * Template for the pages under /cybersecurity-services (src/data/cyber-services.js).
+ * The Hero is also used by the Raptor Eye page.
  * `crumb` sets the middle breadcrumb, `cards` the lookup used for related services.
  */
 
@@ -65,7 +65,7 @@ function CoveragePanel({ page }) {
   );
 }
 
-function Hero({ page, crumb }) {
+export function Hero({ page, crumb }) {
   return (
     <RevealSection className="spotlight relative overflow-hidden pb-20 pt-32 sm:pb-28 sm:pt-40">
       <GridTexture />

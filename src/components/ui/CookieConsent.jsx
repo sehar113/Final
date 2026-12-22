@@ -62,7 +62,7 @@ export default function CookieConsent() {
       aria-live="polite"
       aria-label="Cookie consent"
       aria-hidden={!open}
-      className={`fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-[920px] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:bottom-6 ${
+      className={`hide-when-menu-open fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-[920px] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:bottom-6 ${
         open ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-6 opacity-0'
       }`}
     >

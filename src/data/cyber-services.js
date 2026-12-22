@@ -1,25 +1,27 @@
 // Cybersecurity Services: /cybersecurity-services and /cybersecurity-services/[service].
 
+import { SOC_PAGES } from './soc';
+
 const BASE = '/cybersecurity-services';
 
 export const SERVICES_HUB = {
   path: BASE,
   label: 'Cybersecurity Services',
-  metaTitle: 'Cybersecurity Services: GRC, DFIR, IAM & Cloud | AbSol',
+  metaTitle: 'Cybersecurity Services: VAPT, SOC, DFIR, IAM & GRC | AbSol',
   metaDescription:
-    'Cybersecurity services: managed security, cloud security, governance risk & compliance, digital forensics & incident response, IAM and security awareness training.',
+    'Cybersecurity services: VAPT, 24/7 SOC, threat intelligence, incident response, cloud security, IAM, risk assessment, compliance and security awareness training.',
   keywords: ['cybersecurity services', 'managed security services', 'GRC services', 'DFIR', 'identity and access management', 'security awareness training'],
   eyebrow: 'Cybersecurity Services',
   title: 'Cybersecurity',
   titleAccent: 'Services',
   lead: 'Expert services for every layer of your security programme.',
   intro:
-    'From day-to-day managed security and cloud protection to governance, identity, forensics and staff awareness, delivered by an ISO 27001 certified team in Riyadh and Lahore.',
+    'Find your weaknesses, watch for attacks, respond when it matters and prove it to regulators, with one ISO 27001 certified team in Riyadh and Lahore.',
   pillarsHeading: 'Services that close every gap',
   pillars: [
-    { num: '01', title: 'Protect', desc: 'Managed security, cloud security and identity.', href: `${BASE}/managed-security-services` },
-    { num: '02', title: 'Govern', desc: 'Governance, risk and compliance programmes.', href: `${BASE}/governance-risk-compliance` },
-    { num: '03', title: 'Respond', desc: 'Digital forensics and incident response.', href: `${BASE}/digital-forensics-incident-response` },
+    { num: '01', title: 'Assess', desc: 'VAPT, risk assessment and compliance.', href: '/vapt' },
+    { num: '02', title: 'Detect & respond', desc: '24/7 SOC, threat intelligence and incident response.', href: '/soc-management' },
+    { num: '03', title: 'Protect', desc: 'Cloud, identity, managed controls and training.', href: `${BASE}/managed-security-services` },
   ],
   whyHeading: 'Why Absolute Solutions',
   why: [
@@ -29,10 +31,71 @@ export const SERVICES_HUB = {
     { title: 'Since 2003', desc: 'Two decades securing enterprises in the region.' },
   ],
   faqs: [
-    { q: 'Which cybersecurity services do you offer?', a: 'Managed security services, cloud security services, governance risk and compliance (GRC), digital forensics and incident response (DFIR), identity and access management (IAM) and security awareness training.' },
+    { q: 'Which cybersecurity services do you offer?', a: 'VAPT, 24/7 SOC, threat intelligence, digital forensics and incident response (DFIR), cyber risk assessment, governance risk and compliance (GRC), cloud security, identity and access management (IAM), managed security services and security awareness training.' },
     { q: 'Can services be combined with SOC and security testing?', a: 'Yes. Most clients combine services, for example GRC with security assessments, or managed security with our SOC.' },
     { q: 'Where do you deliver services?', a: 'From our Riyadh headquarters and Lahore engineering center to clients in Saudi Arabia, Pakistan and worldwide; many services are delivered remotely.' },
   ],
+};
+
+// Threat Intelligence reuses the text written for the SOC page, with its own steps.
+const THREAT_INTELLIGENCE = {
+  ...SOC_PAGES.find((p) => p.slug === 'cyber-threat-intelligence'),
+  slug: 'threat-intelligence',
+  eyebrow: 'Cybersecurity Services · Threat Intelligence',
+  steps: [
+    { title: 'Define', desc: 'We agree what matters: your sector, regions, brands, domains and critical suppliers.' },
+    { title: 'Collect', desc: 'Relevant feeds, advisories and exposure sources are set up and monitored.' },
+    { title: 'Analyse', desc: 'Analysts remove noise and judge what is relevant to you.' },
+    { title: 'Act', desc: 'Indicators become detections and blocks; urgent findings become advisories.' },
+    { title: 'Review', desc: 'Regular briefings keep priorities in line with your risks.' },
+  ],
+  related: ['digital-forensics-incident-response', 'risk-assessment', 'managed-security-services'],
+};
+
+const RISK_ASSESSMENT = {
+  slug: 'risk-assessment',
+  navLabel: 'Cyber Risk Assessment',
+  metaTitle: 'Cyber Risk Assessment Services in Saudi Arabia | AbSol',
+  metaDescription: 'Cyber risk assessment: identify critical assets, threats and control gaps, rate each risk by likelihood and impact, and get a prioritised treatment plan.',
+  keywords: ['cyber risk assessment', 'cybersecurity risk assessment', 'information security risk assessment', 'risk register', 'third-party risk assessment'],
+  eyebrow: 'Cybersecurity Services · Risk',
+  title: 'Cyber Risk',
+  titleAccent: 'Assessment',
+  lead: 'Know which risks matter most, and what to do about them.',
+  intro: 'We look at your assets, threats and existing controls, rate each risk in business terms and give you a treatment plan that leadership can approve and IT can carry out.',
+  stats: [
+    { value: 'Risk', label: 'Register you can maintain' },
+    { value: 'Board', label: 'Ready summary' },
+    { value: 'Plan', label: 'With owners and priorities' },
+  ],
+  panelTitle: 'risk · register',
+  panelStatus: 'in review',
+  coversHeading: 'What we assess',
+  coversSub: 'For the whole organisation, or one system, project or supplier.',
+  covers: [
+    { id: 'enterprise', title: 'Enterprise Risk Assessment', desc: 'An organisation-wide view of cyber risk to critical services and data.', points: ['Critical asset mapping', 'Threat scenarios', 'Business impact'] },
+    { id: 'controls', title: 'Control Review', desc: 'How well current controls reduce each risk in practice.', points: ['Policy and process review', 'Technical control review', 'Residual risk rating'] },
+    { id: 'project', title: 'System & Project Risk', desc: 'Focused assessments before a launch, migration or major change.', points: ['New applications', 'Cloud migrations', 'Security requirements'] },
+    { id: 'supplier', title: 'Third-Party Risk', desc: 'The risk brought by vendors who hold your data or access your systems.', points: ['Supplier tiers', 'Security questionnaires', 'Contract requirements'] },
+  ],
+  steps: [
+    { title: 'Scope', desc: 'Objectives, systems, risk criteria and stakeholders agreed.' },
+    { title: 'Identify', desc: 'Workshops and document reviews map assets, threats and weaknesses.' },
+    { title: 'Rate', desc: 'Each risk scored by likelihood and impact against your criteria.' },
+    { title: 'Treat', desc: 'Options and priorities agreed for each risk that is too high.' },
+    { title: 'Report', desc: 'Results presented to leadership, with a register your team can maintain.' },
+  ],
+  deliverables: [
+    { title: 'Executive Risk Summary', audience: 'For the board', desc: 'Top risks and decisions needed, in plain language.' },
+    { title: 'Risk Register', audience: 'For risk & IT', desc: 'Every risk with its rating, owner and status.', featured: true },
+    { title: 'Treatment Plan', audience: 'For IT & compliance', desc: 'Prioritised actions to bring risks to an acceptable level.' },
+  ],
+  faqs: [
+    { q: 'What is a cyber risk assessment?', a: 'It is a structured review that identifies what could go wrong with your systems and data, how likely it is, what the impact would be and how to reduce it.' },
+    { q: 'How is it different from a VAPT?', a: 'A VAPT tests systems for technical weaknesses. A risk assessment looks more widely at people, processes, suppliers and technology, and ranks risks by business impact. VAPT results are a useful input.' },
+    { q: 'How often should we do one?', a: 'Once a year is a common baseline, plus whenever there is a major change such as a new system, a cloud migration or an acquisition.' },
+  ],
+  related: ['governance-risk-compliance', 'threat-intelligence', 'cloud-security-services'],
 };
 
 export const SERVICE_PAGES = [
@@ -310,7 +373,28 @@ export const SERVICE_PAGES = [
     ],
     related: ['governance-risk-compliance', 'identity-access-management', 'managed-security-services'],
   },
+  THREAT_INTELLIGENCE,
+  RISK_ASSESSMENT,
 ];
 
 export const SERVICE_BY_SLUG = Object.fromEntries(SERVICE_PAGES.map((p) => [p.slug, p]));
 export const SERVICE_CARDS = Object.fromEntries(SERVICE_PAGES.map((p) => [p.slug, { slug: p.slug, href: `${BASE}/${p.slug}`, title: p.navLabel, desc: p.lead }]));
+
+/** Cards on /cybersecurity-services: VAPT and SOC (which have their own pages) first, then the pages above. */
+export const HUB_PAGES = [
+  {
+    slug: 'vapt',
+    href: '/vapt',
+    navLabel: 'VAPT',
+    lead: 'Vulnerability assessment and penetration testing for applications, networks and cloud.',
+    covers: [{ title: 'Web, mobile & API' }, { title: 'Network & cloud' }, { title: 'Microsoft 365' }, { title: 'Retesting' }],
+  },
+  {
+    slug: 'soc',
+    href: '/soc-management',
+    navLabel: 'SOC & 24/7 Monitoring',
+    lead: 'A Security Operations Center that watches your environment and responds, day and night.',
+    covers: [{ title: 'Managed SOC' }, { title: 'SIEM & XDR' }, { title: 'Threat hunting' }, { title: 'Incident management' }],
+  },
+  ...SERVICE_PAGES.map((p) => ({ ...p, href: `${BASE}/${p.slug}` })),
+];

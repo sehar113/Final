@@ -138,7 +138,7 @@ export function StepRow({ id, eyebrow, title, sub, steps, tone = 'dark2', highli
   );
 }
 
-/** Industries We Serve: links to the industry pages on raptoreye.net. */
+/** Industries We Serve: links to the industry pages under /solutions. */
 export function IndustriesServe({ id = 'industries', title, sub, descs = {}, tone = 'dark' }) {
   const t = tones[tone];
   return (
@@ -167,7 +167,7 @@ export function IndustriesServe({ id = 'industries', title, sub, descs = {}, ton
             style={{ '--d': '300ms' }}
           >
             <ArrowIcon className="self-end transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            <span className="text-[18px] font-medium leading-tight">All industries on Raptor Eye</span>
+            <span className="text-[18px] font-medium leading-tight">See all industries</span>
           </a>
         </div>
       </div>

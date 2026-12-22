@@ -1,0 +1,161 @@
+// /platform/xiot-security
+
+export default {
+  slug: 'xiot-security',
+  navLabel: 'XIoT Security',
+  metaTitle: 'XIoT Security: OT, ICS, IoT & Medical Devices | AbSol',
+  metaDescription: 'XIoT security for factories, energy, hospitals and buildings: discover OT, IoT and medical devices, monitor them passively and support NCA OTCC and IEC 62443.',
+  keywords: ['XIoT security', 'OT security', 'ICS security', 'IoT security', 'SCADA security', 'OT security Saudi Arabia', 'NCA OTCC', 'IEC 62443', 'medical device security'],
+  eyebrow: 'Platform · XIoT Security',
+  title: 'XIoT security for',
+  titleAccent: 'systems that run the real world',
+  lead: 'Protect pumps, production lines, cameras and patient monitors without interrupting them.',
+  intro: 'Industrial and connected devices were built to run for years, not to be patched every month. We help you see them, separate them and watch their traffic, with safety and uptime first.',
+  hero: {
+    kind: 'layers', title: 'Plant network by level', alt: 'Purdue model layers from office IT down to physical equipment, with unusual access highlighted at the operations level',
+    items: [
+      { t: 'Levels 4 and 5: office IT', note: 'Email, ERP, internet', s: 'ok' },
+      { t: 'Industrial DMZ', note: 'Controlled exchange of data', s: 'ok' },
+      { t: 'Level 3: site operations', note: 'New remote session from a supplier', s: 'high' },
+      { t: 'Levels 1 and 2: control', note: 'PLC, HMI, SCADA', s: 'ok' },
+      { t: 'Level 0: physical process', note: 'Sensors, motors, valves', s: 'info' },
+    ],
+  },
+  what: {
+    title: 'What is *XIoT security?*',
+    paragraphs: [
+      'XIoT stands for the extended internet of things. It covers every connected device that is not a normal computer: operational technology (OT) and industrial control systems in plants, IoT devices such as cameras and sensors, building systems, and medical devices in hospitals.',
+      'XIoT security finds these devices, controls who can reach them and detects unusual behaviour. The priorities differ from office IT. In an office, confidentiality often comes first. In a plant or a hospital, safety and continuous operation come first, and every security step has to respect that.',
+    ],
+    points: [
+      { title: 'OT and ICS', desc: 'PLCs, SCADA, DCS and HMIs that control physical processes.' },
+      { title: 'IoT', desc: 'Cameras, access control, printers and environmental sensors.' },
+      { title: 'IoMT', desc: 'Infusion pumps, imaging systems and patient monitors.' },
+      { title: 'Building systems', desc: 'Lifts, cooling, power and fire alarms.' },
+    ],
+  },
+  why: {
+    title: 'Why these devices *need special care*',
+    sub: 'They are connected like computers but cannot be treated like them.',
+    items: [
+      { title: 'Old systems, long lives', desc: 'A controller may run for 20 years on software that no longer receives updates. Replacing it can mean stopping production.' },
+      { title: 'IT and OT are now joined', desc: 'Remote support, reporting and cloud services link the plant to the office. An office infection can cross over.' },
+      { title: 'Ordinary scans can do harm', desc: 'An aggressive scan may freeze a sensitive controller. Discovery has to be passive or very carefully planned.' },
+    ],
+  },
+  features: {
+    title: 'See, separate, *watch and respond*',
+    sub: 'Raptor Eye monitors IoT and OT environments together with your office IT.',
+    items: [
+      {
+        title: 'Passive asset discovery',
+        desc: 'We listen to a copy of the network traffic instead of probing the devices. This shows which controllers, workstations and sensors exist, what they talk to and which protocols they use.',
+        points: ['No agent needed on controllers', 'Modbus, OPC-UA, DNP3, IEC 61850 and BACnet/IP', 'Inventory with location, maker and role'],
+        visual: { kind: 'fleet', title: 'Plant floor devices', hot: [27], warn: [4, 17, 35, 44],
+          legend: [{ t: 'Known', s: 'info' }, { t: 'Out of support', s: 'med' }, { t: 'Unknown', s: 'high' }],
+          focus: { t: 'Unknown device on packaging line 2', note: 'Talks to a PLC and to the internet', tag: 'Investigate' } },
+      },
+      {
+        title: 'Segmentation and safe remote access',
+        desc: 'Plant and office networks should meet only at controlled points. We help you design zones and conduits based on IEC 62443, and replace always-open supplier connections with access that is approved, limited and recorded.',
+        points: ['Industrial DMZ between office and plant', 'Time-limited supplier sessions', 'Checks on each device that joins the network'],
+        link: { label: 'Privileged access and identity', href: '/platform/identity-security' },
+        visual: { kind: 'flow', title: 'Controlled access to the plant', left: ['Supplier', 'Engineer', 'Office report'], center: 'Industrial DMZ', does: ['Approve', 'Limit', 'Record'], right: ['SCADA server', 'Historian', 'PLC network'], hot: 'Supplier' },
+      },
+      {
+        title: 'Threat and anomaly detection for OT',
+        desc: 'Industrial networks are predictable, and that helps defenders. A new device, an unexpected write command or a program change outside maintenance hours stands out. Raptor Eye links these events with activity in the office network.',
+        points: ['Unusual commands and program changes', 'Connections that cross zones', 'IT and OT events in one incident'],
+        visual: { kind: 'alerts', title: 'OT events', items: [
+          { t: 'Write command from a new workstation', note: 'PLC, water treatment', s: 'high', tag: 'Call plant' },
+          { t: 'Supplier session longer than approved', note: 'Level 3', s: 'med', tag: 'Verify' },
+          { t: 'Camera contacts an unknown server', note: 'Car park', s: 'med', tag: 'Restricted' },
+          { t: 'Planned controller update', note: 'Matches work order', s: 'ok', tag: 'Expected' },
+        ] },
+      },
+      {
+        title: 'Response that protects operations',
+        desc: 'In a plant, disconnecting a system may be more dangerous than the attack. Response steps are agreed in advance with operations and safety teams, and an engineer decides before anything touches the process.',
+        points: ['Playbooks written with plant engineers', 'Manual approval for any action in OT', 'Offline backups of controller programs'],
+        link: { label: 'Incident response services', href: '/cybersecurity-services/digital-forensics-incident-response' },
+        visual: { kind: 'playbook', title: 'Playbook: unexpected PLC command', items: [
+          { t: 'Alert from OT monitoring', type: 'trigger' },
+          { t: 'Compare with the maintenance plan', type: 'action' },
+          { t: 'Plant engineer checks the process', type: 'approval' },
+          { t: 'Block the source at the DMZ', type: 'action' },
+          { t: 'Program compared with a trusted backup', type: 'done' },
+        ] },
+      },
+    ],
+  },
+  steps: {
+    title: 'A careful path to *OT security*',
+    items: [
+      { title: 'Walk the site', desc: 'We meet operations and learn what must never stop.' },
+      { title: 'Listen', desc: 'Passive monitoring builds an inventory and a map of connections.' },
+      { title: 'Assess', desc: 'Risks are rated by their effect on safety and production.' },
+      { title: 'Protect', desc: 'Segmentation, remote access and backups come first, during planned stops.' },
+      { title: 'Monitor', desc: 'OT events flow to analysts who know whom to call at the plant.' },
+    ],
+  },
+  useCases: {
+    title: 'Where connected devices *carry real risk*',
+    items: [
+      { title: 'Manufacturing', desc: 'Protect production lines, robots and quality systems from ransomware that starts in the office.' },
+      { title: 'Oil, gas and energy', desc: 'Watch substations, pipelines and remote sites, including those with limited connectivity.' },
+      { title: 'Water and utilities', desc: 'Control remote access to pumping and treatment systems.' },
+      { title: 'Hospitals', desc: 'Separate medical devices from guest and office networks without affecting care.' },
+      { title: 'Smart buildings', desc: 'Secure cameras, lifts, cooling and access control, often installed by outside contractors.' },
+      { title: 'Transport and logistics', desc: 'Protect warehouse automation, ports and tracking systems.' },
+    ],
+  },
+  compare: {
+    title: 'IT security *vs OT security*',
+    sub: 'The same goals, in a different order.',
+    cols: ['', 'Office IT', 'OT and industrial'],
+    rows: [
+      ['First priority', 'Protect information', 'Safety and continuous operation'],
+      ['Equipment life', '3 to 5 years', '15 to 25 years'],
+      ['Updates', 'Monthly or faster', 'During planned stops, sometimes never'],
+      ['Scanning', 'Active scans are normal', 'Passive monitoring preferred'],
+      ['Response to an alert', 'Isolate the device', 'Ask operations first'],
+      ['Typical protocols', 'HTTPS, SMB, DNS', 'Modbus, OPC-UA, DNP3, IEC 61850'],
+    ],
+  },
+  delivery: {
+    title: 'IT and OT, *watched together*',
+    text: 'We connect plant monitoring with the same SOC that watches your office and cloud, and agree clear contacts at each site.',
+    items: [
+      { type: 'Raptor Eye', title: 'OT, SCADA and IoT monitoring', desc: 'Industrial protocols and device logs analysed in the same console as IT events.', href: '/services/raptor-eye' },
+      { type: 'Raptor Eye', title: 'Network access control', desc: 'Unknown devices restricted or quarantined, and networks separated.', href: '/services/raptor-eye' },
+      { type: 'Service', title: 'Cyber risk assessment', desc: 'A focused review of one plant, building or medical network.', href: '/cybersecurity-services/risk-assessment' },
+      { type: 'Service', title: 'Compliance and GRC', desc: 'Gap assessment against NCA OTCC and related frameworks.', href: '/cybersecurity-services/governance-risk-compliance' },
+    ],
+  },
+  compliance: {
+    title: 'Standards for *industrial cybersecurity*',
+    items: [
+      { title: 'NCA OTCC-1:2022', desc: 'Saudi Arabia’s Operational Technology Cybersecurity Controls. They extend the ECC to industrial control systems.' },
+      { title: 'NCA ECC-2:2024', desc: 'The core controls. Industrial systems are no longer a separate domain here, which makes OTCC the main reference for them.' },
+      { title: 'IEC 62443', desc: 'The international series for industrial automation security, including zones and conduits.' },
+      { title: 'NIST SP 800-82', desc: 'Practical guidance for securing operational technology.' },
+    ],
+  },
+  terms: [
+    { t: 'XIoT', d: 'Extended internet of things: all connected devices beyond ordinary computers, including OT, IoT and medical devices.' },
+    { t: 'OT', d: 'Operational technology: hardware and software that monitors or controls physical processes.' },
+    { t: 'SCADA', d: 'Supervisory control and data acquisition: systems for monitoring and controlling equipment across a site or region.' },
+    { t: 'PLC', d: 'Programmable logic controller: a rugged computer that runs a machine or process.' },
+    { t: 'Purdue model', d: 'A layered picture of an industrial network, from physical equipment up to office IT.' },
+    { t: 'Zones and conduits', d: 'An IEC 62443 idea: group systems by risk and control every connection between the groups.' },
+  ],
+  faqs: [
+    { q: 'What does XIoT mean?', a: 'XIoT means extended internet of things. It includes operational technology, industrial control systems, IoT devices, building systems and connected medical devices.' },
+    { q: 'What is the difference between IoT and OT security?', a: 'IoT security protects connected devices such as cameras and sensors. OT security protects systems that control physical processes. OT usually has stricter safety and uptime needs, so changes must be planned with operations.' },
+    { q: 'Will monitoring disturb our production?', a: 'Passive monitoring reads a copy of the traffic and sends nothing to the controllers. Any active test or change is planned with your engineers, normally during a maintenance stop.' },
+    { q: 'Which industrial protocols do you support?', a: 'Raptor Eye monitors protocols including Modbus, OPC-UA, DNP3, IEC 61850 and BACnet/IP, plus MQTT, CoAP and AMQP for IoT. We confirm your equipment during discovery.' },
+    { q: 'What are the NCA OTCC controls?', a: 'They are the Operational Technology Cybersecurity Controls issued by Saudi Arabia’s National Cybersecurity Authority as OTCC-1:2022. They set minimum requirements for industrial control systems and extend the Essential Cybersecurity Controls.' },
+    { q: 'How do we protect devices that cannot be patched?', a: 'Separate them, allow only the connections they need, control remote access and watch their traffic. Keep trusted backups of their programs and plan their replacement.' },
+    { q: 'Can it work at sites without internet?', a: 'Yes. Raptor Eye can be deployed on premises, including in isolated networks without internet access.' },
+  ],
+};

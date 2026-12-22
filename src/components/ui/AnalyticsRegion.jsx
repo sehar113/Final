@@ -3,17 +3,22 @@
 import { useEffect } from 'react';
 
 /** Pushes GA4 Content Group & region context into window.dataLayer on navigation. */
-export default function AnalyticsRegion({ region = 'global', category = 'general', language = 'en' }) {
+export default function AnalyticsRegion({
+  contentGroup = 'general',
+  marketRegion = 'global',
+  serviceCategory = 'general',
+  pageLanguage = 'en',
+}) {
   useEffect(() => {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event: 'region_context',
-      content_group: region,
-      market_region: region,
-      service_category: category,
-      page_language: language,
+      content_group: contentGroup,
+      market_region: marketRegion,
+      service_category: serviceCategory,
+      page_language: pageLanguage,
     });
-  }, [region, category, language]);
+  }, [contentGroup, marketRegion, serviceCategory, pageLanguage]);
 
   return null;
 }

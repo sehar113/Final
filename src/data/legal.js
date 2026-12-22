@@ -12,7 +12,7 @@ export const TERMS = {
   sections: [
     {
       h: '1. About us',
-      p: 'This website is operated by Absolute Solutions ("AbSol", "we", "us"), a cybersecurity company headquartered at King Abdullah Road, Exit 10, P.O. Box 7021, Riyadh 12482, Saudi Arabia.',
+      p: 'This website is operated by Absolute Solutions ("AbSol", "we", "us"), a cybersecurity company headquartered at 18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia.',
     },
     {
       h: '2. Use of the website',

@@ -5,7 +5,7 @@ import { EN_PAGES, AR_PAGES } from '../../data/pages';
 // Generated from src/data/pages.js, so it always matches the live pages.
 export const dynamic = 'force-static';
 
-const SECTIONS = ['Cybersecurity Services', 'Product', 'About Us', 'Legal'];
+const SECTIONS = ['Cybersecurity Services', 'Platform', 'Services', 'Solutions', 'Industries', 'Product', 'Blog', 'About Us', 'Legal'];
 
 export function GET() {
   const link = (p) => `- [${p.title.replace(/\s*\|\s*(AbSol|Absolute Solutions)$/, '')}](${SITE_URL}${p.path === '/' ? '' : p.path}): ${p.description}`;
@@ -13,7 +13,7 @@ export function GET() {
   const body = [
     '# Absolute Solutions',
     '',
-    '> Absolute Solutions (AbSol) is an ISO/IEC 27001:2022 and ISO 9001:2015 certified cybersecurity company headquartered in Riyadh, Saudi Arabia, since 2003, with an engineering center in Lahore, Pakistan. Services: VAPT (vulnerability assessment and penetration testing) for web applications, networks, cloud, Microsoft 365, mobile apps and APIs; and SOC Management (managed SOC, 24/7 monitoring, SIEM, XDR, threat detection and response, threat intelligence, incident management). Product: the Raptor Eye cybersecurity platform (https://www.raptoreye.net/), where industry programmes are also published. Compliance support: NCA ECC, SAMA CSF, SBP, SECP, PDPL, ISO/IEC 27001 and PCI DSS.',
+    '> Absolute Solutions (AbSol) is an ISO/IEC 27001:2022 and ISO 9001:2015 certified cybersecurity company headquartered in Riyadh, Saudi Arabia, since 2003, with an engineering center in Lahore, Pakistan. Services: VAPT (vulnerability assessment and penetration testing) for web applications, networks, cloud, Microsoft 365, mobile apps and APIs; and SOC Management (managed SOC, 24/7 monitoring, SIEM, XDR, threat detection and response, threat intelligence, incident management). Product: the Raptor Eye cybersecurity platform (https://www.raptoreye.net/). Compliance support: NCA ECC, SAMA CSF, SBP, SECP, PDPL, ISO/IEC 27001 and PCI DSS.',
     '',
     `Contact: ${SALES_EMAIL} · ${MAIN_PHONE} · Get a quote: ${SITE_URL}/contact`,
     '',

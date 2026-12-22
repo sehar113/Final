@@ -54,7 +54,7 @@ function buildSaudiLocalProof(base, entry) {
     localUseCase: {
       heading: `Enterprise ${base.navLabel} deployment across Riyadh, Jeddah & Dammam`,
       scenario: `Saudi organisations in ${cat?.shortName?.toLowerCase() || 'enterprise operations'} require bilingual Arabic/English interfaces, local data residency and dependable integration with existing ERP, banking or government gateways.`,
-      outcome: `Delivered from our Riyadh headquarters on King Abdullah Road with on-site workshops, structured UAT and Sun–Thu AST support — helping teams move off manual spreadsheets into auditable production workflows.`,
+      outcome: `Delivered from our Riyadh headquarters in Al-Faisaliah Tower with on-site workshops, structured UAT and Sun–Thu AST support — helping teams move off manual spreadsheets into auditable production workflows.`,
     },
     localIntegrations: integrations,
     engagementModel: {

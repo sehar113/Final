@@ -55,25 +55,25 @@ export const STATS = [
     value: 20,
     suffix: '+',
     label: 'YEARS OF EXPERIENCE',
-    desc: 'For over two decades, we have built and measured software that runs in production. Our journey reflects an unwavering commitment to engineering excellence, industry best practices, and adapting to modern technological shifts. By continuously refining our development lifecycles and software architectures, we ensure that every digital solution we deliver remains robust, scalable, and tailored to long-term business goals.',
+    desc: 'We have worked on important systems from our Riyadh headquarters since 2003.',
   },
   {
     value: 54,
     suffix: '',
     label: 'EXPERTS TEAM',
-    desc: 'Our executive team has guided the company through 23 years of continuous growth, including maintaining 100% client delivery. Alongside our core technical capabilities, our specialists excel in driving advanced SEO strategies, high-performing digital marketing, and user-centric UI/UX design. By combining deep technical proficiency with data-driven optimization, we ensure that every platform we launch scales effectively and delivers maximum digital impact.',
+    desc: 'Analysts, testers, engineers and consultants who work in Arabic and English.',
   },
   {
     value: 375,
     suffix: '',
     label: 'PROJECTS COMPLETED',
-    desc: 'Absolute Solutions has set up a strong dedicated development team with wide expertise in PHP, JavaScript, and other technologies necessary for successful product delivery. Our team consists of several back-end software developers, a team lead, a QA specialist, and a project manager. Together with the client’s team and other distributed teams, we collaborate on the back-end of the website.',
+    desc: 'Completed projects for banks, healthcare providers, public bodies and enterprises.',
   },
   {
     value: 340,
     suffix: '+',
     label: 'HAPPY CLIENTS',
-    desc: 'Trusted by enterprises across KSA, the US, UK, and Australia, we take pride in building long-lasting partnerships driven by transparency and exceptional results. Our commitment to quality software delivery, responsive communication, and continuous post-launch support ensures that every client achieves measurable business growth. We continuously adapt to evolving market demands to deliver secure, scalable, and high-performance digital solutions worldwide.',
+    desc: 'Organisations in Saudi Arabia, the US, the UK and Australia that have worked with us.',
   },
 ];
 

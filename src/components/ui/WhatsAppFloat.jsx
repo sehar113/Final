@@ -15,7 +15,7 @@ export default function WhatsAppFloat({ lang = 'en' }) {
       rel="noopener noreferrer"
       aria-label={label}
       title={label}
-      className={`group fixed bottom-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_18px_40px_-12px_rgba(37,211,102,0.65)] transition-transform duration-300 hover:scale-105 sm:bottom-7 ${
+      className={`hide-when-menu-open group fixed bottom-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_18px_40px_-12px_rgba(37,211,102,0.65)] transition-transform duration-300 hover:scale-105 sm:bottom-7 ${
         ar ? 'left-5 sm:left-7' : 'right-5 sm:right-7'
       }`}
     >

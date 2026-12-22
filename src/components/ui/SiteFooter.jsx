@@ -1,15 +1,21 @@
 import React from 'react';
 import { OFFICES, SOCIAL_LINKS, COMPLIANCE_CERTIFICATES_URL } from '../../data/site';
-import { SERVICES, INDUSTRIES, PRODUCTS, ABOUT_MENU, LEGAL_LINKS, QUOTE_HREF, CTA_LABEL, WHATSAPP_HREF } from '../../data/services';
+import { SERVICES, PLATFORM, SECURITY_SERVICES, SOLUTIONS, INDUSTRIES, RESOURCES, ABOUT_LINK, LEGAL_LINKS, QUOTE_HREF, CTA_LABEL, WHATSAPP_HREF } from '../../data/services';
 import { getRegion } from '../../data/regions';
 import { CONTAINER, BTN_PRIMARY, BTN_GREY } from './primitives';
 import DaybreakGlobe from './DaybreakGlobe';
 
 const SERVICE_LINKS = SERVICES.items.map((i) => ({ label: i.short || i.label, href: i.href }));
-const PRODUCT_LINKS = PRODUCTS.items.map((i) => ({ label: i.label, href: i.href }));
 const INDUSTRY_LINKS = INDUSTRIES.items.map((i) => ({ label: i.label, href: i.href }));
+// Wide link lists under the main columns. By Industry is left out because INDUSTRIES has its own column.
+const LINK_ROWS = [PLATFORM, SECURITY_SERVICES, SOLUTIONS].map((m) => ({
+  label: m.label,
+  href: m.overview.href,
+  links: m.columns.filter((c) => !c.compact).flatMap((c) => c.items),
+}));
 const COMPANY_LINKS = [
-  ...ABOUT_MENU.items.map((i) => ({ label: i.label, href: i.href })),
+  ABOUT_LINK,
+  ...RESOURCES.columns[0].items,
   { label: 'Contact Us', href: '/contact' },
   { label: 'العربية (السعودية)', href: '/ar' },
 ];
@@ -19,6 +25,17 @@ function SocialIcon({ id }) {
     return (
       <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
         <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.6c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V21h3.3Z" />
+      </svg>
+    );
+  }
+  if (id === 'instagram') {
+    return (
+      <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
+        <path
+          fillRule="evenodd"
+          clipRule="evenodd"
+          d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"
+        />
       </svg>
     );
   }
@@ -112,14 +129,28 @@ export default function SiteFooter({ contactHref = QUOTE_HREF, regionId = 'globa
             </div>
           </div>
 
-          <div className="space-y-10">
-            <FooterCol title={SERVICES.label} links={SERVICE_LINKS} />
-            <FooterCol title={PRODUCTS.label} links={PRODUCT_LINKS} />
-          </div>
-          <FooterCol title={INDUSTRIES.label} links={INDUSTRY_LINKS} />
+          <FooterCol title={SERVICES.label} links={SERVICE_LINKS} />
+          <FooterCol title={INDUSTRIES.label} links={[...INDUSTRY_LINKS, { label: 'All industries', href: INDUSTRIES.href }]} />
           <FooterCol title="Company" links={COMPANY_LINKS} />
           <FooterCol title="Legal" links={LEGAL_LINKS} />
         </div>
+
+        {LINK_ROWS.map((row) => (
+          <nav key={row.label} aria-label={row.label} className="mt-10 border-t border-white/[0.08] pt-8">
+            <a href={row.href} className="text-[12px] font-semibold uppercase tracking-[0.16em] text-white/60 hover:text-white">
+              {row.label}
+            </a>
+            <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
+              {row.links.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="text-[14px] leading-snug text-white/75 transition-colors hover:text-white">
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
 
         <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {OFFICES.map((o) => (
@@ -167,7 +198,6 @@ function FooterCol({ title, links }) {
           <li key={l.label}>
             <a
               href={l.href}
-              {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               className="text-[14px] leading-snug text-white/75 transition-colors hover:text-white"
             >
               {l.label}

@@ -1,0 +1,125 @@
+// /solutions/ai-detection-response
+export default {
+  slug: 'ai-detection-response',
+  navLabel: 'AI Detection & Response',
+  quoteLabel: 'safe AI use at work',
+  metaTitle: 'Secure Employee AI Use: AI Detection & Response | AbSol',
+  metaDescription: 'Let your people use AI safely. See which tools they use, stop sensitive data from leaving, guide risky prompts and respond when something goes wrong.',
+  keywords: ['secure employee AI use', 'AI detection and response solution', 'generative AI security', 'ChatGPT data leakage prevention', 'AI usage control', 'AI DLP'],
+  eyebrow: 'Solutions · Secure AI',
+  title: 'AI at work,',
+  titleAccent: 'without the data leaks',
+  lead: 'Say yes to AI and keep control of what is shared.',
+  intro: 'Your teams want AI for writing, analysis and code. This solution gives them approved tools and clear guidance, and gives you visibility, protection and a plan for when something slips.',
+  hero: {
+    kind: 'browser', title: 'A helpful warning', alt: 'Browser window in which a prompt with customer details is stopped and the user is guided to the approved assistant',
+    url: 'chat.example-ai.com', heading: 'New prompt', lines: [{ k: 'Task', v: 'Write a reply to this customer' }, { k: 'National ID', v: '••••••••••', masked: true }, { k: 'Phone', v: '•••••••••', masked: true }],
+    notice: 'This text contains personal data. Use the company assistant, or remove the marked details.', chips: [{ t: 'Prompt stopped', s: 'high' }, { t: 'Open approved tool', s: 'ok' }],
+  },
+  what: {
+    title: 'Control the risk, *keep the benefit*',
+    paragraphs: [
+      'AI detection and response for the workforce means watching how AI tools are used, spotting risky activity and acting on it quickly. It covers public chatbots, the assistants built into office software, code helpers and AI features inside business applications.',
+      'The aim is not to read everything people write. It is to know which tools are used, to protect certain kinds of information and to help employees make a good choice at the moment it matters.',
+    ],
+    points: [
+      { title: 'Approved tools', desc: 'Company accounts with the right privacy settings.' },
+      { title: 'Protected data', desc: 'Rules for personal, financial and secret information.' },
+      { title: 'Guidance', desc: 'Short messages at the right time, not long policies.' },
+      { title: 'Response', desc: 'A clear process when data has been shared.' },
+    ],
+  },
+  why: {
+    title: 'Where AI use *becomes a risk*',
+    sub: 'Nobody plans a leak. It happens in the middle of ordinary work.',
+    items: [
+      { title: 'A quick copy and paste', desc: 'An employee wants a better email and pastes a full customer record into a private account.' },
+      { title: 'Broad access to files', desc: 'An office assistant finds every document a user can open, including folders that were shared too widely years ago.' },
+      { title: 'Trust in wrong answers', desc: 'Unchecked AI text ends up in a contract, a report or live code.' },
+    ],
+  },
+  features: {
+    title: 'Four layers of *protection*',
+    sub: 'Built from tools you may already own, connected and monitored.',
+    items: [
+      {
+        title: 'Know which AI is in use',
+        desc: 'Web, sign-in and endpoint logs show the AI services in your organisation. New ones appear on a list, where someone can approve, limit or block them.',
+        points: ['A live register of AI tools', 'Risk rating for each provider', 'Company and private accounts told apart where possible'],
+        link: { label: 'Start with a shadow AI review', href: '/services/shadow-ai-visibility' },
+        visual: { kind: 'policy', title: 'AI tool decisions', items: [{ t: 'Company office assistant', tag: 'Approved', s: 'ok' }, { t: 'Translation tool, public text only', tag: 'Limited', s: 'med' }, { t: 'Unknown PDF chatbot', on: false, tag: 'Blocked', s: 'high' }, { t: 'New image generator', tag: 'In review', s: 'info' }] },
+      },
+      {
+        title: 'Protect sensitive data',
+        desc: 'Data protection rules look for ID numbers, card data, health details, source code or your own labels. Depending on the case, the user is warned, asked for a reason or stopped.',
+        points: ['Works in the browser and on the device', 'Recognises Saudi ID, IBAN and card formats', 'Rules differ by department'],
+        link: { label: 'About data security', href: '/platform/data-security' },
+        visual: { kind: 'flow', title: 'What happens to a prompt', left: ['Public text', 'Internal note', 'Customer ID'], center: 'Data check', does: ['Classify', 'Decide'], right: ['Allow', 'Warn', 'Stop'], hot: 'Stop' },
+      },
+      {
+        title: 'Fix permissions first',
+        desc: 'Before you switch on an office assistant, we find folders and sites that too many people can open. Cleaning them up protects you from the assistant and from ordinary curiosity.',
+        points: ['Overshared files and sites listed', 'Owners confirm who needs access', 'Labels for confidential content'],
+        visual: { kind: 'meters', title: 'Folders open to everyone', items: [{ t: 'HR archive', pct: 92, s: 'high', tag: 'Fix first' }, { t: 'Old project sites', pct: 70, s: 'high', tag: 'Fix' }, { t: 'Price lists', pct: 45, s: 'med', tag: 'Review' }, { t: 'Company news', pct: 100, s: 'ok', tag: 'Fine' }] },
+      },
+      {
+        title: 'Detect and respond',
+        desc: 'Unusual AI activity reaches the SOC with its context: who, which tool, what type of data and how much. A playbook covers the next steps, from a friendly message to a formal data breach check.',
+        points: ['Alerts joined with identity and device data', 'Deletion request to the AI provider', 'PDPL assessment when personal data is involved'],
+        link: { label: 'About the platform capability', href: '/platform/ai-detection-response' },
+        visual: { kind: 'playbook', title: 'Personal data shared', items: [{ t: 'Large upload to a public chatbot', type: 'trigger' }, { t: 'Identify the user and the data', type: 'action' }, { t: 'Ask the user to delete the chat', type: 'action' }, { t: 'Report as a data breach?', type: 'approval' }, { t: 'Case closed with a lesson', type: 'done' }] },
+      },
+    ],
+  },
+  steps: {
+    title: 'Roll out AI *safely*',
+    items: [
+      { title: 'Look', desc: 'Find out what is used today and why.' },
+      { title: 'Choose', desc: 'Select approved tools and settings.' },
+      { title: 'Protect', desc: 'Clean permissions and switch on data rules.' },
+      { title: 'Teach', desc: 'Explain the rules with real examples.' },
+      { title: 'Watch', desc: 'Monitor, respond and adjust each quarter.' },
+    ],
+  },
+  useCases: {
+    title: 'Teams and *typical risks*',
+    items: [
+      { title: 'Human resources', desc: 'CVs, salaries and medical notes in AI writing tools.' },
+      { title: 'Legal and contracts', desc: 'Confidential agreements uploaded for a summary.' },
+      { title: 'Software development', desc: 'Source code, keys and customer data in code helpers.' },
+      { title: 'Customer service', desc: 'Personal details in translation and reply tools.' },
+      { title: 'Finance', desc: 'Unpublished results and account numbers.' },
+      { title: 'Management', desc: 'Strategy documents and meeting recordings.' },
+    ],
+  },
+  compare: {
+    title: 'Company account *vs free account*',
+    sub: 'Check the provider’s current terms, because they differ and change over time.',
+    cols: ['', 'Free or private account', 'Managed company account'],
+    rows: [
+      ['Your data for training', 'Often allowed unless switched off', 'Usually excluded by contract'],
+      ['Sign-in', 'Private email and password', 'Company sign-in with MFA'],
+      ['When someone leaves', 'Chats leave with them', 'Access ends with the account'],
+      ['Logs for investigations', 'Not available', 'Available, depending on the plan'],
+      ['Retention and deletion', 'Set by the user', 'Set by the company'],
+    ],
+  },
+  delivery: {
+    title: 'Services behind *this solution*',
+    text: 'We can begin with a small review and add protection step by step.',
+    items: [
+      { type: 'Service', title: 'Shadow AI Visibility Service', desc: 'Find today’s tools, accounts and data flows.', href: '/services/shadow-ai-visibility' },
+      { type: 'Platform', title: 'Secure enterprise browser', desc: 'Control prompts, uploads and copying in the browser.', href: '/platform/enterprise-browser' },
+      { type: 'Raptor Eye', title: 'Central monitoring', desc: 'AI alerts next to identity, device and cloud events.', href: '/services/raptor-eye' },
+      { type: 'Service', title: 'Awareness training', desc: 'Short lessons on safe AI use.', href: '/cybersecurity-services/security-awareness-training' },
+    ],
+  },
+  faqs: [
+    { q: 'Can we stop employees from pasting data into ChatGPT?', a: 'You can greatly reduce it. Data protection rules in the browser or on the device can warn or stop a user when sensitive data is detected. An approved alternative is just as important, so people have a safe way to work.' },
+    { q: 'Should we block AI tools completely?', a: 'Only where the risk is very high. A full block pushes people to private phones. Most organisations allow approved tools, limit some and block the rest.' },
+    { q: 'What should we do before enabling Microsoft 365 Copilot?', a: 'Review file permissions first, because Copilot can show users anything they already have access to. Then label confidential content, set up logging and start with a small group.' },
+    { q: 'How is this different from the AI Detection & Response platform page?', a: 'The platform page explains the technology. This page covers one use of it: helping employees use AI tools safely.' },
+    { q: 'Do you read employees’ prompts?', a: 'Rules can work automatically without a person reading the text. If a case needs a closer look, we agree beforehand who may see it and why.' },
+    { q: 'Does PDPL apply to AI prompts?', a: 'If a prompt contains personal data, then yes, the usual duties apply, including purpose, security and rules on transfers outside the Kingdom. We help you document this with your legal team.' },
+  ],
+};

@@ -1,0 +1,71 @@
+source_url,target_url,status_code,include_subdomains,subpath_matching,preserve_query_string,notes
+# Updated 8 Dec 2026: one VAPT page (/vapt), one SOC Management page (/soc-management) and the Raptor Eye product page (/products/raptor-eye). Every target is a live page, 1 hop. Industry targets are on https://www.raptoreye.net/.
+# ==============================================================================
+# ab-sol.net -> ab-sol.com 1-HOP 301 DOMAIN MIGRATION MAP
+# Upload to Cloudflare Bulk Redirects (or convert to Nginx/Apache 301 rules)
+# ON THE ab-sol.net ZONE/HOST BEFORE LAUNCH.
+# Rules enforce 1-hop redirects (http/https/www/non-www -> https://ab-sol.com/...)
+# Note: Run a full crawl of ab-sol.net (Screaming Frog + GSC + Ahrefs top linked)
+# in Month 0 and append any extra PDFs/blogs/query URLs below before cutover.
+# ==============================================================================
+https://ab-sol.net/,https://ab-sol.com/,301,true,false,true,Root homepage (www/non-www/http normalized via Cloudflare Always Use HTTPS + include_subdomains)
+https://ab-sol.net/about,https://ab-sol.com/about,301,true,false,false,About page
+https://ab-sol.net/about-us,https://ab-sol.com/about,301,true,false,false,Legacy About alias
+https://ab-sol.net/our-team,https://ab-sol.com/about,301,true,false,false,Legacy Team alias
+https://ab-sol.net/careers,https://ab-sol.com/about,301,true,false,false,Legacy Careers alias
+https://ab-sol.net/compliance-certificates,https://ab-sol.com/compliance-certificates,301,true,false,false,ISO certificates page
+https://ab-sol.net/contact,https://ab-sol.com/contact,301,true,false,false,Contact page
+https://ab-sol.net/get-quote,https://ab-sol.com/contact,301,true,false,false,Quote to Contact page
+https://ab-sol.net/products,https://ab-sol.com/products/raptor-eye,301,true,false,false,Legacy products hub
+https://ab-sol.net/services,https://ab-sol.com/,301,true,false,false,Legacy services hub
+https://ab-sol.net/best-inventory,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/inventory-management-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/document-management-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/dms,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/time-attendance,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/Time-Attendance,https://ab-sol.com/,301,true,false,false,1-hop SA canonical (legacy mixed case)
+https://ab-sol.net/time-attendance-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/attendance-management-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/procurement-automation,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ai-development-outsourcing,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/maximo-outsourcing,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/healthcare-services-outsourcing,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/quality-assurance-testing-services,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/Testing-Services,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/testing-services,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ibm-solutions,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/anti-money,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/auction-bidding,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/billing,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/account-statement,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/cash-in-transit,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/federal-reporting,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ipo,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/IPO,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/mci-link,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical (SA-only)
+https://ab-sol.net/customer-account-master-data,https://www.raptoreye.net/industry-banking,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/smartonco,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/Smartonco,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/SmartOnco,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/medical-registry,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/medical-healthcare-industries-solutions,https://www.raptoreye.net/industry-healthcare,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/servers,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/servers-card,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/storages,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/network,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/raptor-eye,https://ab-sol.com/products/raptor-eye,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/cyber-security,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/VAPTServices,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/vapt-services,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ccc,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ccc-compliance,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ccc-plus,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/nca-ecc,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/ciso-services,https://ab-sol.com/vapt,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/visage-erp,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/case-management-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/legal-case-management-system,https://ab-sol.com/,301,true,false,false,1-hop SA canonical
+https://ab-sol.net/Software-Development,https://ab-sol.com/,301,true,false,false,Legacy dev hub
+https://ab-sol.net/Web-Development,https://ab-sol.com/,301,true,false,false,Legacy web hub
+https://ab-sol.net/mobile-app,https://ab-sol.com/,301,true,false,false,Legacy mobile hub
+https://ab-sol.net/*,https://ab-sol.com/,301,true,true,false,Catch-all fallback ONLY for unmapped legacy paths (keep lowest priority!)

@@ -1,0 +1,393 @@
+// Long-form guides + extra FAQs for Other Solutions pages.
+
+export const OTHER_ARTICLES = {
+  /* ------------------------------------------------------------------ */
+  'case-management-system': {
+    article: {
+      heading: 'Case management software: a complete guide for legal, HR and compliance teams',
+      updated: '2026-12',
+      takeaways: [
+        'Case management software tracks every case from intake to closure — with tasks, documents, deadlines and communication in one place.',
+        'It suits legal matters, customer complaints, HR investigations and compliance cases.',
+        'Automated workflows can remove up to 60% of manual work.',
+        'Integrations with Microsoft 365, Google Workspace, Salesforce, DocuSign and others keep work in familiar tools.',
+        'Plans start at $99 per month, with an on-premise option for enterprises ([see pricing](/enterprise-solutions/case-management-system-in-saudi-arabia)).',
+      ],
+      sections: [
+        { h: 'What is case management software?', p: [
+          'Case management software is a system that organises work around "cases" — a complaint, a legal matter, an HR investigation, an insurance claim or a compliance issue — rather than around emails or files. Each case has an owner, a status, deadlines, tasks, documents, communications and a history, so nothing falls through the cracks and anyone authorised can see where it stands.',
+          'Our [Case Management System (CMS)](/enterprise-solutions/case-management-system-in-saudi-arabia) provides case tracking, client management, calendar and scheduling, document management, billing and invoicing, and analytics on one platform.',
+        ] },
+        { h: 'The case lifecycle', list: [
+          '**Intake:** a case is created through a structured form, email or portal.',
+          '**Assessment:** it is reviewed, prioritised and assigned to the right person.',
+          '**Investigation:** evidence and documents are gathered and recorded.',
+          '**Resolution:** a decision is made and communicated.',
+          '**Closure and archive:** the case is closed and records are retained securely.',
+        ] },
+        { h: 'Who uses case management software?', p: [
+          'Law firms and legal departments track matters and hearings; HR teams manage grievances and investigations; customer service teams resolve complaints; insurers handle claims; healthcare providers follow up patient issues; and compliance and audit teams document findings. Law firms that need deeper practice management — trust accounts, matter billing and client portals — can use our dedicated [Legal Case Management System](/enterprise-solutions/legal-case-management-in-saudi-arabia).',
+        ] },
+        { h: 'Key features explained', p: [
+          '**Case tracking** gives real-time status, priority and deadline management with full history. **Client management** keeps profiles, communication history and relationships. **Calendar and scheduling** handles appointments, hearings and team calendars with reminders. **Document management** offers upload, version control, secure sharing and templates — and can connect to our full [Document Management System](/business-applications/document-management-system-in-saudi-arabia) for organisation-wide archiving. **Billing and invoicing** tracks time and generates invoices, which in Saudi Arabia can follow [ZATCA e-invoicing](/banking-finance/billing-tax-automation-in-saudi-arabia). **Analytics** reports case performance, staff productivity and revenue.',
+        ] },
+        { h: 'Modules that extend the platform', list: [
+          '**Case intake** for structured, consistent case creation.',
+          '**Task management** to assign and track work across the team.',
+          '**Communication** with email and SMS integration.',
+          '**eDiscovery** tools for electronic evidence.',
+          '**Compliance tracking** for regulatory requirements.',
+          '**Client portal** for self-service updates and document exchange.',
+        ] },
+        { h: 'Integrations', p: [
+          'The system integrates with Microsoft Office, Outlook and Teams, Google Workspace, Salesforce, QuickBooks, DocuSign, Adobe Sign, Slack and Dropbox, so teams keep working in the tools they know. Corporate data such as commercial registrations can be checked through [MCI Link](/banking-finance/mci-link-in-saudi-arabia), and AML-related investigations can link to our [AML case workflow](/banking-finance/anti-money-laundering-in-saudi-arabia).',
+        ] },
+        { h: 'Security and compliance', p: [
+          'Case files often contain personal and confidential information. The platform uses encryption, role-based access and a complete audit trail. In Saudi Arabia, personal data handling should follow the Personal Data Protection Law overseen by [SDAIA](https://sdaia.gov.sa). For on-premise deployments we can provide [servers](/infrastructure/enterprise-servers-in-saudi-arabia) and [storage](/infrastructure/enterprise-storage-in-saudi-arabia), and monitor the environment with [Raptor Eye](/enterprise-solutions/raptor-eye-cybersecurity).',
+        ] },
+        { h: 'Pricing', p: [
+          'Starter costs $99 per month for up to 5 users and 500 cases a year; Professional costs $199 per month for up to 25 users and 2,000 cases a year, with API access and custom workflows; Enterprise is priced to your requirements with unlimited users and cases, a dedicated manager, 24/7 support and an on-premise option.',
+        ] },
+        { h: 'How to choose case management software', list: [
+          'Map your case types and the steps each one follows today.',
+          'Check that workflows, forms and reports can be configured without code.',
+          'Confirm integrations with email, calendar, e-signature and finance tools.',
+          'Review security: access control, encryption, audit trail and hosting options.',
+          'Pilot with one team before rolling out across the organisation.',
+        ] },
+        { h: 'Common mistakes when introducing case management', p: [
+          'Copying paper forms field by field instead of simplifying them; letting each team invent its own statuses; forgetting to migrate open cases; and leaving email as a side channel so the case history is incomplete. A short design phase and clear status definitions avoid these problems.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**Case:** a unit of work with an owner, status and history.',
+          '**SLA:** the target time to respond to or resolve a case.',
+          '**eDiscovery:** identifying and producing electronic evidence.',
+          '**Audit trail:** a record of every action taken on a case.',
+        ] },
+        {"h": "Benefits at a glance", "list": ["**Efficiency:** up to 60% less manual work through automated workflows.", "**Organisation:** every case, document and message in one searchable place.", "**Communication:** clients and staff updated by email, SMS and portal.", "**Control:** SLAs, audit trails and reports for managers and auditors."], "p": ["Teams that move from email and spreadsheets typically notice the difference first in visibility: managers can finally see open cases, ageing and workload by person without asking for status updates."]},
+        {"h": "Next steps", "p": ["List your case types and the teams involved, and we will configure a trial with your own workflows. For data protection obligations in the Kingdom, see the [Personal Data Protection Law guidance from SDAIA](https://sdaia.gov.sa) and ask us how the platform supports them."]},
+        {"h": "A closer look at what a case is", "p": ["A case is any piece of work that has a beginning, a set of steps, people involved, documents and a final outcome. In legal teams it may be a lawsuit or contract dispute; in HR, a grievance or disciplinary matter; in compliance, an investigation or regulatory inquiry; in customer service, a complaint. Case management software gives each of these a single record that holds every task, note, document, deadline and decision, so anyone with permission can see exactly where things stand without searching through emails and shared drives."]},
+        {"h": "Three real-world scenarios", "p": ["**Employee grievance.** An HR officer opens a case, records the complaint, assigns an investigator and schedules interviews. Every note and document is stored with restricted access, and the final decision is recorded with reasons.", "**Regulatory inquiry.** A bank's compliance team receives a regulator's request. A case tracks the deadline, assigns tasks to business units and gathers evidence, so the response is complete and on time.", "**Customer complaint escalation.** A complaint is escalated to the legal team. The full history moves with it, so lawyers see the context immediately."]},
+        {"h": "Email and spreadsheets vs case management software", "p": ["Teams often manage cases in email folders and spreadsheets. Information is scattered, deadlines are tracked manually and handovers lose context when staff change roles. Reporting means compiling data by hand. Case management software replaces this with structured records, automated reminders, standard workflows and real-time dashboards, giving managers visibility and staff a clear view of their workload."]},
+        {"h": "Workflow and automation", "p": ["Configurable workflows define the steps for each case type: intake, triage, assignment, investigation, review and closure. Rules assign cases by type, location or workload, set due dates based on service levels and escalate overdue items. Templates generate standard letters and notices automatically. Automation reduces administrative effort and makes sure every case follows the agreed process."]},
+        {"h": "Document management and evidence", "p": ["Cases generate documents: complaints, statements, contracts, emails and reports. Integrated [document management](/business-applications/document-management-system-in-saudi-arabia) stores them with version control, metadata and full-text search. Access rules limit sensitive evidence to authorised users, and audit logs record who viewed or changed each item, supporting legal hold and evidential requirements."]},
+        {"h": "Confidentiality and access control", "p": ["Many cases involve sensitive personal information. Role-based access, case-level restrictions, conflict checks and audit trails protect confidentiality. Data handling should follow the [Personal Data Protection Law](https://sdaia.gov.sa/en/SDAIA/about/Pages/RegulationsAndPolicies.aspx), and security controls should align with international standards such as [ISO/IEC 27001](https://www.iso.org/standard/27001)."]},
+        {"h": "Reporting and analytics", "p": ["Dashboards show open cases by type, owner and age, overdue tasks, outcomes and trends. Managers can spot bottlenecks, balance workloads and identify recurring issues, such as repeated complaints about one process, that point to root causes worth fixing."]},
+        {"h": "Integration with other systems", "p": ["Case management connects to HR systems for employee data, CRM for customer details, email for correspondence, e-signature tools for approvals and finance systems for costs. In legal environments, it links to [legal case management](/enterprise-solutions/legal-case-management-in-saudi-arabia) and court portals. Integration removes double entry and keeps information consistent."]},
+        {"h": "Measuring success", "p": ["Useful measures include average time to close cases, percentage closed within target, overdue tasks, case volumes by type and outcome, and user satisfaction. Comparing these before and after implementation shows the value delivered."]},
+        {"h": "Frequently overlooked requirements", "p": ["Teams often overlook data migration from old systems, Arabic and English templates, mobile access and retention rules. Planning these early ensures the system fits how people actually work and meets record-keeping obligations."]},
+        {"h": "Governance and process ownership", "p": ["Each case type needs an owner who defines its workflow, fields and service levels and approves changes. Without clear ownership, configurations drift and reporting loses meaning."]},
+        {"h": "Getting started", "p": ["Start with one high-volume or high-risk case type, map its current process, configure the workflow and pilot with a small team. Expand to other case types once the first is stable. To discuss a pilot, [contact our team](/contact)."]},
+        {"h": "Benefits for each team", "p": ["Legal teams gain control over deadlines and evidence. HR teams handle sensitive employee matters consistently and fairly, with records that stand up to scrutiny. Compliance teams respond to regulators on time with complete documentation. Customer service teams resolve escalations faster because context travels with each case. Managers in every team see workloads, bottlenecks and outcomes, and leaders gain confidence that important matters are not slipping through the cracks."]},
+        {"h": "Trends in case management", "p": ["Low-code configuration is letting business teams design their own case types and workflows without waiting for developers. AI is starting to summarise case histories, suggest next steps and classify incoming requests. Mobile access and self-service portals allow employees and customers to open and follow cases themselves. These trends make case management faster to adopt and more useful across the organisation."]},
+        {"h": "Questions to ask vendors", "p": ["Ask how easily case types and workflows can be configured, how access to sensitive cases is controlled, whether Arabic templates are supported, which integrations are available, how data is migrated from current tools and what reporting comes as standard."]},
+        {"h": "Who benefits most", "p": ["Legal departments, HR teams, compliance and audit functions, customer complaints units and government bodies handling citizen requests gain the most, especially where case volumes are rising and email-based tracking is no longer reliable."]},
+        {"h": "Cost considerations", "p": ["Costs include licences or subscriptions, configuration, data migration, integration, training and support. Savings come from less administrative time, fewer missed deadlines and better use of staff capacity."]},
+        {"h": "Support after go-live", "p": ["Ongoing support covers new case types, workflow changes, user training for new staff, upgrades and help with reporting as the organisation's needs evolve over time."]},
+        {"h": "Mobile and remote access", "p": ["Investigators, HR officers and lawyers often work away from their desks. Secure mobile access lets them review cases, add notes and approve steps from anywhere, keeping work moving."]},
+        { h: 'Why Absolute Solutions', p: [
+          'We are an [IT company in Riyadh](/) that has built business applications since 2003 ([about us](/about)). Our [QA team](/business-applications/quality-assurance-testing) tests each configuration, and our support team is available 24/7 for enterprise customers. Request a demo or start a trial.',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'Is there a free trial?', a: 'Yes. You can request a trial or demo through our contact form, and we will set it up with sample case types.' },
+      { q: 'Can we customise case types and workflows?', a: 'Yes. Case types, forms, statuses and workflows are configurable; the Professional plan adds custom workflows and API access.' },
+      { q: 'Can the software handle customer complaints?', a: 'Yes. Complaints follow the same intake, assignment, investigation, resolution and closure lifecycle, with SLAs and reporting.' },
+      { q: 'Does it support SMS notifications?', a: 'Yes. Email and SMS integration keeps clients and staff informed about case updates.' },
+      { q: 'Can we migrate cases from spreadsheets or another system?', a: 'Yes. Open and historical cases can be migrated during onboarding.' },
+      { q: 'What reports are available?', a: 'Case performance, staff productivity, revenue analysis and custom reports.' },
+      { q: 'Is my data secure?', a: 'Yes. Data is encrypted, access is role-based and every action is recorded in an audit trail.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  'legal-case-management-system': {
+    article: {
+      heading: 'Legal case management software: running a modern law firm in the cloud',
+      updated: '2026-12',
+      takeaways: [
+        'Legal case management software organises matters, clients, deadlines, documents and billing for law firms and legal departments.',
+        'Our LCMS is cloud-based, with 10 modules, client and staff portals, time billing and trust accounts.',
+        'Role-based access protects client confidentiality — attorneys see only their matters.',
+        'Outlook integration keeps email and calendar in sync.',
+        'Saudi court services increasingly run digitally through the [Ministry of Justice](https://www.moj.gov.sa) and [Najiz](https://najiz.sa).',
+      ],
+      sections: [
+        { h: 'What is legal case management software?', p: [
+          'Legal case management software — also called legal practice or matter management software — is a system that gives a law firm or in-house legal team one place for every matter: parties, court, status, deadlines, tasks, documents, communications, time and invoices. It replaces scattered spreadsheets, shared drives and paper diaries, and gives partners real visibility of workload and revenue.',
+          'Our [Legal Case Management System (LCMS)](/enterprise-solutions/legal-case-management-in-saudi-arabia) is cloud-based and designed for small and medium-sized firms and in-house departments.',
+        ] },
+        { h: 'The ten modules', list: [
+          '**Case management** — matters from opening to closure.',
+          '**Client management and portal** — profiles, communication log and self-service access.',
+          '**Staff management and portal** — attorneys, paralegals and support staff with roles.',
+          '**User management** — permissions, access control and audit trail.',
+          '**Firm management** — settings, practice areas and departments.',
+          '**Messaging** — internal and client communication with notifications.',
+          '**Document upload** — secure storage, sharing and version control.',
+          '**Billing and cash flow** — invoices, time billing and payment records.',
+          '**Outlook integration** — email, calendar and meeting sync.',
+          '**Reports and analytics** — cases, revenue, performance and leads.',
+        ] },
+        { h: 'Managing matters and deadlines', p: [
+          'Every matter records the parties, court, practice area — civil, criminal, corporate, family and more — status and assigned attorneys. Court dates, hearings and filing deadlines are tracked per case, related matters can be linked, and the system keeps an automatic history of everything that happens. Upcoming and recent events appear on calendar views so nobody misses a hearing.',
+        ] },
+        { h: 'Billing, time and trust accounts', p: [
+          'Time is tracked and billed per matter and per attorney; invoices itemise fees and disbursements; expenses are recorded and recovered per case; and trust accounts hold client retainers separately. Cash flow reports show outstanding payments and forecast collections. Firms in Saudi Arabia can issue compliant invoices with our [ZATCA billing software](/banking-finance/billing-tax-automation-in-saudi-arabia).',
+        ] },
+        { h: 'Client and staff portals', p: [
+          'Clients log in to see case status, documents and invoices, reducing routine calls. Staff see only the matters assigned to them, which protects confidentiality, and firm members can be invited to access cases from anywhere. Contacts for clients and opposing parties are kept in one directory.',
+        ] },
+        { h: 'Security and confidentiality', p: [
+          'Legal data is among the most sensitive any organisation holds. LCMS uses granular role-based access control, audit trails, secure cloud storage and automatic backup. Personal data should be handled in line with Saudi Arabia\'s Personal Data Protection Law, overseen by [SDAIA](https://sdaia.gov.sa). For firms that need extra protection, our [Raptor Eye platform](/enterprise-solutions/raptor-eye-cybersecurity) adds identity, privileged access and threat monitoring.',
+        ] },
+        { h: 'LCMS or general case management?', p: [
+          'If your work is legal practice — matters, courts, time billing and trust accounts — LCMS is the right fit. If you manage complaints, HR or compliance cases across departments, our general [Case Management System](/enterprise-solutions/case-management-system-in-saudi-arabia) may suit better. Corporate legal teams often combine LCMS with [MCI Link](/banking-finance/mci-link-in-saudi-arabia) for commercial registration data and our [Document Management System](/business-applications/document-management-system-in-saudi-arabia) for contracts.',
+        ] },
+        { h: 'Dashboards that partners actually use', p: [
+          'The dashboard shows a revenue summary with weekly and historical comparison, a case summary with closed case value, total clients and active cases, pending, overdue and completed tasks, and lead management reporting on prospects and conversion. Custom reports cover management, compliance and billing.',
+        ] },
+        { h: 'Moving to LCMS', list: [
+          'Agree practice areas, matter statuses and roles.',
+          'Import clients, open matters and key documents.',
+          'Connect Outlook calendars and email.',
+          'Train attorneys, paralegals and finance staff.',
+          'Invite clients to the portal once data is in place.',
+        ] },
+        { h: 'Common mistakes law firms make', p: [
+          'Running parallel spreadsheets after go-live; skipping time entry discipline so billing remains manual; giving everyone access to every matter; and not using the client portal, so phone calls continue. Clear rules in the first month make the system the single source of truth.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**Matter:** a legal case or engagement for a client.',
+          '**Trust account:** client money held separately from the firm\'s own funds.',
+          '**Disbursement:** a cost paid on the client\'s behalf and recharged.',
+          '**Conflict check:** confirming a new matter does not conflict with existing clients.',
+        ] },
+        {"h": "Benefits for partners, attorneys and clients", "list": ["**Faster and simpler** operations, so attorneys focus on legal work.", "**Secure and compliant** handling of client information with role-based access.", "**Full visibility** of cases, revenue and team performance.", "**Cloud-based** — no servers to buy, automatic updates and backups."], "p": ["Firms that want stronger document control can connect LCMS with our [Document Management System](/business-applications/document-management-system-in-saudi-arabia), and firms rostering support staff across offices can use our [time and attendance system](/business-applications/time-attendance-system-in-saudi-arabia). For corporate clients, contract and registration data can be checked via [MCI Link](/banking-finance/mci-link-in-saudi-arabia)."]},
+        {"h": "A closer look at legal practice management", "p": ["Running a law firm or in-house legal department involves far more than legal work. Matters must be opened with conflict checks, clients and parties recorded, deadlines and hearings tracked, documents drafted and filed, time recorded, invoices issued and payments collected. Legal case management software brings all of this into one system, so lawyers spend more time on legal work and less on administration, and partners have a clear view of the practice."]},
+        {"h": "Three real-world scenarios", "p": ["**Litigation matter.** A new lawsuit is opened. The system runs a conflict check, records the court, case number and hearing dates, sends reminders before deadlines and stores pleadings with version history.", "**In-house contracts.** A corporate legal team manages hundreds of contracts. Each is linked to its business owner, renewal date and obligations, and alerts prompt review before renewal.", "**Billing at month end.** Lawyers record time throughout the month. Draft invoices are generated automatically, reviewed by partners and sent with ZATCA-compliant e-invoices."]},
+        {"h": "Generic tools vs legal-specific software", "p": ["Many firms start with spreadsheets, calendars and shared folders. These tools are not built for conflict checks, court deadlines, trust accounting or legal billing. Legal-specific software models matters, parties and court events natively, applies legal workflows and produces the reports partners need, which reduces risk and saves time."]},
+        {"h": "Deadlines, hearings and court integration", "p": ["Missed deadlines are one of the biggest risks in legal practice. The system calculates deadlines from rules, records hearings and adjournments, sends reminders to the right lawyers and shows each person's calendar. In Saudi Arabia, many court services are available through the [Ministry of Justice's Najiz portal](https://najiz.sa/), and recording its reference numbers and outcomes in the matter keeps information complete."]},
+        {"h": "Time recording and billing", "p": ["Accurate time recording drives revenue. Lawyers log time from desktop or mobile against matters and tasks, with timers and narrative templates. Billing supports hourly, fixed fee, retainer and success-fee arrangements. Invoices follow [ZATCA e-invoicing requirements](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx), and reports show work in progress, realisation and collections."]},
+        {"h": "Document drafting and management", "p": ["Templates for contracts, letters, pleadings and powers of attorney save drafting time and improve consistency. Integrated [document management](/business-applications/document-management-system-in-saudi-arabia) stores every version with metadata, full-text search and access control, so the right document is always easy to find."]},
+        {"h": "Client portal and communication", "p": ["Clients expect updates without having to call. A secure portal lets them see matter status, upcoming hearings, shared documents and invoices, and send messages. This improves client satisfaction and reduces routine calls to lawyers and staff."]},
+        {"h": "Protecting client confidentiality", "p": ["Legal data is highly confidential. Role-based access, matter-level restrictions, ethical walls, encryption, multi-factor authentication and audit logs protect clients. Hosting choices should consider data residency and professional obligations under the rules of the [Saudi Bar Association](https://sba.gov.sa/en/)."]},
+        {"h": "Reporting for partners and managers", "p": ["Dashboards show open matters, upcoming deadlines, lawyer utilisation, billed and unbilled time, collections and profitability by client or practice area. These insights support better decisions on pricing, staffing and business development."]},
+        {"h": "Frequently overlooked requirements", "p": ["Firms often overlook data migration of historical matters, Arabic document templates, mobile access for lawyers in court and training for support staff. Addressing these early improves adoption."]},
+        {"h": "Measuring success", "p": ["Useful measures include missed deadline incidents, time recorded per lawyer, billing cycle time, days to collect, matter turnaround and client satisfaction."]},
+        {"h": "Getting started", "p": ["Begin by mapping current matter intake, deadline tracking and billing processes, then configure and pilot with one practice group. Expand firm-wide once workflows are proven. To arrange a demonstration, [contact our team](/contact)."]},
+        {"h": "Benefits for lawyers, partners and clients", "p": ["Lawyers gain more time for legal work, fewer missed deadlines and quick access to every document. Partners see profitability, utilisation and collections without waiting for month-end reports. Support staff handle filing, scheduling and billing with less effort. Clients receive faster updates and clearer invoices, which strengthens trust and loyalty. Together, these benefits help a firm grow without adding administrative staff at the same rate."]},
+        {"h": "Knowledge management", "p": ["A firm's experience is one of its most valuable assets. Searching past matters, precedents, opinions and templates helps lawyers reuse good work instead of starting again. Tagging documents by practice area, court and issue makes this knowledge easy to find, and access controls ensure confidentiality between clients is preserved."]},
+        {"h": "Trends in legal technology", "p": ["Cloud practice management, e-signatures, AI-assisted drafting and review, and online court services are changing legal work. Saudi Arabia's digital justice services have moved many court processes online, and firms that integrate these services into their practice management gain speed and accuracy."]},
+        {"h": "Questions to ask vendors", "p": ["Ask how conflict checks work, whether Arabic templates and Hijri dates are supported, how ZATCA e-invoicing is handled, where data is hosted, what mobile access is available and how historical matters are migrated."]},
+        {"h": "Who benefits most", "p": ["Law firms of all sizes, in-house legal departments in banks and corporations, and government legal units gain the most, particularly when matter volumes are growing and deadlines, documents and billing are managed across several disconnected tools."]},
+        {"h": "Cost considerations", "p": ["Costs include per-user subscriptions or licences, configuration, migration, integrations and training. Gains come from higher billed time, faster billing and collection cycles, and reduced risk from missed deadlines, which together often repay the investment quickly."]},
+        {"h": "Support after go-live", "p": ["Ongoing support should cover template updates, new practice areas, regulatory changes such as e-invoicing updates, user training for new joiners and upgrades. A responsive partner keeps the system aligned with how the firm actually works as it grows and changes."]},
+        {"h": "Mobile access in court", "p": ["Lawyers spend much of their day in court or client meetings. Secure mobile access lets them check hearing details, review documents, record time and update matters on the spot, so nothing waits until they return to the office and records stay current throughout the day."]},
+        { h: 'Why Absolute Solutions', p: [
+          'We are a Riyadh [software company](/about) with 20+ years of experience and a range of [business applications](/saudi-arabia). LCMS is delivered as SaaS with no infrastructure to buy, automatic updates and local support. Our [QA team](/business-applications/quality-assurance-testing) tests every release. Ask for a free assessment of your current practice management.',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'Is LCMS suitable for a small law firm?', a: 'Yes. LCMS is designed primarily for small and medium-sized law firms, with cloud delivery so there is no infrastructure to manage.' },
+      { q: 'Can in-house legal departments use LCMS?', a: 'Yes. In-house teams use it to manage matters, deadlines, documents and outside counsel costs.' },
+      { q: 'Does LCMS support Arabic case details?', a: 'Case records can hold Arabic parties, courts and notes; tell us your language requirements during the demo.' },
+      { q: 'Can we track court hearings and filing deadlines?', a: 'Yes. Court dates, hearings and filing deadlines are tracked per case and shown on calendar views with reminders.' },
+      { q: 'How is client confidentiality protected?', a: 'Role-based access ensures staff see only their assigned matters, and every action is recorded in the audit trail.' },
+      { q: 'Can we import our existing clients and matters?', a: 'Yes. We import clients, open matters and key documents during onboarding.' },
+      { q: 'How is LCMS priced?', a: 'Pricing depends on users and modules; request a quote and we will propose the right plan for your firm.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  'raptor-eye': {
+    article: {
+      heading: 'Cybersecurity platform for Saudi Arabia: how Raptor Eye unifies SIEM, SOAR and compliance',
+      updated: '2026-12',
+      takeaways: [
+        'A cybersecurity platform combines detection, response, access control and compliance in one system instead of many separate tools.',
+        'Raptor Eye delivers 12 modules — SIEM, SOAR, threat intelligence, XDR, IAM, PAM, NAC, MDM, NMS, patch management, DLP integration and brand protection.',
+        'It is NCA approved, ISO/IEC 27001:2022 certified and built in Saudi Arabia.',
+        'Compliance coverage includes [NCA ECC](https://nca.gov.sa), the SAMA Cyber Security Framework, ISO 27001, PCI-DSS, HIPAA and [NIST](https://www.nist.gov/cyberframework).',
+        'Detections map to [MITRE ATT&CK](https://attack.mitre.org) so analysts understand attacker behaviour.',
+      ],
+      sections: [
+        { h: 'What is a cybersecurity platform?', p: [
+          'A cybersecurity platform is a single system that collects security data, detects threats, automates response, controls who and what can access the network, and produces evidence for regulators. Instead of buying and integrating a SIEM, a SOAR tool, an identity system, network access control and compliance software separately, a platform provides them together with one console and one data model.',
+          '[Raptor Eye](/enterprise-solutions/raptor-eye-cybersecurity) is the one-stop-shop cybersecurity platform from Absolute Solutions, built and operated in Saudi Arabia and used in 14+ countries.',
+        ] },
+        { h: 'Detect and respond', p: [
+          'The **SIEM** collects logs from 50+ sources, detects threats in real time and maps them to MITRE ATT&CK. **SOAR** automates response using TheHive for case management, Cortex for analysis, Shuffle for playbooks and MISP for threat sharing. **Threat intelligence** checks more than a million indicators of compromise daily, with YARA rules and retroactive log scanning. **XDR** correlates detections across endpoint, network, cloud and email and triggers response automatically.',
+        ] },
+        { h: 'Manage devices and the network', p: [
+          '**MDM/UEM** enrols and secures every phone, tablet, laptop and server, including remote wipe. **Network monitoring** discovers devices automatically and watches SNMP, BGP/OSPF and NetFlow. **Patch management** scores vulnerabilities by CVE priority and deploys fixes automatically with compliance evidence, and **DLP integration** connects to third-party data loss prevention tools. These capabilities pair with the network design work of our [infrastructure team](/infrastructure/network-infrastructure-in-saudi-arabia) and the [servers](/infrastructure/enterprise-servers-in-saudi-arabia) and [storage](/infrastructure/enterprise-storage-in-saudi-arabia) we supply.',
+        ] },
+        { h: 'Control access', p: [
+          '**IAM** provides MFA, single sign-on and role-based access across the identity lifecycle. **PAM** controls privileged accounts with session recording and just-in-time access, and supports post-quantum cryptography. **NAC** lets only authorised, healthy devices connect, with VLAN segmentation and guest portals.',
+        ] },
+        { h: 'Compliance built in for Saudi regulators', p: [
+          'Saudi organisations work under the [National Cybersecurity Authority](https://nca.gov.sa) Essential Cybersecurity Controls (ECC) and, for critical systems, additional controls; banks also follow the [SAMA](https://www.sama.gov.sa) Cyber Security Framework. Raptor Eye maps its controls and evidence to NCA ECC, NCA CCC, SAMA, ISO 27001:2022, HIPAA, PCI-DSS v4.0, GDPR, NIST, SOC 2 and CCC+, so audits use evidence the platform generates automatically.',
+        ] },
+        { h: 'IoT and OT security', p: [
+          'Factories, utilities and smart buildings rely on operational technology. Raptor Eye covers IoT and OT protocols including MQTT, Modbus, OPC-UA, CoAP and AMQP, bringing industrial networks into the same view as IT. Asset-intensive organisations often pair this with [IBM Maximo](/business-applications/maximo-outsourcing) for maintenance.',
+        ] },
+        { h: 'Who uses Raptor Eye', p: [
+          'Banks protect systems such as [AML](/banking-finance/anti-money-laundering-in-saudi-arabia), [billing](/banking-finance/billing-tax-automation-in-saudi-arabia) and [cash-in-transit tracking](/banking-finance/cash-in-transit-tracker-in-saudi-arabia); hospitals protect [clinical systems](/healthcare/hospital-information-systems-in-saudi-arabia); government entities meet NCA requirements; SMEs gain enterprise-grade protection without building a SOC; and managed service providers use multi-tenancy to protect many clients from one login, with white-label dashboards.',
+        ] },
+        { h: '24/7 SOC and expert team', p: [
+          'Technology is backed by people: a team of 60+ cybersecurity experts with more than 85 years of combined experience and 24/7 SOC monitoring. Our [security testing team](/business-applications/quality-assurance-testing) adds VAPT, and brand protection watches for fake domains and phishing that use your name.',
+        ] },
+        { h: 'How to evaluate a cybersecurity platform', list: [
+          'Coverage: does one platform replace several tools, and do modules share data?',
+          'Compliance: are NCA ECC and SAMA controls mapped with automatic evidence?',
+          'Response: can playbooks contain threats without waiting for an analyst?',
+          'Local presence: is the vendor accountable and reachable in the Kingdom?',
+          'Proof: watch a live demo against realistic attacks, not slides.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**SIEM:** security information and event management — collecting and correlating logs.',
+          '**SOAR:** security orchestration, automation and response — playbooks for incidents.',
+          '**XDR:** extended detection and response across endpoint, network, cloud and email.',
+          '**PAM:** privileged access management for administrator accounts.',
+        ] },
+        {"h": "Benefits of one platform instead of many tools", "list": ["**Lower cost and complexity** — one console, one data model, one contract.", "**Faster response** — detection and automated playbooks work on the same data.", "**Audit-ready evidence** — compliance reports generated from live controls.", "**360° coverage** — IT, cloud, IoT and OT in a single view."], "p": ["Security teams in many organisations spend more time integrating tools than stopping attacks. A unified platform reverses that balance, which is why Raptor Eye was designed as one product rather than a bundle of separate licences. It also protects the business applications we deliver, from [procurement](/business-applications/procurement-automation-in-saudi-arabia) to [document management](/business-applications/document-management-system-in-saudi-arabia)."]},
+        {"h": "A closer look at security operations", "p": ["A security operations centre (SOC) watches an organisation's systems for signs of attack, investigates suspicious activity and responds to incidents. It relies on collecting logs from servers, networks, endpoints, cloud services and applications, correlating them to detect threats and acting quickly when something is found. Raptor Eye brings SIEM for collection and detection, SOAR for automated response and compliance reporting into one platform, so analysts work from one console rather than switching between many tools."]},
+        {"h": "Three real-world scenarios", "p": ["**Suspicious login.** A user signs in from an unusual country shortly after a normal login. Correlation rules raise an alert, a playbook disables the session and notifies the analyst, who confirms with the user and resets credentials.", "**Malware on an endpoint.** Endpoint detection reports malware. The platform isolates the device, collects evidence and opens a ticket, cutting response time from hours to minutes.", "**Compliance audit.** An auditor asks for evidence of log monitoring. Ready-made reports mapped to NCA controls show coverage, alerts and response times."]},
+        {"h": "Separate tools vs a unified platform", "p": ["Many organisations run separate tools for log collection, threat detection, ticketing and compliance reporting. Analysts lose time switching between consoles, data is duplicated and context is lost. A unified platform correlates data in one place, runs response playbooks automatically and produces compliance reports from the same evidence, improving speed and reducing cost."]},
+        {"h": "Detection engineering", "p": ["Effective detection depends on good rules. Mapping detections to the [MITRE ATT&CK framework](https://attack.mitre.org/) shows which attacker techniques are covered and where gaps remain. Rules are tuned over time to reduce false positives, and threat intelligence feeds add indicators of known attacks. Regular reviews keep detection aligned with new threats."]},
+        {"h": "Automated response with SOAR", "p": ["Playbooks automate repetitive response steps: enriching alerts with threat intelligence, isolating devices, blocking IP addresses, disabling accounts and notifying stakeholders. Analysts approve high-impact actions while routine ones run automatically. Automation lets small teams handle large alert volumes without burning out."]},
+        {"h": "Compliance in Saudi Arabia", "p": ["Organisations must meet the [NCA Essential Cybersecurity Controls](https://nca.gov.sa/en/) and, for regulated sectors, additional requirements such as the SAMA Cyber Security Framework. Monitoring, logging, incident management and reporting are central to these frameworks. Raptor Eye maps evidence to controls, making audits faster and gaps visible."]},
+        {"h": "Log sources and coverage", "p": ["Visibility depends on collecting the right logs: firewalls and [network devices](/infrastructure/network-infrastructure-in-saudi-arabia), [servers](/infrastructure/enterprise-servers-in-saudi-arabia), Active Directory, endpoints, email, cloud services and key business applications. A coverage review identifies missing sources and prioritises those most valuable for detection."]},
+        {"h": "Measuring SOC performance", "p": ["Key measures include mean time to detect, mean time to respond, alert volumes and false positive rates, coverage of critical assets and ATT&CK techniques, and compliance status. Trend reports show whether security posture is improving."]},
+        {"h": "Frequently overlooked requirements", "p": ["Organisations often overlook log retention sizing, staff skills, playbook testing and integration with IT ticketing. Planning these early avoids a platform that collects data but does not drive action."]},
+        {"h": "In-house vs managed SOC", "p": ["Running a 24/7 SOC in-house requires analysts on shifts, engineering skills and ongoing training. Many organisations combine their own platform with managed monitoring services, keeping control of data and decisions while gaining round-the-clock coverage."]},
+        {"h": "Trends in security operations", "p": ["AI-assisted triage, extended detection and response (XDR), cloud-native SIEM and identity threat detection are reshaping SOCs. They help analysts focus on real threats, but still depend on good data, tuned rules and clear processes."]},
+        {"h": "Getting started", "p": ["Begin with a security monitoring assessment covering current tools, log sources, processes and compliance needs. A phased rollout connects critical sources first, then adds playbooks and reporting. To arrange an assessment, [contact our team](/contact)."]},
+        {"h": "Benefits for the organisation", "p": ["A unified security platform shortens the time between an attack starting and the team responding, which limits damage and cost. Analysts handle more alerts with less fatigue because routine steps are automated. Compliance teams produce audit evidence in hours instead of weeks. Leadership gains clear reporting on risk and security posture, supporting informed decisions about investment. And consolidating tools often reduces licence and maintenance costs compared with running several separate products."]},
+        {"h": "Incident response planning", "p": ["Technology works best alongside a clear plan. An incident response plan defines roles, communication paths, escalation criteria and steps for common scenarios such as ransomware, data leaks and account compromise. Regular tabletop exercises test the plan and the platform's playbooks together, revealing gaps before a real incident. Guidance such as [NIST SP 800-61](https://csrc.nist.gov/pubs/sp/800/61/r2/final) provides a widely used structure."]},
+        {"h": "Questions to ask vendors", "p": ["Ask which log sources are supported out of the box, how detections map to ATT&CK, what playbooks are included, how NCA and SAMA reporting is handled, where data is stored, how the platform scales and what local support and training are available."]},
+        {"h": "Who benefits most", "p": ["Banks, government entities, healthcare providers, telecoms, energy companies and large enterprises gain the most, because they face strict regulation, high threat levels and complex IT estates that are difficult to monitor with separate tools."]},
+        {"h": "Log retention and storage planning", "p": ["Regulations and investigations require logs to be kept for defined periods, often a year or more. Planning storage capacity, tiering older data to lower-cost storage and testing searches across long periods ensure evidence is available when needed without excessive cost. Retention policies should be agreed with compliance and legal teams before deployment."]},
+        {"h": "Cost considerations", "p": ["Costs depend on data volume, number of sources, retention and automation scope. Tuning which logs are collected and how long they are kept controls cost while preserving detection value."]},
+        {"h": "Support after go-live", "p": ["Security platforms need continuous care. Ongoing support covers new log source onboarding, rule tuning, playbook updates, threat intelligence updates, platform upgrades and periodic health checks. Regular service reviews confirm that detection coverage keeps pace with changes in the IT estate and the threat landscape."]},
+        {"h": "Security awareness and people", "p": ["Many attacks begin with a phishing email or a stolen password. Pairing monitoring with staff awareness training, strong authentication and clear reporting channels for suspicious messages closes gaps that technology alone cannot. Alerts from the platform can also highlight users or departments that need extra guidance."]},
+        { h: 'Why Absolute Solutions', p: [
+          'Raptor Eye is a product of Absolute Solutions, an [IT company in Riyadh](/) since 2003 ([about us](/about)). Book a 30-minute live demo to see all 12 modules working together, or visit [raptoreye.net](https://www.raptoreye.net/) for brochures and videos.',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'Can Raptor Eye replace our existing SIEM?', a: 'Yes. Raptor Eye includes a SIEM that collects logs from 50+ sources, and can replace or work alongside an existing tool during migration.' },
+      { q: 'Is Raptor Eye available as a managed service?', a: 'Yes. Raptor Eye is backed by 24/7 SOC monitoring, so organisations without their own SOC can use it as a managed service.' },
+      { q: 'How does Raptor Eye help with NCA ECC audits?', a: 'It maps controls to NCA ECC domains and generates compliance evidence automatically from the platform\'s own data.' },
+      { q: 'Does Raptor Eye support cloud workloads?', a: 'Yes. XDR correlates detections across endpoint, network, cloud and email.' },
+      { q: 'Can we start with some modules and add others later?', a: 'The platform is modular; we recommend a starting set based on your risks and compliance needs and expand from there.' },
+      { q: 'Is Raptor Eye suitable for small and medium businesses?', a: 'Yes. Raptor Eye was created to give SMEs enterprise-grade protection that was previously available only to large corporations.' },
+      { q: 'How do we see a demo?', a: 'Book a 30-minute live demo through our contact form to see the modules working together.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  'visage-erp': {
+    article: {
+      heading: 'ERP software in Saudi Arabia: what to look for and how Visage fits',
+      updated: '2026-12',
+      takeaways: [
+        'ERP software connects finance, purchasing, inventory, HR and reporting on one database.',
+        'Saudi organisations need ERP that supports [ZATCA e-invoicing](https://zatca.gov.sa), VAT and Arabic.',
+        'Successful ERP projects start with process re-engineering, not software configuration.',
+        'Visage is the ERP platform from Absolute Solutions and integrates with our DMS, inventory, attendance, procurement and billing systems.',
+        'ERP adoption supports the digital goals of [Saudi Vision 2030](https://www.vision2030.gov.sa).',
+      ],
+      sections: [
+        { h: 'What is ERP software?', p: [
+          'Enterprise resource planning (ERP) software is a system that runs an organisation\'s core processes — accounting, purchasing, inventory, sales, human resources and reporting — on one shared database. When a purchase is received, stock, accounts payable and budgets update together; when payroll runs, the general ledger reflects it immediately. Managers get one version of the truth instead of reconciling spreadsheets.',
+          '[Visage](/enterprise-solutions/visage-erp) is the ERP platform from Absolute Solutions, part of our intelligent platforms and automation portfolio.',
+        ] },
+        { h: 'Signs your organisation needs an ERP', list: [
+          'Month-end close takes days because data lives in different systems.',
+          'Stock figures in the warehouse and in finance never match.',
+          'Approvals happen by email, and nobody can see what is pending.',
+          'Management reports are built by hand in spreadsheets.',
+          'Growth — new branches, products or entities — keeps adding workarounds.',
+        ] },
+        { h: 'Core areas Visage brings together', p: [
+          '**Finance and accounting** — ledgers, payables, receivables and financial reports on the same data as the rest of the business. **Procurement and inventory** — from purchase request to stock on the shelf, connected with our specialist [procurement automation](/business-applications/procurement-automation-in-saudi-arabia) and [inventory management](/business-applications/inventory-management-system-in-saudi-arabia) systems where deeper functionality is needed. **Human resources** — employee records and HR workflows linked to our [time and attendance system](/business-applications/time-attendance-system-in-saudi-arabia). **Workflow automation** — approvals and routine tasks with clear ownership and an audit trail. **Reporting** — dashboards from live data.',
+        ] },
+        { h: 'Saudi requirements: ZATCA, VAT and Arabic', p: [
+          'ERP in the Kingdom must support e-invoicing under ZATCA\'s FATOORA programme, 15% VAT, Arabic documents and, often, Hijri dates. Invoicing processes can follow our ZATCA-compliant [Billing & VAT](/banking-finance/billing-tax-automation-in-saudi-arabia) approach, and supplier and customer company data can be verified through [MCI Link](/banking-finance/mci-link-in-saudi-arabia). Contracts and invoices can be archived in our [Document Management System](/business-applications/document-management-system-in-saudi-arabia).',
+        ] },
+        { h: 'Why process re-engineering comes first', p: [
+          'Most failed ERP projects automate the way work is done today — including its unnecessary steps. Every Visage implementation starts with business process re-engineering: we map current processes, remove waste, agree standard ways of working and only then configure the system. The result is a simpler process, a cleaner configuration and fewer customisations to maintain.',
+        ] },
+        { h: 'Implementation steps', list: [
+          '**Discover:** workshops on how each department works today.',
+          '**Re-engineer:** simplified, standard processes agreed with process owners.',
+          '**Configure:** Visage set up around the new processes.',
+          '**Migrate and integrate:** master data and balances moved; systems connected.',
+          '**Test:** end-to-end scenarios verified by our [QA team](/business-applications/quality-assurance-testing).',
+          '**Go live and support:** training, hypercare and ongoing support.',
+        ] },
+        { h: 'Infrastructure and security', p: [
+          'ERP holds financial and personal data, so hosting and security matter. Visage can run on [enterprise servers](/infrastructure/enterprise-servers-in-saudi-arabia) with protected [storage](/infrastructure/enterprise-storage-in-saudi-arabia) and resilient [networks](/infrastructure/network-infrastructure-in-saudi-arabia), and the environment can be monitored by our [Raptor Eye cybersecurity platform](/enterprise-solutions/raptor-eye-cybersecurity). Personal data handling should follow the Personal Data Protection Law overseen by [SDAIA](https://sdaia.gov.sa).',
+        ] },
+        { h: 'How to choose ERP software', list: [
+          'Start from your processes and pain points, not a feature list.',
+          'Check local compliance: ZATCA e-invoicing, VAT and Arabic.',
+          'Look at integration with systems you will keep.',
+          'Ask about the implementation method and who supports you after go-live.',
+          'Plan data migration and training as seriously as configuration.',
+        ] },
+        { h: 'Common ERP mistakes', p: [
+          'Customising everything instead of adopting standard processes; migrating poor-quality data; underestimating training; and treating go-live as the finish line. Successful organisations keep a small internal team that owns processes after go-live and works with the vendor on continuous improvement.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**ERP:** enterprise resource planning — one system for core business processes.',
+          '**General ledger:** the master record of all financial transactions.',
+          '**Master data:** core records such as customers, suppliers, items and employees.',
+          '**Hypercare:** intensive support immediately after go-live.',
+        ] },
+        {"h": "Benefits organisations see", "list": ["**One version of the truth** — every department works from the same data.", "**Less manual work** — automated workflows replace paper, email and re-keying.", "**Better control** — approvals, audit trails and role-based access built in.", "**Faster decisions** — live dashboards instead of month-end spreadsheets."], "p": ["The biggest gains usually appear in finance close, purchasing and stock accuracy, because these processes touch several departments. With accurate master data and clear process ownership, organisations can add branches, products and entities without adding the same amount of administrative work. Asset-heavy organisations can connect maintenance through [IBM Maximo](/business-applications/maximo-outsourcing)."]},
+        {"h": "Next steps", "p": ["Share your departments, entities and the systems you use today. We will run a short discovery session, show Visage on scenarios from your business and propose a phased roadmap with clear milestones and costs."]},
+        {"h": "A closer look at what an ERP covers", "p": ["Enterprise resource planning (ERP) software connects the core functions of a business in one system: finance and accounting, procurement, inventory, sales, manufacturing or projects, human resources and payroll. Because every department works on the same data, a purchase order raised in procurement updates inventory and commitments in finance automatically. This shared foundation removes duplicate entry, speeds up month-end close and gives management one version of the truth."]},
+        {"h": "Three real-world scenarios", "p": ["**Distributor with multiple warehouses.** Sales orders reserve stock across locations, purchasing replenishes based on demand and finance sees margins by product and branch in real time.", "**Contracting company.** Projects track budgets, materials, labour and subcontractor costs, with progress billing and retention handled in the same system.", "**Growing services firm.** Spreadsheets for invoicing and payroll no longer scale. An ERP automates billing, VAT, payroll and reporting as the team grows."]},
+        {"h": "Spreadsheets and basic accounting vs ERP", "p": ["Basic accounting tools and spreadsheets serve small businesses well, but growth exposes their limits: disconnected data, manual reconciliations, weak controls and slow reporting. An ERP connects processes end to end, enforces approval rules and produces management reports on demand, supporting larger teams, more locations and stricter compliance."]},
+        {"h": "Finance and compliance in Saudi Arabia", "p": ["An ERP used in Saudi Arabia must support VAT, [ZATCA e-invoicing (Fatoora)](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx) phase two integration, Zakat reporting, Hijri and Gregorian dates and Arabic documents. Financial statements should follow standards adopted by [SOCPA](https://socpa.org.sa/). Checking these capabilities early avoids costly gaps after go-live."]},
+        {"h": "Procurement and inventory", "p": ["Integrated procurement and inventory keep stock levels accurate and spending controlled. Requisitions, approvals, purchase orders, receipts and three-way matching flow into finance. Warehouse functions handle locations, batches, serial numbers and stock counts. Organisations with specialised needs can also link dedicated [procurement automation](/business-applications/procurement-automation-in-saudi-arabia) or [inventory systems](/business-applications/inventory-management-system-in-saudi-arabia)."]},
+        {"h": "HR and payroll", "p": ["HR modules manage employee records, contracts, leave, end-of-service benefits and payroll, with support for GOSI contributions and the Wage Protection System. Linking [time and attendance](/business-applications/time-attendance-system-in-saudi-arabia) data to payroll removes manual calculations and errors."]},
+        {"h": "Reporting and business intelligence", "p": ["Built-in reports and dashboards show sales, margins, cash flow, receivables, payables and inventory turns. Drill-down from summary figures to transactions helps managers understand results and act quickly."]},
+        {"h": "Implementation approach", "p": ["Successful ERP projects follow a structured method: requirements and process design, configuration, data migration, testing, training and go-live support. Strong executive sponsorship and dedicated internal team members matter as much as the software itself."]},
+        {"h": "Cloud vs on-premises ERP", "p": ["Cloud ERP reduces infrastructure management and offers predictable subscription costs, while on-premises deployment offers control and may suit specific data residency requirements. Many vendors offer both, and local hosting options in Saudi Arabia are increasingly common."]},
+        {"h": "Measuring success", "p": ["Useful measures include days to close the books, invoice processing time, inventory accuracy, order-to-cash cycle time and the number of manual spreadsheets retired."]},
+        {"h": "Frequently overlooked requirements", "p": ["Organisations often overlook data cleansing before migration, Arabic print layouts, user training and post-go-live support. Each strongly affects how quickly the ERP delivers value."]},
+        {"h": "Getting started", "p": ["Start with a requirements workshop that documents key processes and pain points, then compare options through scripted demonstrations using your own scenarios. To arrange a Visage demonstration, [contact our team](/contact)."]},
+        {"h": "Benefits across the business", "p": ["Finance closes the books faster and with more confidence. Procurement controls spending and supplier performance. Warehouses keep accurate stock and fulfil orders on time. Sales teams see real-time availability and customer history. HR processes payroll accurately and on schedule. Management sees performance across the business from one set of reports, making planning and decisions faster. These gains compound as the business grows, because new branches, products and staff are added to a system built to scale."]},
+        {"h": "Data migration", "p": ["Moving from old systems requires careful planning. Master data such as customers, suppliers, items and the chart of accounts should be cleaned and standardised before loading. Opening balances and open transactions must be reconciled. Trial migrations and reconciliation reports confirm accuracy before the final cutover."]},
+        {"h": "Trends in ERP", "p": ["Cloud delivery, mobile access, embedded analytics and AI-assisted forecasting are becoming standard. Integration through APIs makes it easier to connect ERP with e-commerce, banking and government services, while automation reduces manual finance tasks such as invoice matching and reconciliations."]},
+        {"h": "Questions to ask vendors", "p": ["Ask about ZATCA phase two integration, Arabic support, local references, implementation method, support model, upgrade path, hosting options and the total cost over five years, including licences, implementation and support."]},
+        {"h": "Who benefits most", "p": ["Growing distributors, retailers, contractors, manufacturers and service companies in Saudi Arabia and the Gulf gain the most, particularly when they are moving beyond basic accounting software, adding branches or warehouses, or need reliable ZATCA-compliant invoicing and reporting across the business."]},
+        {"h": "Training and adoption", "p": ["Users adopt an ERP when they understand how it helps their daily work. Role-based training, short guides, super-users in each department and early wins, such as faster approvals, build confidence. Refresher sessions after go-live address questions that only appear in real use."]},
+        {"h": "Support after go-live", "p": ["A support agreement should cover issue resolution, regulatory updates such as ZATCA changes, upgrades and help with new requirements as the business grows."]},
+        {"h": "Integration with other systems", "p": ["An ERP rarely works alone. Visage can connect to e-commerce platforms, point-of-sale systems, banking for payments and statements, [document management](/business-applications/document-management-system-in-saudi-arabia) for supporting documents and government services for e-invoicing. Integration removes double entry and keeps data consistent across the business."]},
+        {"h": "Governance after go-live", "p": ["Assign owners for master data, configuration changes and reports, and hold regular reviews of system use and improvement ideas. Governance keeps the ERP clean and aligned with business needs over time."]},
+        {"h": "Security and access control", "p": ["Role-based permissions ensure staff see only the data and functions they need. Approval workflows enforce segregation of duties, audit logs record changes to key data, and regular reviews of user access remove rights that are no longer required. These controls protect financial data and support auditors' reviews."]},
+        {"h": "Who to involve", "p": ["Involve finance, procurement, warehouse, sales and HR leads from the start, so the ERP reflects how each team really works."]},
+        { h: 'Why Absolute Solutions', p: [
+          'We are an [IT company in Riyadh](/) that has delivered business applications since 2003 ([about us](/about)). Visage connects with our wider [solution portfolio](/saudi-arabia), so ERP, documents, inventory, attendance and security come from one accountable partner. Contact us for a demo or visit visage-erp.com.',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'Is Visage suitable for small and medium businesses?', a: 'Visage is designed for organisations that need finance, operations and HR on one platform; we size the scope to your organisation during discovery.' },
+      { q: 'Does Visage support ZATCA e-invoicing?', a: 'Saudi e-invoicing requirements are part of every implementation; invoicing can follow our ZATCA-compliant billing approach. Please confirm specific phase requirements with our team.' },
+      { q: 'Can Visage be hosted on-premise?', a: 'Hosting options are agreed per project; we can provide on-premise infrastructure or a hosted environment.' },
+      { q: 'How long does an ERP implementation take?', a: 'Timelines depend on the number of modules, entities, integrations and data quality; we provide a plan after the discovery workshops.' },
+      { q: 'Can we keep our existing payroll or HR system?', a: 'Yes. Visage can integrate with systems you keep, and with our Time & Attendance system for attendance data.' },
+      { q: 'Do you migrate data from our old system?', a: 'Yes. Master data and opening balances are migrated, reconciled and validated before go-live.' },
+      { q: 'What support is available after go-live?', a: 'We provide hypercare after go-live followed by ongoing support and continuous improvement.' },
+      { q: 'Can Visage handle several companies or branches?', a: 'Multi-entity and multi-branch needs are captured in discovery and reflected in the configuration and reporting design.' },
+    ],
+  },
+};

@@ -1,0 +1,278 @@
+// Long-form guides + extra FAQs for Hardware Products and Network & Infrastructure pages.
+
+export const INFRA_ARTICLES = {
+  /* ------------------------------------------------------------------ */
+  servers: {
+    article: {
+      heading: 'Enterprise servers in Saudi Arabia: how to choose, size and support them',
+      updated: '2026-12',
+      takeaways: [
+        'Enterprise servers come as rack, tower, blade, GPU and mission-critical configurations — the right one depends on workload, space and growth.',
+        'Sizing should start from measured CPU, memory, storage and network needs, not from a brochure.',
+        'We supply servers from [HPE](https://www.hpe.com), [Dell](https://www.dell.com), IBM and [Lenovo](https://www.lenovo.com) with full manufacturer warranty.',
+        'Support options include next-business-day and 4-hour on-site contracts.',
+        'Servers are the base for private cloud, [storage](/infrastructure/enterprise-storage-in-saudi-arabia), [network](/infrastructure/network-infrastructure-in-saudi-arabia) and every application we build.',
+      ],
+      sections: [
+        { h: 'What is an enterprise server?', p: [
+          'An enterprise server is a computer built to run business applications continuously and reliably — databases, ERP, banking systems, virtual machines, file services or AI workloads. Compared with a desktop, it has redundant power and cooling, error-correcting memory, hot-swap components, RAID storage and remote management, so faults can be fixed without downtime.',
+          'Absolute Solutions supplies, configures and deploys [enterprise servers](/infrastructure/enterprise-servers-in-saudi-arabia) for organisations across Saudi Arabia, from a single server for an SME to multi-node data centre builds.',
+        ] },
+        { h: 'Which server type do you need?', list: [
+          '**Rack servers (1U/2U/4U):** the standard for data centres and server rooms — dense, manageable, scalable.',
+          '**Tower servers:** standalone and quiet — ideal for offices and branches without a server room.',
+          '**Blade servers:** many compute nodes sharing power, cooling and management in one chassis.',
+          '**GPU / high-performance servers:** NVIDIA acceleration for AI, analytics and scientific computing — see our [AI development services](/business-applications/ai-development-outsourcing).',
+          '**Virtualisation-ready servers:** validated for VMware, Hyper-V and KVM with high vCPU density and NVMe tiers.',
+          '**Mission-critical servers:** redundant power, RAID, dual-path networking and full hot-swap for zero-downtime systems.',
+        ] },
+        { h: 'How we size a server correctly', p: [
+          'Over-sized servers waste budget; under-sized ones slow every user. We profile your current workloads — compute, memory, storage IOPS and network — then size with manufacturer tools such as HPE QuickSpecs and Dell Configurator. We model total cost of ownership over three to five years, check compatibility with your switches, storage and hypervisors, and can run a proof-of-concept in the lab before you commit.',
+        ] },
+        { h: 'Deployment and configuration', list: [
+          'Rack-and-stack installation in your data centre or server room.',
+          'BIOS, firmware and driver updates to manufacturer-recommended versions.',
+          'RAID configuration, operating system installation and baseline hardening.',
+          'Remote management (iLO or iDRAC) set up and secured.',
+          'Monitoring integration with Nagios, Zabbix, PRTG or SolarWinds.',
+        ] },
+        { h: 'Virtualisation and private cloud', p: [
+          'Most servers today host virtual machines. We design and deploy VMware vSphere and vSAN, Microsoft Hyper-V and Azure Stack HCI, and hyper-converged platforms such as HPE SimpliVity and Dell VxRail, with hybrid connectivity to AWS and Azure. Backup and disaster recovery use Veeam, Commvault or Veritas, with data on [enterprise storage](/infrastructure/enterprise-storage-in-saudi-arabia) and links designed by our [network engineers](/infrastructure/network-infrastructure-in-saudi-arabia).',
+        ] },
+        { h: 'Security and compliance', p: [
+          'Servers carry your most sensitive data. Baseline hardening, firmware lifecycle management and controlled remote access reduce risk, and our [Raptor Eye platform](/enterprise-solutions/raptor-eye-cybersecurity) adds monitoring, patch management and access control. Organisations regulated by the [National Cybersecurity Authority](https://nca.gov.sa) can align server configuration with the Essential Cybersecurity Controls.',
+        ] },
+        { h: 'Support and lifecycle', p: [
+          'Hardware fails eventually; what matters is how fast it is fixed. We offer next-business-day and 4-hour on-site support contracts, proactive monitoring of health, temperature and fans, failure diagnosis and warranty claims, and refresh roadmaps when servers reach end of life.',
+        ] },
+        { h: 'Workloads we commonly host', p: [
+          'Typical deployments run banking applications such as [AML](/banking-finance/anti-money-laundering-in-saudi-arabia) and [billing](/banking-finance/billing-tax-automation-in-saudi-arabia), hospital systems and PACS archives from our [healthcare portfolio](/healthcare/hospital-information-systems-in-saudi-arabia), [IBM Maximo](/business-applications/maximo-outsourcing) environments, ERP platforms like [Visage](/enterprise-solutions/visage-erp) and document repositories for our [DMS](/business-applications/document-management-system-in-saudi-arabia).',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**1U/2U:** rack height units — 1U is 1.75 inches.',
+          '**iLO / iDRAC:** HPE and Dell remote management controllers.',
+          '**HCI:** hyper-converged infrastructure — compute and storage in one cluster.',
+          '**NBD support:** next-business-day on-site hardware repair.',
+        ] },
+        {"h": "Benefits of buying through an authorised partner", "list": ["**Genuine hardware** with full manufacturer warranty and support.", "**Expert sizing** matched to your workload — no paying for capacity you will never use.", "**Fast deployment** with pre-racked, pre-configured systems ready to power on.", "**Full lifecycle support** from pre-sales advice to decommissioning."], "p": ["Buying servers is a multi-year decision. A partner who sizes, installs, monitors and refreshes the hardware keeps total cost predictable and avoids surprises when warranties expire or workloads grow. Our engineers also look after the applications running on top, from [IBM middleware](/business-applications/ibm-websphere-message-broker) to [time and attendance](/business-applications/time-attendance-system-in-saudi-arabia) databases."]},
+        {"h": "Common server mistakes to avoid", "p": ["Buying on processor speed alone while memory is the real bottleneck; skipping redundant power for systems that cannot stop; forgetting licensing costs for virtualisation and databases; and leaving firmware unpatched for years. Each of these is cheap to avoid at design time and expensive to fix later."]},
+        {"h": "A closer look at server types", "p": ["Enterprise servers come in several forms. Tower servers suit small offices with limited space and no server room. Rack servers, typically one or two rack units high, are the standard choice for data centres and server rooms, offering density and easy management. Blade servers pack many compute nodes into a shared chassis with common power and networking, suiting large estates. Hyperconverged systems combine compute, storage and virtualisation in one appliance, simplifying operations for many workloads. The right type depends on space, growth plans, management skills and the applications to be run."]},
+        {"h": "Three real-world scenarios", "p": ["**Branch consolidation.** A company with servers in many branches moves workloads into a central data centre on virtualised rack servers, cutting maintenance visits and improving backup and security.", "**Database performance.** A finance system slows at month end. Sizing a new server with more memory, faster NVMe storage and the right processor cores removes the bottleneck without changing the application.", "**Hospital systems.** A hospital needs high availability for its [information system](/healthcare/hospital-information-systems-in-saudi-arabia). Clustered servers with redundant power and network paths keep services running during hardware failures."]},
+        {"h": "On-premises vs cloud servers", "p": ["Cloud services offer flexibility and fast provisioning, while on-premises servers offer control, predictable costs for steady workloads and data residency. Many Saudi organisations, especially in banking, government and healthcare, keep sensitive workloads on premises or in local data centres to meet data residency and regulatory expectations, while using cloud for less sensitive or variable workloads. A hybrid approach lets each workload run where it fits best."]},
+        {"h": "How to size a server", "p": ["Sizing starts with the workload: number of users, transaction volumes, database sizes, virtual machines and growth expected over the server's life, usually five years. Key choices include processor cores and clock speed, memory capacity, storage type and capacity, network bandwidth and redundancy. Measuring current usage, adding growth and leaving headroom for peaks avoids both underpowered systems and wasted spending on idle capacity."]},
+        {"h": "Virtualisation and consolidation", "p": ["Virtualisation platforms such as VMware vSphere, Microsoft Hyper-V and Red Hat virtualisation let one physical server run many workloads, raising utilisation and simplifying backup, recovery and migration. Consolidating ageing physical servers onto fewer modern hosts usually cuts power, cooling, space and licence costs while improving resilience."]},
+        {"h": "Availability and resilience", "p": ["Critical services need redundancy at every level: dual power supplies, redundant fans, RAID or mirrored storage, multiple network paths and clustering across hosts. Out-of-band management tools such as iLO and iDRAC let engineers monitor and repair servers remotely. Combined with protected [storage](/infrastructure/enterprise-storage-in-saudi-arabia) and resilient [networks](/infrastructure/network-infrastructure-in-saudi-arabia), these features keep services available during component failures."]},
+        {"h": "Security for server infrastructure", "p": ["Servers must be hardened before use: secure firmware, trusted boot, disabled unused services, strong administrative access controls and timely patching. Modern servers include silicon root of trust and firmware protection features. Aligning configuration with [NCA Essential Cybersecurity Controls](https://nca.gov.sa/en/) and vendor hardening guides reduces risk."]},
+        {"h": "Energy efficiency and data centre fit", "p": ["Power and cooling are significant ongoing costs. Newer processors deliver more performance per watt, and efficient power supplies and smart cooling reduce running costs. Checking rack space, power capacity and cooling before purchase avoids surprises at installation."]},
+        {"h": "Lifecycle and support", "p": ["Servers typically run five to seven years. Planning covers warranty and support contracts, firmware updates, spare parts, capacity reviews and eventual replacement. Secure decommissioning, including data wiping, protects information when hardware is retired."]},
+        {"h": "Measuring success", "p": ["Useful measures include availability, CPU and memory utilisation, application response times, incidents per server and cost per workload. Regular reviews reveal when capacity is running short or hardware is ageing."]},
+        {"h": "Frequently overlooked requirements", "p": ["Organisations often overlook licence implications of processor core counts, backup capacity for new workloads, rack and power constraints, and spare parts availability. Checking these early prevents delays and unexpected costs."]},
+        {"h": "Getting started", "p": ["Start with an assessment of current servers, workloads and growth plans. The findings guide a design covering server type, sizing, virtualisation and resilience. To arrange an assessment, [contact our team](/contact)."]},
+        {"h": "Benefits of modern server infrastructure", "p": ["Replacing ageing servers brings benefits well beyond speed. Applications respond faster, so staff work more productively and customers wait less. Fewer hardware failures mean fewer outages and emergency repairs. Virtualisation and consolidation cut power, cooling and licence costs. Modern security features protect firmware and data against sophisticated attacks. And remote management tools let a small IT team look after more systems with less effort, freeing time for projects that move the business forward."]},
+        {"h": "Choosing between server vendors", "p": ["Leading vendors such as HPE, Dell and Lenovo all offer reliable enterprise servers, and the right choice often depends on local support, existing skills, management tools and pricing rather than raw specifications. Standardising on one or two platforms simplifies spare parts, firmware management and training. Checking local warranty service levels and parts availability in Saudi Arabia is especially important for critical systems."]},
+        {"h": "Trends in server technology", "p": ["Processors with many more cores, faster memory, PCIe Gen5 and NVMe storage are raising performance per server. GPUs are becoming common for AI and analytics workloads, and liquid cooling is emerging for dense deployments. Hybrid cloud management tools let organisations run workloads consistently across on-premises servers and public cloud, giving flexibility without losing control."]},
+        {"h": "Questions to ask a supplier", "p": ["Ask how the supplier sizes servers, what local warranty and on-site response times they offer, whether they handle installation and migration, how firmware and patching are supported, and what happens at end of life, including secure data destruction."]},
+        {"h": "Who benefits most", "p": ["Banks, hospitals, government entities, manufacturers and growing companies running ERP, databases or virtualised workloads gain the most, especially where existing servers are out of warranty, overloaded or spread across many locations without central management."]},
+        {"h": "Installation and migration", "p": ["A smooth rollout includes rack installation, cabling, firmware updates, hypervisor setup, monitoring configuration and careful migration of workloads during agreed windows, with rollback plans ready if anything goes wrong."]},
+        {"h": "Cost considerations", "p": ["Total cost includes hardware, operating system and virtualisation licences, support contracts, power, cooling and staff time over the server's life, not just the purchase price."]},
+        {"h": "Monitoring after go-live", "p": ["Ongoing monitoring of hardware health, temperatures, firmware status and workload utilisation catches failing components early and shows when it is time to add capacity or plan replacement."]},
+        { h: 'Cost factors and next steps', p: [
+          'Server budgets depend on processor and memory configuration, storage, redundancy, virtualisation licences and support level. Share your workloads and growth plans, and we will return a sized specification, TCO comparison and delivery timeline. We are an authorised EMC and Lenovo partner and an authorised Paragon distributor, serving the Middle East and South Asia ([about us](/about)).',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'How long does server delivery take in Saudi Arabia?', a: 'Lead time depends on the model and configuration; we confirm availability and delivery dates with the specification.' },
+      { q: 'Can you install servers in our existing rack?', a: 'Yes. We survey space, power and cooling, then rack, cable and configure the servers on site.' },
+      { q: 'Do you supply GPU servers for AI?', a: 'Yes. We configure NVIDIA GPU-accelerated servers for AI/ML training, inference and analytics.' },
+      { q: 'Can you migrate our virtual machines to new servers?', a: 'Yes. We plan and perform migrations with minimal downtime as part of virtualisation projects.' },
+      { q: 'What does 4-hour on-site support mean?', a: 'A technician is on site within four hours of a qualifying hardware fault, under the support contract.' },
+      { q: 'Do you offer refurbished or used servers?', a: 'We supply genuine new hardware with full manufacturer warranty.' },
+      { q: 'Can you help with server end-of-life planning?', a: 'Yes. We track firmware and warranty status and provide refresh roadmaps before equipment reaches end of life.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  storages: {
+    article: {
+      heading: 'NAS storage in Saudi Arabia: protecting and sharing business data',
+      updated: '2026-12',
+      takeaways: [
+        'NAS (network attached storage) gives teams shared, protected file storage over the network; iSCSI adds block storage for servers and VMs.',
+        'RAID, snapshots, replication and off-site backup together protect against disk failure, mistakes and disasters.',
+        'The Lenovo EMC PX12-450R holds up to 48 TB in 2U, with RAID 0/1/5/6/10 and SSD caching.',
+        'It is certified for VMware vSphere, XenServer and Windows Server environments.',
+        'Storage works with our [servers](/infrastructure/enterprise-servers-in-saudi-arabia), [network](/infrastructure/network-infrastructure-in-saudi-arabia) and backup design.',
+      ],
+      sections: [
+        { h: 'What is NAS storage?', p: [
+          'Network attached storage (NAS) is a dedicated storage device connected to your network that serves files to users and applications. It uses protocols such as SMB/CIFS for Windows, NFS for Linux and AFP for Mac. Many NAS systems — including the PX12-450R — also act as iSCSI targets, presenting block storage that servers and virtual machines use like a local disk.',
+          'Absolute Solutions supplies and configures [enterprise NAS storage](/infrastructure/enterprise-storage-in-saudi-arabia) for businesses across Saudi Arabia as an authorised Lenovo EMC partner.',
+        ] },
+        { h: 'Key specifications of the PX12-450R', list: [
+          '2U rack form factor with 12 hot-swap bays — up to 48 TB with 4 TB drives (drives sold separately).',
+          'Intel Xeon E3-1265Lv2 quad-core processor and 8 GB DDR3 memory.',
+          'Four gigabit Ethernet ports, with optional dual 10GbE.',
+          'Dual hot-swappable power supplies (1+1 redundancy).',
+          'iSCSI for up to 256 hosts and 128 LUNs per device.',
+          '3-year limited manufacturer warranty.',
+        ] },
+        { h: 'How RAID protects your data', p: [
+          'RAID spreads data across several drives so one failure does not lose information. RAID 1 mirrors drives; RAID 5 tolerates one failed drive; RAID 6 tolerates two; RAID 10 combines mirroring and striping for speed and protection. With a hot spare, the system rebuilds automatically when a drive fails. RAID is not backup, however — deleted or corrupted files are deleted on every drive, which is why snapshots and backups matter.',
+        ] },
+        { h: 'Snapshots, replication and cloud backup', p: [
+          'Point-in-time snapshots let you restore a volume as it was before a mistake. Replication copies data to another Lenovo NAS, a USB drive or a network target. EMC Avamar provides deduplicating backup with short backup windows, Acronis offers simple PC backup, and Amazon S3, EMC Atmos and Mozy provide off-site cloud copies. Built-in McAfee VirusScan Enterprise scans stored files. Together these follow the widely used 3-2-1 principle: three copies, two media, one off-site.',
+        ] },
+        { h: 'Storage for virtualisation', p: [
+          'The PX12-450R is certified for VMware vSphere, XenServer and Windows Server/Hyper-V, supports Active Directory and Microsoft cluster services, and enables Hyper-V Live Migration. SSD cache pools speed up frequently used data. It pairs naturally with [virtualisation-ready servers](/infrastructure/enterprise-servers-in-saudi-arabia) and a well-designed [storage network](/infrastructure/network-infrastructure-in-saudi-arabia).',
+        ] },
+        { h: 'What businesses store on NAS', p: [
+          'Typical uses include shared department drives, scanned document archives behind a [document management system](/business-applications/document-management-system-in-saudi-arabia), backups of ERP databases such as [Visage](/enterprise-solutions/visage-erp), CCTV footage, medical images from [PACS](/healthcare/hospital-information-systems-in-saudi-arabia) and registry data for [medical registries](/healthcare/medical-registry-software-in-saudi-arabia). Hayat National Hospital, financial services firms and SMEs are among the organisations using our storage solutions.',
+        ] },
+        { h: 'Security and access control', p: [
+          'Storage often holds the data attackers want most. Use Active Directory groups for permissions, encrypt backups, restrict administration interfaces and monitor access. Our [Raptor Eye platform](/enterprise-solutions/raptor-eye-cybersecurity) adds monitoring and DLP integration, and organisations following [NCA](https://nca.gov.sa) controls can map storage settings to those requirements.',
+        ] },
+        { h: 'How we deliver', list: [
+          '**Assessment:** capacity, growth, performance and backup needs.',
+          '**Supply:** genuine PX12-450R hardware with warranty.',
+          '**RAID design:** the right protection level for each volume.',
+          '**Integration:** shares, iSCSI LUNs, Active Directory and hypervisors.',
+          '**Cloud backup:** off-site protection to Amazon S3 or another target.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**NAS:** network attached storage that serves files over the network.',
+          '**iSCSI / LUN:** block storage over IP, presented as logical units to servers.',
+          '**RAID:** combining drives for redundancy and performance.',
+          '**Snapshot:** a point-in-time copy used for quick restores.',
+        ] },
+        {"h": "Benefits of the right storage design", "list": ["**High capacity** — up to 48 TB in 2U for growing businesses.", "**Data protection** with RAID, hot swap, snapshots and replication.", "**Cloud ready** — off-site backup to Amazon S3, Atmos and Mozy.", "**Certified** for VMware vSphere, XenServer and Windows Server."], "p": ["Well-designed storage also simplifies operations: one place for shared data, consistent permissions, scheduled protection and clear capacity reports. Applications such as [AML](/banking-finance/anti-money-laundering-in-saudi-arabia), [billing](/banking-finance/billing-tax-automation-in-saudi-arabia) and [Maximo](/business-applications/maximo-outsourcing) benefit from fast, protected block storage, while teams benefit from reliable shared drives. Vendor specifications and firmware notes are available from [Lenovo](https://www.lenovo.com)."]},
+        {"h": "Common storage mistakes", "p": ["Treating RAID as backup; filling volumes above 80% so performance and rebuilds suffer; keeping the only backup in the same room as the NAS; and giving everyone full access to every share. A short design review prevents all four."]},
+        {"h": "A closer look at storage types", "p": ["Business storage comes in three main forms. Network-attached storage (NAS) shares files over the network and suits shared folders, home directories and backups. Storage area networks (SAN) provide block storage to servers and suit databases and virtual machines. Object storage holds very large volumes of unstructured data, such as archives, images and backups, and scales easily. Many organisations use a mix, choosing each type for the workloads it serves best."]},
+        {"h": "Three real-world scenarios", "p": ["**Shared files for a growing office.** Staff share documents through personal drives and email. A NAS with department folders, permissions and snapshots gives one secure place for files with easy recovery of deleted items.", "**Ransomware recovery.** A company is hit by ransomware. Immutable snapshots on the NAS allow files to be restored to a point before the attack within hours instead of paying a ransom.", "**Medical imaging growth.** A hospital's imaging archive grows quickly. Scalable storage with tiering keeps recent studies fast and older studies on lower-cost capacity."]},
+        {"h": "NAS vs cloud file storage", "p": ["Cloud file services are convenient for remote access and collaboration, but costs grow with capacity and data transfer, and some data must stay in-country or under direct control. Local NAS offers fast access on the office network, predictable cost and full control over data location. A hybrid model, with NAS locally and replication or backup to a cloud or second site, combines speed with off-site protection."]},
+        {"h": "Capacity planning", "p": ["Plan capacity for at least three to five years. Measure current usage, estimate growth from new projects and data types, and allow space for snapshots and versions. RAID protection reduces usable capacity, so factor that in. Leaving around 20 to 30 percent free space keeps performance healthy and leaves room for unexpected growth."]},
+        {"h": "Data protection: RAID, snapshots and backups", "p": ["RAID protects against disk failure but not against deletion, corruption or ransomware. Snapshots capture point-in-time copies for fast recovery of files and folders. Backups to separate devices or locations protect against site-level disasters. Following the 3-2-1 rule, three copies on two types of media with one off site, is a widely accepted baseline recommended by bodies such as [CISA](https://www.cisa.gov/)."]},
+        {"h": "Ransomware resilience", "p": ["Modern NAS systems include immutable snapshots that cannot be altered or deleted for a set period, even by administrators. Combined with role-based access, multi-factor authentication for management, network segmentation and monitoring for unusual file activity, they greatly reduce the impact of ransomware. Regular restore tests confirm that protection works when needed."]},
+        {"h": "Performance considerations", "p": ["Performance depends on disk type, caching, network speed and workload. SSD or hybrid configurations speed up active data, while 10GbE or faster networking removes bottlenecks for heavy users. Matching storage performance to applications, such as [document management](/business-applications/document-management-system-in-saudi-arabia) or virtual machines on [servers](/infrastructure/enterprise-servers-in-saudi-arabia), avoids slow systems and frustrated users."]},
+        {"h": "Access control and compliance", "p": ["Permissions should follow job roles, integrated with Active Directory so joiners and leavers are handled automatically. Audit logs record who accessed or changed files. Encryption at rest and in transit protects sensitive data, supporting obligations under the Personal Data Protection Law and [NCA controls](https://nca.gov.sa/en/)."]},
+        {"h": "Measuring success", "p": ["Track capacity used and growth rate, snapshot and backup success, restore times, performance, and incidents. Regular reports help plan expansion before space runs out."]},
+        {"h": "Frequently overlooked requirements", "p": ["Teams often overlook backup of the NAS itself, firmware updates, power protection with UPS and testing restores. Each is simple to address but costly to forget."]},
+        {"h": "Lifecycle and support", "p": ["Storage systems usually run five years or more. Support contracts, disk replacement, firmware updates and capacity expansions should be planned, along with secure data wiping when systems are retired."]},
+        {"h": "Getting started", "p": ["Begin with an assessment of current data, growth, protection needs and access patterns. The findings shape the right storage design, capacity and backup plan. To arrange an assessment, [contact our team](/contact)."]},
+        {"h": "Benefits for the business", "p": ["Central storage gives staff one trusted place to find files, ends the confusion of multiple versions spread across laptops and email, and makes collaboration easier. IT gains simpler backup, faster recovery and tighter security. Management gains confidence that business data is protected against hardware failure, mistakes and attacks. For many organisations, a well-designed NAS is one of the most cost-effective investments in resilience they can make."]},
+        {"h": "Remote access and collaboration", "p": ["Staff increasingly work from home and on the move. Secure remote access through VPN, encrypted web portals or sync clients lets them reach files without copying data to personal devices. Sharing links with expiry dates and passwords allow safe collaboration with partners. Centralised control ensures that access is removed immediately when someone leaves."]},
+        {"h": "Trends in storage", "p": ["All-flash systems are becoming affordable for more workloads, while high-capacity drives keep archive storage cheap. Built-in ransomware detection, cloud tiering and hybrid sync are now common features. Storage management is also becoming simpler through cloud-based dashboards that monitor many systems from one place."]},
+        {"h": "Questions to ask a supplier", "p": ["Ask about usable capacity after RAID, snapshot and immutability features, backup and replication options, performance under your workloads, local warranty and drive replacement times, and how the system integrates with your directory and security tools."]},
+        {"h": "Who benefits most", "p": ["Small and mid-sized companies, branch offices, design and engineering firms, clinics, schools and departments of larger organisations gain the most, especially where files are scattered across personal drives or protected only by a single external disk."]},
+        {"h": "Installation and data migration", "p": ["A careful rollout includes disk configuration, folder and permission design, directory integration, snapshot and backup schedules, migration of existing files with permissions preserved and a short training session so staff know where to save and how to restore their files. Testing a restore before go-live confirms protection is working."]},
+        {"h": "Cost considerations", "p": ["Total cost covers the NAS unit, drives, expansion shelves, backup targets, support and power over five years. Comparing this with cloud storage fees for the same capacity and data transfer usually shows where each option is cheaper for your situation."]},
+        {"h": "Monitoring after go-live", "p": ["Ongoing monitoring of disk health, capacity, snapshot success and unusual file activity warns IT early about failing drives, shrinking free space or a possible ransomware attack in progress."]},
+        { h: 'Cost factors and next steps', p: [
+          'Cost depends on capacity, drive type, RAID level, network options such as 10GbE and the backup design. Share your current data volume and growth rate, and we will propose a configuration with usable capacity, protection level and backup plan. Learn more [about Absolute Solutions](/about) or see all our [infrastructure solutions](/saudi-arabia).',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'What is the difference between NAS and SAN?', a: 'NAS shares files over the network using protocols such as SMB and NFS; a SAN provides block storage to servers. The PX12-450R does both, with file sharing plus iSCSI block storage.' },
+      { q: 'How much usable space will we get from 48 TB?', a: 'Usable capacity depends on the RAID level; for example RAID 6 uses two drives for protection. We calculate usable space in the proposal.' },
+      { q: 'Can the NAS back up to the cloud?', a: 'Yes. It supports Amazon S3, EMC Atmos and Mozy for off-site cloud backup.' },
+      { q: 'Does the NAS work with Active Directory?', a: 'Yes. It integrates with Windows Active Directory for user and group permissions.' },
+      { q: 'Can we access files from mobile devices?', a: 'Yes. The Lenovo EMC Link app gives access from iPhone, iPad and Android, and Personal Cloud allows secure remote access.' },
+      { q: 'What happens if a drive fails?', a: 'With RAID and a hot spare, the NAS rebuilds automatically onto the spare drive and you replace the failed drive without downtime.' },
+      { q: 'Do you configure and support the storage?', a: 'Yes. We supply, configure and deploy the NAS with local support and the manufacturer warranty.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  network: {
+    article: {
+      heading: 'Network infrastructure services in Saudi Arabia: design, security and 24/7 monitoring',
+      updated: '2026-12',
+      takeaways: [
+        'Network infrastructure services cover the full lifecycle: design, cabling, switching, wireless, security, cloud connectivity and monitoring.',
+        'Redundant design and 24/7 monitoring support a 99.99% uptime SLA.',
+        'Security follows Zero Trust principles, with firewalls, IDS/IPS and segmentation.',
+        'Organisations in the Kingdom often align controls with the [NCA Essential Cybersecurity Controls](https://nca.gov.sa).',
+        'We work with [Cisco](https://www.cisco.com), Juniper, [Fortinet](https://www.fortinet.com), Palo Alto, Aruba and VMware.',
+      ],
+      sections: [
+        { h: 'What are network infrastructure services?', p: [
+          'Network infrastructure services are the design, installation, security and management of the systems that connect people, devices, data centres and the cloud — switches, routers, firewalls, wireless access points, cabling and the software that monitors them. A good network is invisible: everything simply works, quickly and securely.',
+          'Our [Network & Infrastructure](/infrastructure/network-infrastructure-in-saudi-arabia) team delivers the full lifecycle for organisations of every size across Saudi Arabia.',
+        ] },
+        { h: 'Services we provide', list: [
+          '**Network design and implementation:** architecture, deployment and data centre networking.',
+          '**Network security:** firewalls, IDS/IPS, VPN and Zero Trust segmentation.',
+          '**Cloud infrastructure:** connectivity to AWS, Azure and GCP, and hybrid designs.',
+          '**Structured cabling:** copper and fibre installation, management and testing.',
+          '**Wireless:** enterprise Wi-Fi 6 with WPA3, mesh coverage and guest access.',
+          '**Monitoring:** 24/7 monitoring, alerting, analytics and SLA reporting.',
+        ] },
+        { h: 'Designing for high availability', p: [
+          'Uptime is designed, not hoped for. We build redundant core and distribution layers, dual internet links, redundant power and failover for firewalls and routers, so a single failure does not stop the business. Critical applications — [banking systems](/banking-finance/anti-money-laundering-in-saudi-arabia), [hospital systems](/healthcare/hospital-information-systems-in-saudi-arabia) and control rooms such as our [cash-in-transit tracker](/banking-finance/cash-in-transit-tracker-in-saudi-arabia) — get the highest level of resilience.',
+        ] },
+        { h: 'Security built into the network', p: [
+          'Zero Trust assumes no device or user is trusted by default. In practice this means segmenting networks, verifying devices before they connect, inspecting traffic with next-generation firewalls and IDS/IPS, and encrypting remote access with VPN. Our [Raptor Eye platform](/enterprise-solutions/raptor-eye-cybersecurity) adds network access control (NAC), network monitoring (NMS) and SIEM correlation, and our [security testing team](/business-applications/quality-assurance-testing) runs penetration tests.',
+        ] },
+        { h: 'Wireless that keeps up', p: [
+          '[Wi-Fi 6](https://www.wi-fi.org) improves capacity in busy spaces like offices, hospitals and warehouses, and WPA3 strengthens authentication. Good wireless starts with a site survey and capacity plan, not just more access points. Warehouses running barcode scanners for [inventory management](/business-applications/inventory-management-system-in-saudi-arabia) and sites using mobile clock-in for [time and attendance](/business-applications/time-attendance-system-in-saudi-arabia) depend on reliable coverage.',
+        ] },
+        { h: 'Data centre and cloud connectivity', p: [
+          'We connect [enterprise servers](/infrastructure/enterprise-servers-in-saudi-arabia) and [storage](/infrastructure/enterprise-storage-in-saudi-arabia) with high-throughput, low-latency switching, and extend the network securely into AWS, Azure and Google Cloud for hybrid workloads. Virtualisation and software-defined networking use VMware technologies where appropriate.',
+        ] },
+        { h: '24/7 monitoring and management', p: [
+          'Our team monitors devices, links and performance around the clock, receives real-time alerts, resolves issues proactively and reports against SLAs every month. Capacity trends show when upgrades are needed before users notice slowdowns.',
+        ] },
+        { h: 'Our delivery process', list: [
+          '**Assess:** current network, risks, growth plans and compliance needs.',
+          '**Design:** architecture, redundancy, security and addressing.',
+          '**Implement:** cabling, hardware installation and configuration.',
+          '**Secure:** firewall policies, segmentation and access control.',
+          '**Monitor and manage:** 24/7 operations with SLA reporting.',
+        ] },
+        { h: 'Key terms explained', list: [
+          '**IDS / IPS:** systems that detect and block malicious network traffic.',
+          '**Zero Trust:** verify every user and device, every time, before granting access.',
+          '**Structured cabling:** a standardised, documented cabling system for a building.',
+          '**SLA:** a service level agreement defining uptime and response targets.',
+        ] },
+        {"h": "Benefits of a professionally managed network", "list": ["**High availability** — 99.99% uptime through redundant architecture and failover.", "**Scalability** — a design that grows with new sites, users and cloud services.", "**Enterprise security** — layered protection against evolving threats.", "**Cost optimisation** — right-sized equipment and fewer emergency call-outs."], "p": ["For many organisations the network is the single dependency behind every system — email, ERP, [document management](/business-applications/document-management-system-in-saudi-arabia), [Visage ERP](/enterprise-solutions/visage-erp), video calls and cloud apps. Investing in design and monitoring pays back every day those systems simply work."]},
+        {"h": "Common network mistakes", "p": ["Flat networks where every device can reach every other; undocumented cabling that makes troubleshooting slow; single internet links for critical sites; consumer-grade Wi-Fi in busy buildings; and no monitoring until users complain. Each creates outages or security gaps that a structured design removes. Before a major upgrade, a short assessment usually reveals the quick wins — often segmentation, redundant links and better wireless placement — that deliver most of the improvement for a fraction of the cost."]},
+        {"h": "What a network assessment covers", "list": ["An inventory of switches, routers, firewalls, access points and links, with firmware and support status.", "Traffic and capacity analysis to find bottlenecks and single points of failure.", "A security review of segmentation, firewall rules, remote access and wireless authentication.", "A cabling and rack review for documentation, labelling and physical risks.", "A prioritised roadmap with costs, quick wins and longer-term upgrades."]},
+        {"h": "A closer look at network layers", "p": ["A business network has several layers. The access layer connects users and devices through switches and Wi-Fi. The distribution and core layers link floors, buildings and the data centre with high-speed, redundant connections. The edge connects the organisation to the internet, branches and cloud services through routers, SD-WAN and firewalls. Security and monitoring run across every layer. Designing each layer for performance, resilience and security creates a network that supports the business rather than holding it back."]},
+        {"h": "Three real-world scenarios", "p": ["**Multi-branch company.** A retailer connects dozens of stores. SD-WAN combines broadband and private links, prioritises point-of-sale traffic and is managed centrally, cutting costs and improving uptime.", "**Hospital Wi-Fi.** Clinicians use mobile devices throughout a hospital. A wireless survey and well-designed access points deliver reliable coverage for medical devices, staff and guests on separate networks.", "**Bank data centre.** A bank needs fast, resilient connections between [servers](/infrastructure/enterprise-servers-in-saudi-arabia), [storage](/infrastructure/enterprise-storage-in-saudi-arabia) and security systems. A redundant core design with segmentation keeps critical services isolated and available."]},
+        {"h": "In-house vs managed network services", "p": ["Running networks in-house requires engineers skilled in switching, routing, wireless and security, plus 24/7 monitoring. Many organisations find it hard to staff these roles. Managed network services provide monitoring, incident response, configuration management and expert design support under agreed service levels, while the organisation keeps control of policies and priorities."]},
+        {"h": "Network design principles", "p": ["Good design starts with requirements: users, applications, traffic volumes, locations and growth. Key principles include redundancy for critical links, segmentation to limit the spread of attacks, quality of service for voice and critical applications, and standard configurations that simplify management. Documentation of designs and changes makes troubleshooting and future upgrades faster."]},
+        {"h": "Wireless networks", "p": ["Wi-Fi is now the main access method for many users. A professional wireless survey identifies the right number and placement of access points, avoiding dead zones and interference. Newer standards such as Wi-Fi 6 and 6E improve capacity in crowded spaces. Separate networks for staff, guests and devices, with strong authentication, protect the organisation."]},
+        {"h": "Network security", "p": ["Firewalls, intrusion prevention, secure remote access, network access control and segmentation are core defences. Zero trust principles, which verify every user and device before granting access, are increasingly adopted. Aligning security with the [NCA Essential Cybersecurity Controls](https://nca.gov.sa/en/) and frameworks such as the [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) supports compliance and resilience."]},
+        {"h": "Monitoring and 24/7 operations", "p": ["Continuous monitoring tracks device health, link usage, errors and security events. Alerts route to engineers who investigate and resolve issues, often before users notice. Trend reports show where capacity is running short and which devices need replacement."]},
+        {"h": "Measuring success", "p": ["Useful measures include network availability, incident counts and resolution times, link utilisation, wireless performance and user satisfaction. Service reports from a managed provider make these measures visible to management."]},
+        {"h": "Frequently overlooked requirements", "p": ["Organisations often overlook cabling quality, power and cooling for network rooms, configuration backups and lifecycle planning for switches and firewalls. Each can cause outages if ignored."]},
+        {"h": "Lifecycle and refresh", "p": ["Network equipment typically runs five to seven years, but security devices may need earlier refresh as threats change. Tracking support end dates and planning upgrades avoids running unsupported, vulnerable equipment."]},
+        {"h": "Trends in enterprise networking", "p": ["SD-WAN, secure access service edge (SASE), cloud-managed networking and AI-assisted operations are changing how networks are built and run. They bring centralised control and better visibility, but still depend on sound design fundamentals."]},
+        {"h": "Getting started", "p": ["Start with a network assessment covering topology, devices, performance, security and documentation. The findings guide priorities and a roadmap. To arrange an assessment, [contact our team](/contact)."]},
+        {"h": "Benefits of a well-run network", "p": ["Users notice the network only when it fails. A well-designed and well-monitored network keeps applications fast, video calls clear and branches connected, so staff can focus on their work. Security controls reduce the chance and impact of attacks. Centralised management lets IT make changes quickly and consistently. And clear documentation and reporting mean decisions about upgrades are based on evidence rather than guesswork."]},
+        {"h": "Branch and remote connectivity", "p": ["Branches and remote workers need secure, reliable access to central systems and cloud services. SD-WAN steers traffic over the best available links and fails over automatically when one drops. Remote access solutions with multi-factor authentication and device checks protect connections from home and travel, while cloud security services inspect traffic wherever users are."]},
+        {"h": "Network documentation and change control", "p": ["Accurate diagrams, device inventories, IP address plans and configuration backups are the foundation of reliable operations. Every change should be planned, reviewed, tested where possible and recorded, with a rollback plan. These habits prevent many outages and make troubleshooting much faster when problems occur."]},
+        {"h": "Questions to ask a managed network provider", "p": ["Ask about monitoring tools and coverage, response and resolution times, engineer certifications, how changes are approved, what reports you will receive, how security events are handled and how the provider supports equipment from the vendors you already use."]},
+        {"h": "Who benefits most", "p": ["Banks, hospitals, government entities, retailers with many branches and growing companies with limited IT staff gain the most, because downtime directly affects customers and revenue."]},
+        {"h": "Network refresh projects", "p": ["Replacing switches, firewalls or Wi-Fi across a site is disruptive unless well planned. Good projects audit current devices and configurations, design the target network, pre-stage and test equipment, schedule cutovers out of hours and verify every service afterwards. Clear communication with users and a rollback plan for each step keep business running throughout the change."]},
+        {"h": "Cost considerations", "p": ["Network costs include hardware, licences, support contracts, circuits and staff time. Managed services turn much of this into a predictable monthly fee and can lower total cost by reducing outages and emergency work."]},
+        {"h": "Standards and good practice", "p": ["Structured cabling standards, vendor design guides and frameworks such as ITIL for operations give teams shared, proven methods. Following them makes networks easier to support, audit and expand as the business grows."]},
+        {"h": "Monitoring after go-live", "p": ["After any change, close monitoring of link usage, errors, wireless performance and security alerts confirms the network is healthy and catches problems before users report them to the help desk."]},
+        { h: 'Industries and next steps', p: [
+          'We serve banks and financial institutions, government, healthcare, education, retail and manufacturing. Share your sites, users and critical applications, and we will propose an assessment, a target design and a phased plan. Learn more [about Absolute Solutions](/about) or browse all our [solutions](/saudi-arabia).',
+        ] },
+      ],
+    },
+    faqs: [
+      { q: 'Do you install structured cabling for new offices?', a: 'Yes. We design, install, label and test copper and fibre cabling for offices, warehouses and data centres.' },
+      { q: 'Can you take over monitoring of our existing network?', a: 'Yes. After an assessment we onboard your devices into 24/7 monitoring and management with agreed SLAs.' },
+      { q: 'Which firewall brands do you support?', a: 'We work with Fortinet, Palo Alto Networks, Cisco and Juniper, among others.' },
+      { q: 'Can you connect our office network to AWS or Azure?', a: 'Yes. We design secure hybrid connectivity to AWS, Azure and Google Cloud.' },
+      { q: 'How do you achieve 99.99% uptime?', a: 'Through redundant architecture and failover at critical points, plus 24/7 monitoring and proactive management.' },
+      { q: 'Do you do wireless site surveys?', a: 'Yes. We survey coverage and capacity before designing Wi-Fi 6 networks.' },
+      { q: 'Can you help us meet NCA cybersecurity controls?', a: 'We design network security in line with NCA requirements and can add monitoring and access control through Raptor Eye.' },
+    ],
+  },
+};

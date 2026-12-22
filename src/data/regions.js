@@ -67,11 +67,10 @@ export const REGIONS = {
     cities: ['Riyadh', 'Jeddah', 'Dammam', 'Al Khobar'],
     office: {
       name: 'Absolute Solutions | Riyadh Headquarters',
-      streetAddress: 'King Abdullah Road, Exit 10, P.O. Box 7021',
-      postalCode: '12482',
+      streetAddress: '18th Floor, Al-Faisaliah Tower',
       addressLocality: 'Riyadh',
       addressCountry: 'SA',
-      fullAddress: 'King Abdullah Road, Exit 10, P.O. Box 7021, Code 12482, Riyadh, Saudi Arabia.',
+      fullAddress: '18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia.',
       img: '/images/about/riyadh-office.webp',
     },
     complianceNote:
@@ -111,11 +110,10 @@ export const REGIONS = {
     cities: ['الرياض', 'جدة', 'الدمام', 'الخبر'],
     office: {
       name: 'Absolute Solutions | المقر الرئيسي بالرياض',
-      streetAddress: 'طريق الملك عبدالله، مخرج 10، ص.ب 7021',
-      postalCode: '12482',
+      streetAddress: 'الطابق 18، برج الفيصلية',
       addressLocality: 'الرياض',
       addressCountry: 'SA',
-      fullAddress: 'طريق الملك عبدالله، مخرج 10، ص.ب 7021، الرمز البريدي 12482، الرياض، المملكة العربية السعودية.',
+      fullAddress: 'الطابق 18، برج الفيصلية، الرياض، المملكة العربية السعودية.',
       img: '/images/about/riyadh-office.webp',
     },
     complianceNote:

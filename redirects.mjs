@@ -1,30 +1,22 @@
 // Permanent (301) redirects — final website structure (Dec 2026).
 // Every old URL goes to its closest current page in ONE hop (no chains).
-// Industries go to https://www.raptoreye.net/ (external).
 // Used by next.config.mjs. Keep in sync with ab-sol-net-redirects.csv.
 
 // Current pages (Dec 2026 restructure): one VAPT page and one SOC Management page.
 const VAPT = '/vapt';
 const SOCM = '/soc-management';
-const RAPTOR_EYE_PAGE = '/products/raptor-eye';
+const RAPTOR_EYE_PAGE = '/services/raptor-eye';
 const HOME = '/';
-// Industries live on the Raptor Eye website.
-const RAPTOR = 'https://www.raptoreye.net/';
-const IND = (s) => `${RAPTOR}industry-${s}`;
+// Industry pages, listed on the Solutions overview.
+const INDUSTRIES = '/solutions#industries';
+const IND = (s) => `/solutions/${s}`;
 
 // Retired sections and their closest current page.
 const ASSESS = VAPT;
 const A = () => VAPT;
 const SOC = SOCM;
 const S = () => SOCM;
-const SERVICE_MAP = {
-  'managed-security-services': SOCM,
-  'digital-forensics-incident-response': SOCM,
-  'cloud-security-services': VAPT,
-  'governance-risk-compliance': VAPT,
-  'identity-access-management': HOME,
-  'security-awareness-training': HOME,
-};
+const CS = '/cybersecurity-services'; // live again: hub and one page per service
 const SOLUTION_MAP = {
   'enterprise-security': SOCM,
   'cyber-resilience': SOCM,
@@ -33,12 +25,11 @@ const SOLUTION_MAP = {
   'iot-ot-security': VAPT,
   'data-protection-privacy': HOME,
 };
-const SVC = HOME;
-const SOL = HOME;
-const C = (s) => SERVICE_MAP[s];
+const SVC = CS;
+const C = (s) => `${CS}/${s}`;
 const L = (s) => SOLUTION_MAP[s];
-const GRC = VAPT;
-const BANKING = IND('banking');
+const GRC = C('governance-risk-compliance');
+const BANKING = IND('financial-services');
 const HEALTH = IND('healthcare');
 const INFRA = VAPT;
 
@@ -55,8 +46,8 @@ const LEGACY_SLUGS = [
   ...['/servers', '/servers-card', '/storages', '/network'].map((s) => r(s, INFRA)),
   r('/raptor-eye', RAPTOR_EYE_PAGE),
   r('/products', RAPTOR_EYE_PAGE),
+  r('/products/raptor-eye', RAPTOR_EYE_PAGE),
   r('/cyber-security', SVC),
-  r('/services', SVC),
   r('/soc', SOC),
   ...['/ccc', '/ccc-compliance', '/ccc-plus', '/nca-ecc', '/ciso-services'].map((s) => r(s, GRC)),
   r('/about-us', '/about'),
@@ -91,17 +82,17 @@ const OLD_SERVICES = [
   r('/enterprise-solutions/:slug*', HOME),
 ];
 
-/* Industry pages that moved to raptoreye.net */
-const RAPTOR_EYE_PAGES = [
-  r('/industries', RAPTOR),
-  r('/industries/banking-financial-services', IND('banking')),
+/* Old industry pages, now under /solutions */
+const OLD_INDUSTRIES = [
+  r('/industries', INDUSTRIES),
+  r('/industries/banking-financial-services', IND('financial-services')),
   r('/industries/healthcare-life-sciences', IND('healthcare')),
-  r('/industries/government-public-sector', IND('government')),
-  r('/industries/energy-utilities', IND('energy')),
-  r('/industries/telecommunications', IND('telecom')),
+  r('/industries/government-public-sector', IND('federal-government')),
+  r('/industries/energy-utilities', IND('energy-utilities')),
+  r('/industries/telecommunications', IND('telecommunications')),
   r('/industries/manufacturing-industrial', IND('manufacturing')),
-  r('/industries/technology-saas', IND('it-technology')),
-  r('/industries/:path*', RAPTOR),
+  r('/industries/technology-saas', IND('technology-saas')),
+  r('/industries/:path*', INDUSTRIES),
 ];
 
 /* 5. Pages from the interim redesign (Dec 2026) that the final structure replaced */
@@ -126,7 +117,8 @@ const INTERIM = [
   r('/solutions/identity-access-protection', C('identity-access-management')),
   r('/solutions/security-compliance-governance', GRC),
   r('/solutions/threat-detection-response', S('threat-detection-response')),
-  r('/solutions/:slug*', SOL),
+  // Other old /solutions/... URLs are redirected to /solutions by src/app/(en)/solutions/[solution]/page.jsx,
+  // so the new Solutions menu pages can live there.
   r('/ai/ai-security', ASSESS),
   r('/ai/ai-powered-security', S('threat-detection-response')),
   r('/ai/:slug*', HOME),
@@ -139,9 +131,6 @@ const MERGED = [
   r('/security-assessment-testing/:slug*', VAPT),
   r('/soc-services', SOCM),
   r('/soc-services/:slug*', SOCM),
-  r('/cybersecurity-services', HOME),
-  ...Object.entries(SERVICE_MAP).map(([slug, dest]) => r(`/cybersecurity-services/${slug}`, dest)),
-  r('/cybersecurity-services/:slug*', HOME),
   r('/cybersecurity-solutions', HOME),
   ...Object.entries(SOLUTION_MAP).map(([slug, dest]) => r(`/cybersecurity-solutions/${slug}`, dest)),
   r('/cybersecurity-solutions/:slug*', HOME),
@@ -158,4 +147,4 @@ const GUIDES = [
 const AR_CATS = 'business-applications|banking-finance|healthcare|infrastructure|enterprise-solutions';
 const ARABIC = [r(`/ar/:cat(${AR_CATS})/:slug*`, '/ar')];
 
-export const REDIRECTS = [...LEGACY_SLUGS, ...COUNTRY_PAGES, ...OLD_HUBS, ...OLD_SERVICES, ...RAPTOR_EYE_PAGES, ...INTERIM, ...MERGED, ...GUIDES, ...ARABIC];
+export const REDIRECTS = [...LEGACY_SLUGS, ...COUNTRY_PAGES, ...OLD_HUBS, ...OLD_SERVICES, ...OLD_INDUSTRIES, ...INTERIM, ...MERGED, ...GUIDES, ...ARABIC];

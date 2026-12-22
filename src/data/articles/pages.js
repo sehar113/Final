@@ -17,7 +17,7 @@ export const PAGE_ARTICLES = {
       ],
       sections: [
         { h: 'Who is Absolute Solutions?', p: [
-          'Absolute Solutions is a technology company headquartered on King Abdullah Road in Riyadh. Since 2003 we have designed, built, secured and supported software for banks, hospitals, government entities and enterprises in Saudi Arabia, and for clients in the USA, UK and Australia. Our team combines software engineers, AI specialists, cybersecurity experts, infrastructure engineers and domain consultants — so one partner can take a project from idea to secure, supported production. [Read our story](/about).',
+          'Absolute Solutions is a technology company headquartered in Al-Faisaliah Tower, Riyadh. Since 2003 we have designed, built, secured and supported software for banks, hospitals, government entities and enterprises in Saudi Arabia, and for clients in the USA, UK and Australia. Our team combines software engineers, AI specialists, cybersecurity experts, infrastructure engineers and domain consultants — so one partner can take a project from idea to secure, supported production. [Read our story](/about).',
         ] },
         { h: 'What does an IT company in Riyadh actually do for you?', p: [
           'For most clients we do three things. First, we **build software** that fits how Saudi organisations work — Arabic and English, Hijri dates, ZATCA, SAMA and NCA requirements. Second, we **run and protect it**, with infrastructure, monitoring and cybersecurity. Third, we **supply specialists** when internal teams need extra hands, from AI engineers to IBM middleware experts. The rest of this guide explains each area and where to find more.',
@@ -83,7 +83,7 @@ export const PAGE_ARTICLES = {
     },
     faqs: [
       { q: 'What does Absolute Solutions do?', a: 'Absolute Solutions is an IT company in Riyadh that builds custom software, banking and healthcare platforms, AI solutions and the Raptor Eye cybersecurity platform, and supplies infrastructure and specialist IT staff.' },
-      { q: 'Where is Absolute Solutions located?', a: 'Our headquarters is on King Abdullah Road – Exit 10 in Riyadh, Saudi Arabia, with offices in Naples (USA), Parramatta (Australia) and an offshore development centre in Lahore, Pakistan.' },
+      { q: 'Where is Absolute Solutions located?', a: 'Our headquarters is on the 18th floor of Al-Faisaliah Tower in Riyadh, Saudi Arabia, with offices in Naples (USA), Parramatta (Australia) and an offshore development centre in Lahore, Pakistan.' },
       { q: 'How long has Absolute Solutions been in business?', a: 'We were founded in 2003 and have delivered IT projects for more than two decades.' },
       { q: 'Is Absolute Solutions ISO certified?', a: 'Yes. We are certified to ISO/IEC 27001:2022 for information security and ISO 9001:2015 for quality management.' },
       { q: 'Do you build custom software or sell products?', a: 'Both. We offer ready products such as DMS, inventory, time and attendance, AML and Raptor Eye, and we build custom software around your processes.' },
@@ -130,7 +130,7 @@ export const PAGE_ARTICLES = {
           '**Partnership:** we measure success by our clients\' results.',
         ] },
         { h: 'Our offices', p: [
-          'Our headquarters is on King Abdullah Road – Exit 10, Riyadh. We also operate offices in Naples, Florida (USA) and Parramatta, New South Wales (Australia), and an offshore development centre in DHA, Lahore (Pakistan). This footprint lets us combine local presence with round-the-clock delivery capacity.',
+          'Our headquarters is on the 18th floor of Al-Faisaliah Tower, Riyadh. We also operate offices in Naples, Florida (USA) and Parramatta, New South Wales (Australia), and an offshore development centre in DHA, Lahore (Pakistan). This footprint lets us combine local presence with round-the-clock delivery capacity.',
         ] },
         { h: 'Working in the Saudi regulatory landscape', p: [
           'Most of our clients are regulated. We design for the expectations of the [Saudi Central Bank (SAMA)](https://www.sama.gov.sa), [ZATCA](https://zatca.gov.sa) e-invoicing, the [National Cybersecurity Authority](https://nca.gov.sa) controls and national data protection law. That knowledge is built into our products and into how our consultants run projects.',

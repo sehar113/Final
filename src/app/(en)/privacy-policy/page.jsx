@@ -30,7 +30,7 @@ export const metadata = {
 const SECTIONS = [
   {
     h: '1. Who we are',
-    p: 'Absolute Solutions ("AbSol", "we", "us") is an ISO/IEC 27001:2022 and ISO 9001:2015 certified cybersecurity company headquartered at King Abdullah Road, Exit 10, P.O. Box 7021, Riyadh 12482, Saudi Arabia, with an engineering center in Lahore, Pakistan and regional contact offices in the United States and Australia.',
+    p: 'Absolute Solutions ("AbSol", "we", "us") is an ISO/IEC 27001:2022 and ISO 9001:2015 certified cybersecurity company headquartered at 18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia, with an engineering center in Lahore, Pakistan and regional contact offices in the United States and Australia.',
   },
   {
     h: '2. Information we collect',
@@ -119,7 +119,7 @@ export default function PrivacyPolicyPage() {
 
             <div className="rounded-2xl bg-paper-2 p-6 text-[14.5px] leading-relaxed text-ink/75">
               <strong className="block text-ink">Privacy Contact | Absolute Solutions</strong>
-              King Abdullah Road, Exit 10, P.O. Box 7021, Code 12482, Riyadh, Saudi Arabia ·{' '}
+              18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia ·{' '}
               <a href={`mailto:${SALES_EMAIL}`} className="text-brand underline">
                 {SALES_EMAIL}
               </a>{' '}

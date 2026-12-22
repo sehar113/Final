@@ -48,7 +48,7 @@ export const ABOUT = {
     {
       title: 'Raptor Eye Platform',
       desc: 'Our own SIEM, SOAR and threat intelligence platform, the engine behind our SOC.',
-      href: '/products/raptor-eye',
+      href: '/services/raptor-eye',
       items: ['SIEM', 'SOAR', 'Threat intelligence', 'Compliance dashboards'],
     },
   ],
@@ -59,7 +59,7 @@ export const ABOUT = {
     { title: 'Fix-ready results', desc: 'Every finding comes with clear priorities and remediation steps, and a re-test.' },
   ],
   faqs: [
-    { q: 'Where is Absolute Solutions based?', a: 'Our headquarters is on King Abdullah Road in Riyadh, Saudi Arabia. We also have an engineering center in Lahore, Pakistan, and contact offices in Naples, Florida (USA) and Parramatta, NSW (Australia).' },
+    { q: 'Where is Absolute Solutions based?', a: 'Our headquarters is on the 18th floor of Al-Faisaliah Tower in Riyadh, Saudi Arabia. We also have an engineering center in Lahore, Pakistan, and contact offices in Naples, Florida (USA) and Parramatta, NSW (Australia).' },
     { q: 'How long has Absolute Solutions been in business?', a: 'Absolute Solutions was founded in Riyadh in 2003.' },
     { q: 'What certifications does Absolute Solutions hold?', a: 'We are certified to ISO/IEC 27001:2022 for information security management and ISO 9001:2015 for quality management.' },
     { q: 'What is Raptor Eye?', a: 'Raptor Eye is our own cybersecurity platform combining SIEM, SOAR, threat intelligence and compliance visibility. It powers our SOC services.' },

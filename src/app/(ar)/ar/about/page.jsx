@@ -134,7 +134,7 @@ export default function ArabicAboutPage() {
               <p className="mt-5 text-[16px] leading-[1.9] text-ink/75">
                 نجمع بين الخبرة الهندسية العميقة والفهم الدقيق للمتطلبات التشغيلية والتنظيمية في السوق السعودي. نعمل عن قرب مع
                 فرق تقنية المعلومات والمالية والأمن السيبراني لتسليم أنظمة مستقرة قابلة للتوسع مع دعم فني مباشر من مكتبنا في
-                طريق الملك عبدالله بالرياض.
+                برج الفيصلية بالرياض.
               </p>
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 <div className="rounded-2xl bg-paper-2 p-6">

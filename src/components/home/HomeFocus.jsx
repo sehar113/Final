@@ -171,7 +171,7 @@ export function IndustriesStrip() {
             </a>
           ))}
           <a href={INDUSTRIES.href} className="reveal group flex items-center justify-between gap-3 rounded-2xl bg-brand px-5 py-5 text-[16px] font-medium text-white">
-            All industries on Raptor Eye
+            See all industries
             <ArrowIcon className="shrink-0" />
           </a>
         </div>

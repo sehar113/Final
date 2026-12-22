@@ -65,6 +65,11 @@
     font-feature-settings: "ss01";
   }
 
+  /* Grid items may shrink below the width of their longest line, so nothing is cut off on phones. */
+  .grid > * {
+    min-width: 0;
+  }
+
   /* Headings: one typeface, no italics. Emphasis inside a heading is shown in the brand colour. */
   h1, h2, h3 {
     letter-spacing: -0.03em;
@@ -144,4 +149,9 @@
 .bg-brand .text-brand,
 .bg-brand.text-brand {
   color: #fff;
+}
+/* The mobile menu fills the screen: nothing may float over its links. */
+html[data-menu-open] .hide-when-menu-open {
+  visibility: hidden;
+  transition: none;
 }

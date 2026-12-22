@@ -16,11 +16,11 @@ export const OFFICES = [
     hq: true,
     isStaffedOffice: true,
     href: '/contact',
-    address: 'King Abdullah Road, Exit 10, P.O. Box 7021, Code 12482, Riyadh, Saudi Arabia.',
+    address: '18th Floor, Al-Faisaliah Tower, Riyadh, Saudi Arabia.',
     email: 'salesksa@ab-sol.net',
     phone: '+966 50 825 0090',
     phoneHref: 'tel:+966508250090',
-    mapQuery: 'King Abdullah Road Exit 10 Riyadh Saudi Arabia',
+    mapQuery: 'Al Faisaliah Tower Riyadh Saudi Arabia',
   },
   {
     id: 'us',
@@ -85,9 +85,13 @@ export const PARTNERS = [
 
 export const COMPLIANCE_CERTIFICATES_URL = '/compliance-certificates';
 
+/** Google Tag Manager container, loaded on every page by both root layouts. */
+export const GTM_ID = 'GTM-T5NRXK4X';
+
 export const SOCIAL_LINKS = [
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/absolue-solutions/' },
   { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/absolutesolutions1' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/absolutesolutions1/' },
   { id: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@AbsoluteSolutions1' },
   { id: 'x', label: 'X', href: 'https://x.com/absoleSolution' },
 ];

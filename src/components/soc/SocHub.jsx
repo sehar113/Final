@@ -41,9 +41,9 @@ function SocPanel() {
           ['42', 'Alerts today'],
           ['4', 'Confirmed'],
         ].map(([v, l]) => (
-          <div key={l} className="rounded-2xl bg-white/[0.04] p-4">
-            <p className="text-[22px] font-medium leading-none">{v}</p>
-            <p className="mt-2 text-[12px] text-white/50">{l}</p>
+          <div key={l} className="rounded-2xl bg-white/[0.04] p-4 max-[400px]:px-2">
+            <p className="text-[22px] font-medium leading-none max-[400px]:text-[18px]">{v}</p>
+            <p className="mt-2 text-[12px] text-white/50 max-[400px]:text-[11px]">{l}</p>
           </div>
         ))}
       </div>

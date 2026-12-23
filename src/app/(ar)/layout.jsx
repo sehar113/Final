@@ -79,7 +79,7 @@ export default function ArabicRootLayout({ children }) {
         <SmoothScroll />
         {children}
         <WhatsAppFloat lang="ar" />
-        <CookieConsent />
+        <CookieConsent lang="ar" />
       </body>
     </html>
   );

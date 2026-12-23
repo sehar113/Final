@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { REGIONS } from '../../data/regions';
+import { externalProps } from './primitives';
 
 const AR_SERVICE_LINKS = [
   { label: 'تقييم الثغرات واختبار الاختراق (VAPT)', href: '/vapt' },
@@ -173,6 +174,7 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
               <li key={l.href}>
                 <a
                   href={l.href}
+                  {...externalProps(l.href)}
                   className="group flex items-center justify-between rounded-xl px-3.5 py-2.5 text-[14px] text-white/80 transition-colors hover:bg-white/[0.06] hover:text-white"
                 >
                   <span>{l.label}</span>
@@ -207,7 +209,7 @@ export default function ArabicNav({ contactHref = '#contact', enHref = '/' }) {
         <ul className="space-y-1">
           {AR_SERVICE_LINKS.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="block rounded-xl py-2 text-[15px] text-white/85">
+              <a href={l.href} {...externalProps(l.href)} className="block rounded-xl py-2 text-[15px] text-white/85">
                 {l.label}
               </a>
             </li>

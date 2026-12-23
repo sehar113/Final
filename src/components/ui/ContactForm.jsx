@@ -5,7 +5,34 @@ import { useRouter } from 'next/navigation';
 import { getRegion } from '../../data/regions';
 
 const FIELD =
-  'w-full rounded-2xl border bg-white/[0.03] px-4 py-3.5 text-[15px] text-white placeholder:text-white/40 outline-none transition-colors focus:border-white/45';
+  'w-full rounded-2xl border bg-white/[0.03] px-4 py-3.5 text-[15px] text-white placeholder:text-white/40 outline-none transition-colors';
+
+const ERRORS = {
+  en: {
+    name: 'Please enter your full name.',
+    emailEmpty: 'Please enter your work email.',
+    email: 'Please enter a valid email, for example name@company.com.',
+    message: 'Please write a short message.',
+    consent: 'Please tick the box to accept the privacy notice.',
+  },
+  ar: {
+    name: 'يرجى إدخال الاسم الكامل.',
+    emailEmpty: 'يرجى إدخال البريد الإلكتروني.',
+    email: 'يرجى إدخال بريد إلكتروني صحيح، مثل name@company.com.',
+    message: 'يرجى كتابة رسالة قصيرة.',
+    consent: 'يرجى تحديد المربع للموافقة على إشعار الخصوصية.',
+  },
+};
+
+/** Message under the box it belongs to. */
+function FieldError({ id, text }) {
+  if (!text) return null;
+  return (
+    <p id={id} role="alert" className="mt-1.5 px-1 text-[13px] leading-snug text-[#ff9a8d]">
+      {text}
+    </p>
+  );
+}
 
 function readUtmParams() {
   if (typeof window === 'undefined') return {};
@@ -47,6 +74,8 @@ export default function ContactForm({
   const region = getRegion(regionId);
   const isAr = region.dir === 'rtl';
 
+  const thankYouHref = `${isAr ? '/ar' : ''}/thank-you?region=${region.id}`;
+
   const [v, setV] = useState({
     name: '',
     email: '',
@@ -65,14 +94,18 @@ export default function ContactForm({
     if (err[k]) setErr((s) => ({ ...s, [k]: false }));
   };
 
+  /** Checks every required box, shows a message under each wrong one and moves to the first. */
   const validate = () => {
+    const t = ERRORS[isAr ? 'ar' : 'en'];
     const e = {};
-    if (!v.name.trim()) e.name = true;
-    if (!/^\S+@\S+\.\S+$/.test(v.email)) e.email = true;
-    if (!v.message.trim()) e.message = true;
-    if (!v.consent) e.consent = true;
+    if (!v.name.trim()) e.name = t.name;
+    if (!/^\S+@\S+\.\S+$/.test(v.email)) e.email = v.email.trim() ? t.email : t.emailEmpty;
+    if (!v.message.trim()) e.message = t.message;
+    if (!v.consent) e.consent = t.consent;
     setErr(e);
-    return Object.keys(e).length === 0;
+    const first = Object.keys(e)[0];
+    if (first) document.getElementById(`cf-${first}`)?.focus();
+    return !first;
   };
 
   const buildPayload = (method) => {
@@ -133,7 +166,7 @@ export default function ContactForm({
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok) throw new Error(data.error || 'send_failed');
       fireLeadEvent(tracking);
-      router.push(`/thank-you?region=${region.id}`);
+      router.push(thankYouHref);
     } catch {
       setStatus('failed');
     }
@@ -144,39 +177,47 @@ export default function ContactForm({
     const { text, tracking } = buildPayload('whatsapp_form');
     fireLeadEvent(tracking);
     window.open(`https://wa.me/${region.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    router.push(`/thank-you?region=${region.id}`);
+    router.push(thankYouHref);
   };
 
-  const bad = (k) => (err[k] ? 'border-brand/80' : 'border-white/12');
+  const bad = (k) => (err[k] ? 'border-[#ff9a8d]' : 'border-white/12 focus:border-white/45');
 
   return (
     <form dir={region.dir} noValidate onSubmit={sendEmail} className="relative grid gap-3">
       <div className="grid gap-3 sm:grid-cols-2">
-        <label className="sr-only" htmlFor="cf-name">
-          {isAr ? 'الاسم الكامل' : 'Full name'}
-        </label>
-        <input
-          id="cf-name"
-          className={`${FIELD} ${bad('name')}`}
-          placeholder={isAr ? 'الاسم الكامل *' : 'Full name *'}
-          autoComplete="name"
-          value={v.name}
-          onChange={set('name')}
-          aria-invalid={!!err.name}
-        />
-        <label className="sr-only" htmlFor="cf-email">
-          {isAr ? 'البريد الإلكتروني للعمل' : 'Work email'}
-        </label>
-        <input
-          id="cf-email"
-          type="email"
-          className={`${FIELD} ${bad('email')}`}
-          placeholder={isAr ? 'البريد الإلكتروني للعمل *' : 'Work email *'}
-          autoComplete="email"
-          value={v.email}
-          onChange={set('email')}
-          aria-invalid={!!err.email}
-        />
+        <div>
+          <label className="sr-only" htmlFor="cf-name">
+            {isAr ? 'الاسم الكامل' : 'Full name'}
+          </label>
+          <input
+            id="cf-name"
+            className={`${FIELD} ${bad('name')}`}
+            placeholder={isAr ? 'الاسم الكامل *' : 'Full name *'}
+            autoComplete="name"
+            value={v.name}
+            onChange={set('name')}
+            aria-invalid={!!err.name}
+            aria-describedby={err.name ? 'cf-name-error' : undefined}
+          />
+          <FieldError id="cf-name-error" text={err.name} />
+        </div>
+        <div>
+          <label className="sr-only" htmlFor="cf-email">
+            {isAr ? 'البريد الإلكتروني للعمل' : 'Work email'}
+          </label>
+          <input
+            id="cf-email"
+            type="email"
+            className={`${FIELD} ${bad('email')}`}
+            placeholder={isAr ? 'البريد الإلكتروني للعمل *' : 'Work email *'}
+            autoComplete="email"
+            value={v.email}
+            onChange={set('email')}
+            aria-invalid={!!err.email}
+            aria-describedby={err.email ? 'cf-email-error' : undefined}
+          />
+          <FieldError id="cf-email-error" text={err.email} />
+        </div>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
@@ -185,7 +226,7 @@ export default function ContactForm({
         </label>
         <input
           id="cf-company"
-          className={`${FIELD} border-white/12`}
+          className={`${FIELD} border-white/12 focus:border-white/45`}
           placeholder={isAr ? 'اسم الشركة أو الجهة' : 'Company / Organisation'}
           autoComplete="organization"
           value={v.company}
@@ -198,7 +239,7 @@ export default function ContactForm({
             </label>
             <select
               id="cf-service"
-              className={`${FIELD} border-white/12 appearance-none ${v.service ? '' : 'text-white/40'}`}
+              className={`${FIELD} border-white/12 focus:border-white/45 appearance-none ${v.service ? '' : 'text-white/40'}`}
               value={v.service}
               onChange={set('service')}
             >
@@ -225,38 +266,39 @@ export default function ContactForm({
         onChange={set('website')}
       />
 
-      <label className="sr-only" htmlFor="cf-message">
-        {isAr ? 'تفاصيل المشروع' : 'Project details'}
-      </label>
-      <textarea
-        id="cf-message"
-        rows={4}
-        className={`${FIELD} ${bad('message')} resize-none`}
-        placeholder={isAr ? 'أخبرنا عن مشروعك أو متطلباتك *' : 'Tell us about your project, timeline or goals *'}
-        value={v.message}
-        onChange={set('message')}
-        aria-invalid={!!err.message}
-      />
+      <div>
+        <label className="sr-only" htmlFor="cf-message">
+          {isAr ? 'تفاصيل المشروع' : 'Project details'}
+        </label>
+        <textarea
+          id="cf-message"
+          rows={4}
+          className={`${FIELD} ${bad('message')} block resize-none`}
+          placeholder={isAr ? 'أخبرنا عن مشروعك أو متطلباتك *' : 'Tell us about your project, timeline or goals *'}
+          value={v.message}
+          onChange={set('message')}
+          aria-invalid={!!err.message}
+          aria-describedby={err.message ? 'cf-message-error' : undefined}
+        />
+        <FieldError id="cf-message-error" text={err.message} />
+      </div>
 
       {/* Region-aware Privacy Consent (PDPL / CCPA / APP) */}
-      <label className={`flex cursor-pointer items-start gap-2.5 text-[12.5px] leading-relaxed ${err.consent ? 'text-brand-soft' : 'text-white/60'}`}>
-        <input
-          type="checkbox"
-          checked={v.consent}
-          onChange={set('consent')}
-          className="mt-1 h-4 w-4 shrink-0 accent-brand"
-          aria-invalid={!!err.consent}
-        />
-        <span>{region.consentText}</span>
-      </label>
-
-      {Object.keys(err).some((k) => err[k]) && (
-        <p className="text-[13px] text-brand-soft" role="alert">
-          {isAr
-            ? 'يرجى إدخال الاسم، بريد إلكتروني صحيح، تفاصيل الطلب، والموافقة على سياسة الخصوصية.'
-            : 'Please fill in your name, a valid work email, a short message and accept the privacy notice.'}
-        </p>
-      )}
+      <div>
+        <label className={`flex cursor-pointer items-start gap-2.5 text-[12.5px] leading-relaxed ${err.consent ? 'text-[#ff9a8d]' : 'text-white/60'}`}>
+          <input
+            id="cf-consent"
+            type="checkbox"
+            checked={v.consent}
+            onChange={set('consent')}
+            className="mt-1 h-4 w-4 shrink-0 accent-brand"
+            aria-invalid={!!err.consent}
+            aria-describedby={err.consent ? 'cf-consent-error' : undefined}
+          />
+          <span>{region.consentText}</span>
+        </label>
+        <FieldError id="cf-consent-error" text={err.consent} />
+      </div>
 
       <div className="mt-1 flex flex-wrap items-center gap-2.5">
         {region.ctaMode === 'whatsapp' ? (

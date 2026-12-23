@@ -37,6 +37,8 @@ Footer legal links: Privacy Policy · Terms & Conditions · Disclaimer. WhatsApp
 | Blog `/blogs` and articles `/blogs/<slug>` (8) | `src/data/blog/` (how to add one: `index.js`) |
 | Mission, Vision, Company History | `src/data/company.js` |
 | Share images (1200 x 630) | `public/images/og/` |
+| "Page not found" (404) page | `src/components/ui/NotFoundPage.jsx`, Arabic: `src/app/(ar)/ar/not-found.jsx` |
+| Thank-you pages (after the contact form) | `src/app/(en)/thank-you/`, Arabic: `src/app/(ar)/ar/thank-you/` |
 | Terms & Conditions, Disclaimer | `src/data/legal.js` |
 | Homepage text | `src/data/homepage.js`, `src/data/home.js` |
 | About page text (history, mission, vision, ISO) | `src/data/about.js` |

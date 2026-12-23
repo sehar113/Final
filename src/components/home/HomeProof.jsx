@@ -90,7 +90,7 @@ export function Reviews() {
         <div className="reveal lg:sticky lg:top-28 lg:self-start">
           <Eyebrow>Google reviews</Eyebrow>
           <p className="mt-8 text-[120px] font-medium leading-none tracking-[-0.06em] text-white">4.4</p>
-          <Stars n={5} className="mt-3 text-brand" />
+          <Stars n={4.4} className="mt-3 text-brand" />
           <p className="mt-3 text-[15px] text-white/50">Based on 14 Google reviews</p>
           <p className="mt-6 text-[20px] leading-snug text-white/85">What global clients say about our offshore software development services.</p>
           <ArrowLink href="https://www.google.com/maps/search/Absolute+Solutions+Riyadh" target="_blank" rel="noopener noreferrer" className="mt-7">

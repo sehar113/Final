@@ -23,7 +23,7 @@ const HERO_PARALLAX_ITEMS = [
     height: 135,
     speed: 0.28,
     className:
-      'left-3 top-[195px] w-[124px] xl:left-5 xl:top-[185px] xl:w-[148px]',
+      'left-5 top-[185px] w-[148px] max-[1439px]:hidden', // below 1440px it would sit behind the heading
   },
   {
     src: '/hero-images/icon4/icon6.svg',
@@ -31,7 +31,7 @@ const HERO_PARALLAX_ITEMS = [
     height: 55,
     speed: 0.18,
     className:
-      'left-[86px] top-[360px] w-[62px] opacity-85 xl:left-[124px] xl:top-[368px] xl:w-[70px]',
+      'left-[124px] top-[368px] w-[70px] opacity-85 max-[1439px]:hidden',
   },
   {
     src: '/hero-images/icon4/icon3.svg',
@@ -337,24 +337,29 @@ export default function HomeHero() {
           </div>
         </div>
 
-        {/* Seamless Riyadh Kingdom Tower skyline backdrop: lightweight WebP, edge-blended into bg-ink */}
+        {/* Seamless Riyadh Kingdom Tower skyline backdrop: edge-blended into bg-ink. Phones get the smaller file */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 top-0 z-0 h-[800px] overflow-hidden select-none [contain:layout_style_paint] sm:h-[900px]"
         >
-          <img
-            src="/images/bg-tower.webp"
-            alt=""
-            width={1440}
-            height={804}
-            decoding="async"
-            fetchPriority="high"
-            className="absolute left-1/2 top-24 h-auto w-[115%] min-w-[760px] max-w-[1440px] -translate-x-1/2 object-contain opacity-[0.74] sm:top-16 sm:w-full sm:opacity-[0.8]"
-          />
+          <picture>
+            <source media="(max-width: 767px)" srcSet="/images/bg-tower-mobile.webp" />
+            <img
+              src="/images/bg-tower.webp"
+              alt=""
+              width={1440}
+              height={804}
+              decoding="async"
+              fetchPriority="high"
+              className="absolute left-1/2 top-24 h-auto w-[115%] min-w-[760px] max-w-[1440px] -translate-x-1/2 object-contain opacity-[0.74] sm:top-16 sm:w-full sm:opacity-[0.8]"
+            />
+          </picture>
           <div
             className="absolute inset-0"
             style={{
               background: [
+                // Dark pool behind the heading and intro, so the tower lights never compete with the text
+                'radial-gradient(ellipse 620px 330px at 50% 400px, rgba(10,10,11,0.78) 0%, rgba(10,10,11,0.66) 55%, transparent 100%)',
                 'linear-gradient(180deg, rgba(10,10,11,0.72) 0%, rgba(10,10,11,0.16) 22%, rgba(10,10,11,0.16) 58%, rgba(10,10,11,0.86) 84%, #0a0a0b 100%)',
                 'linear-gradient(90deg, #0a0a0b 0%, #0a0a0b 12%, rgba(10,10,11,0.65) 22%, transparent 34%, transparent 66%, rgba(10,10,11,0.65) 78%, #0a0a0b 88%, #0a0a0b 100%)',
               ].join(', '),

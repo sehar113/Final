@@ -49,9 +49,9 @@ function SocPanel() {
       </div>
       <ul className="mt-4 grid gap-2">
         {ALERTS.map((a) => (
-          <li key={a.text} className="flex items-center gap-3 rounded-2xl bg-white/[0.03] p-3.5">
+          <li key={a.text} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-2xl bg-white/[0.03] p-3.5 sm:flex-nowrap">
             <span className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-medium ${SEV[a.sev]}`}>{a.sev}</span>
-            <span className="min-w-0 flex-1 truncate text-[13.5px] text-white/80">{a.text}</span>
+            <span className="order-last w-full min-w-0 text-[13.5px] leading-snug sm:order-none sm:w-auto sm:flex-1 text-white/80">{a.text}</span>
             <span className="shrink-0 text-[12px] text-white/45">{a.state}</span>
           </li>
         ))}

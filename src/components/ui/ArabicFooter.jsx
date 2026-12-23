@@ -1,7 +1,7 @@
 import React from 'react';
 import { REGIONS } from '../../data/regions';
 import { SOCIAL_LINKS } from '../../data/site';
-import { CONTAINER, BTN_PRIMARY, BTN_GREY } from './primitives';
+import { CONTAINER, BTN_PRIMARY, BTN_GREY, externalProps } from './primitives';
 import DaybreakGlobe from './DaybreakGlobe';
 
 const AR_PRODUCTS = [
@@ -133,7 +133,7 @@ export default function ArabicFooter({ contactHref = '/ar/contact' }) {
             <ul className="grid gap-2 sm:grid-cols-2">
               {AR_PRODUCTS.map((p) => (
                 <li key={p.href}>
-                  <a href={p.href} className="text-[14px] text-white/80 transition-colors hover:text-white">
+                  <a href={p.href} {...externalProps(p.href)} className="text-[14px] text-white/80 transition-colors hover:text-white">
                     {p.label}
                   </a>
                 </li>

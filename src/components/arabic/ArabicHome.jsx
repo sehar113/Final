@@ -4,7 +4,7 @@ import ArabicFooter from '../ui/ArabicFooter';
 import ContactForm from '../ui/ContactForm';
 import AnalyticsRegion from '../ui/AnalyticsRegion';
 import { RevealSection } from '../ui/motion';
-import { CONTAINER, BTN_PRIMARY, BTN_GREY, Eyebrow } from '../ui/primitives';
+import { CONTAINER, BTN_PRIMARY, BTN_GREY, Eyebrow, externalProps } from '../ui/primitives';
 import { AR_HOME } from '../../data/arabic';
 
 /* Arabic homepage (/ar): cybersecurity first, matching the English redesign. */
@@ -68,6 +68,7 @@ export default function ArabicHome() {
                 <a
                   key={s.title}
                   href={s.href}
+                  {...externalProps(s.href)}
                   className="reveal group flex flex-col rounded-[26px] border border-white/[0.08] bg-ink p-7 transition-colors duration-500 hover:border-brand/40"
                   style={{ '--d': `${Math.min(i, 5) * 60}ms` }}
                 >
@@ -143,6 +144,7 @@ export default function ArabicHome() {
               <a
                 key={b.title}
                 href={b.href}
+                {...externalProps(b.href)}
                 className="reveal group rounded-[28px] border border-white/[0.08] bg-ink-2 p-8 transition-colors hover:border-brand/40"
                 style={{ '--d': `${i * 90}ms` }}
               >

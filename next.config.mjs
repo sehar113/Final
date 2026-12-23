@@ -7,6 +7,7 @@ const nextConfig = {
   },
   experimental: {
     caseSensitiveRoutes: true,
+    globalNotFound: true, // src/app/global-not-found.jsx: the site has two root layouts (en, ar)
   },
   async redirects() {
     // All 301s for the Dec 2026 redesign live in redirects.mjs (one hop, no chains).

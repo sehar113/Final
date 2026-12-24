@@ -6,13 +6,13 @@ const BASE = '/soc-management';
 export const SOC_HUB = {
   path: BASE,
   label: 'SOC Management',
-  metaTitle: 'SOC Management Services: Managed SOC, SIEM & XDR | AbSol',
+  metaTitle: 'Managed SOC & SOC as a Service in Saudi Arabia | AbSol',
   metaDescription:
-    'SOC management services from Absolute Solutions: 24/7 monitoring, SIEM, XDR, threat detection, incident response and compliance reporting, powered by Raptor Eye.',
-  keywords: ['SOC management', 'SOC services', 'managed SOC', 'security operations center', 'SOC as a service', 'SOC Saudi Arabia', 'managed detection and response'],
+    'Managed SOC services in Saudi Arabia: 24/7 monitoring, SIEM, XDR and incident response, fully managed or co-managed, from an ISO 27001 certified company.',
+  keywords: ['managed SOC services', 'SOC as a service', 'SOC service provider', 'SOC services Saudi Arabia', 'SOC management', 'security operations center', 'managed detection and response'],
   eyebrow: 'Security Operations Center',
-  title: 'SOC Management',
-  titleAccent: 'Services',
+  title: 'Managed SOC Services',
+  titleAccent: 'in Saudi Arabia',
   lead: 'Eyes on your environment, every hour of every day.',
   intro:
     'Our Security Operations Center monitors your servers, cloud, endpoints, network and Microsoft 365, separates real attacks from noise and responds before an incident becomes a breach. Powered by our own Raptor Eye platform.',
@@ -35,6 +35,20 @@ export const SOC_HUB = {
       { title: 'Process', desc: 'Documented use cases, playbooks, escalation paths and SLAs.' },
       { title: 'Technology', desc: 'SIEM, SOAR, XDR and threat intelligence working as one platform.' },
       { title: 'Governance', desc: 'Monthly reporting, KPIs and evidence for auditors and regulators.' },
+    ],
+  },
+  asAService: {
+    title: 'SOC as a service',
+    titleAccent: 'in Saudi Arabia',
+    paragraphs: [
+      'SOC as a service means you subscribe to a working Security Operations Center instead of building one. The analysts, the SIEM and the response process come as one managed SOC service, for a fixed monthly fee.',
+      'SOC service providers can look alike on paper. These four questions help you compare them, and here is how we answer each one.',
+    ],
+    points: [
+      { title: 'Who watches the alerts?', desc: 'L1, L2 and L3 analysts, 24/7. They confirm a threat before it reaches your team.' },
+      { title: 'Where is our data kept?', desc: 'We can run the SIEM you already own, on premises or in the cloud, so your logs can stay in your environment.' },
+      { title: 'Can we keep our own team and tools?', desc: 'Yes. Choose fully managed, co-managed or hybrid, on Raptor Eye or on your existing SIEM or XDR.' },
+      { title: 'What do we show an auditor?', desc: 'Monitoring, log retention and incident records that support NCA ECC, SAMA CSF, ISO 27001 and PCI DSS.' },
     ],
   },
   whyImportant: [
@@ -106,6 +120,8 @@ export const SOC_HUB = {
   faqs: [
     { q: 'What is a Security Operations Center (SOC)?', a: 'A SOC is a team, platform and set of processes that continuously monitors an organisation’s IT environment, detects threats, investigates alerts and responds to security incidents.' },
     { q: 'What does SOC management include?', a: 'SOC management covers 24/7 monitoring, alert triage, investigation, incident response, threat hunting, platform tuning and regular reporting, delivered by our analysts on the Raptor Eye platform.' },
+    { q: 'Do you provide SOC as a service in Saudi Arabia?', a: 'Yes. We provide managed SOC services to organisations in Saudi Arabia from our headquarters in the Kingdom, either fully managed, co-managed with your team, or running on the SIEM you already own.' },
+    { q: 'What is the difference between a managed SOC and SOC as a service?', a: 'In practice the two terms describe the same thing: an outside provider runs security monitoring, investigation and response for you. SOC as a service usually stresses the subscription model, with platform and analysts included in one monthly fee.' },
     { q: 'Do we need our own SIEM to use your SOC?', a: 'No. We can deliver the service on our Raptor Eye platform, or operate the SIEM or XDR you already own.' },
     { q: 'How long does SOC onboarding take?', a: 'Most organisations are onboarded in a few weeks. Critical systems are connected first so monitoring starts early.' },
     { q: 'What is the difference between a managed SOC and a co-managed SOC?', a: 'In a managed SOC we run monitoring and response end to end. In a co-managed SOC your team and ours share the work, with agreed roles and escalation paths.' },

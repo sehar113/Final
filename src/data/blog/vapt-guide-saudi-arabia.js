@@ -35,7 +35,7 @@ export default {
     ] },
     { h: 'What to do with the report', blocks: [
       'Start with findings that can be reached from the internet and lead to sensitive data. Give each one an owner and a date. Then use the retest to confirm that the fixes work. Finally, look for the pattern behind the findings: if five of them come from missing updates, the update process is the real problem.',
-      'Our [VAPT service](/vapt) covers web and mobile applications, APIs, networks, cloud and Microsoft 365. If you already have a long list of open findings, the [AI Vulnerability Remediation Program](/services/ai-vulnerability-remediation) helps you to close them.',
+      'Our [VAPT service in Saudi Arabia](/vapt) covers web and mobile applications, APIs, networks, cloud and Microsoft 365. If you already have a long list of open findings, the [AI Vulnerability Remediation Program](/services/ai-vulnerability-remediation) helps you to close them.',
     ] },
   ],
   faqs: [
@@ -44,5 +44,5 @@ export default {
     { q: 'How often should we test?', a: 'At least once a year for important systems and after major changes. Vulnerability scans should run much more often.' },
   ],
   sources: [{ label: 'National Cybersecurity Authority (NCA)', url: 'https://nca.gov.sa' }, { label: 'SAMA Rulebook', url: 'https://rulebook.sama.gov.sa' }, { label: 'OWASP Web Security Testing Guide', url: 'https://owasp.org/www-project-web-security-testing-guide/' }],
-  related: [{ label: 'VAPT services', href: '/vapt' }, { label: 'Risk assessment', href: '/cybersecurity-services/risk-assessment' }],
+  related: [{ label: 'VAPT services in Saudi Arabia', href: '/vapt' }, { label: 'Risk assessment', href: '/cybersecurity-services/risk-assessment' }],
 };

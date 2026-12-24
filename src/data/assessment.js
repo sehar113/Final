@@ -4,13 +4,13 @@
 export const ASSESSMENT_HUB = {
   path: '/vapt',
   label: 'VAPT',
-  metaTitle: 'VAPT Services in Saudi Arabia: Vulnerability Assessment & Penetration Testing | AbSol',
+  metaTitle: 'VAPT Services in Saudi Arabia: Penetration Testing | AbSol',
   metaDescription:
-    'Vulnerability Assessment & Penetration Testing (VAPT) for web apps, networks, cloud, Microsoft 365, mobile and APIs. Risk-ranked reports, remediation and retesting.',
-  keywords: ['security assessment and testing', 'VAPT services', 'vulnerability assessment and penetration testing', 'penetration testing services Saudi Arabia', 'security testing company'],
+    'VAPT services in Saudi Arabia for web apps, mobile, APIs, networks, cloud and Microsoft 365. Manual testing, risk-ranked reports and retesting included.',
+  keywords: ['VAPT services Saudi Arabia', 'VAPT company', 'VAPT services', 'security assessment and testing', 'vulnerability assessment and penetration testing', 'penetration testing services Saudi Arabia', 'security testing company'],
   eyebrow: 'Vulnerability Assessment & Penetration Testing',
-  title: 'VAPT',
-  titleAccent: 'Services',
+  title: 'VAPT Services',
+  titleAccent: 'in Saudi Arabia',
   lead: 'Identify vulnerabilities before attackers do.',
   intro:
     'Absolute Solutions helps organizations identify, validate, prioritize, and remediate security weaknesses across applications, networks, cloud environments, and enterprise infrastructure through comprehensive Vulnerability Assessment & Penetration Testing (VAPT) services.',
@@ -97,6 +97,8 @@ export const ASSESSMENT_HUB = {
   },
   faqs: [
     { q: 'What is the difference between a vulnerability assessment and a penetration test?', a: 'A vulnerability assessment identifies and lists potential weaknesses across your systems. A penetration test goes further by safely exploiting those weaknesses to prove whether they can really be used by an attacker and what the impact would be. Together they are known as VAPT.' },
+    { q: 'Where in Saudi Arabia do you provide VAPT services?', a: 'Anywhere in the Kingdom, including Jeddah and Abha. Web, mobile, API, cloud and external network testing is done remotely. If internal systems need to be tested, we agree on how to reach them during Scope & Discovery.' },
+    { q: 'How do we choose a VAPT company in Saudi Arabia?', a: 'Ask who does the manual testing, which methodology they follow, whether retesting is included and whether the report will satisfy your auditor. We test manually in line with OWASP, PTES and NIST SP 800-115, include retesting, and write reports that support NCA ECC, SAMA CSF, ISO 27001 and PCI DSS requirements.' },
     { q: 'How long does a security assessment take?', a: 'A single web application or a small network usually takes one to two weeks from kick-off to report. Larger scopes are planned during Scope & Discovery, and retesting is scheduled once remediation is complete.' },
     { q: 'Will testing disrupt our live systems?', a: 'Testing is controlled and agreed in advance. We define testing windows and rules of engagement, avoid destructive techniques unless approved, and can test staging environments where preferred.' },
     { q: 'Which testing methodology should we choose?', a: 'Grey box testing is the most common choice because it simulates both external attackers and authenticated users. Black box suits external perimeter checks, while white box gives the deepest coverage for critical systems.' },

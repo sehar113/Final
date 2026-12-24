@@ -12,7 +12,7 @@ import { SOC_HUB as H, SOC_PAGES, SOC_STEPS } from '../../data/soc';
 import { ASSESSMENT_HUB } from '../../data/assessment';
 
 /* /soc-management: the complete SOC Management page.
-   Flow: Hero, What Is SOC Management, Why It Matters, Our SOC Services, Monitoring & Detection,
+   Flow: Hero, What Is SOC Management, SOC as a Service, Why It Matters, Our SOC Services, Monitoring & Detection,
    Operations & Incident Response, Deployment Models, Technology & Tools, Maturity Levels,
    Compliance, Industries, Why Choose Us, SOC Management Process, FAQs, Final CTA. */
 
@@ -138,6 +138,19 @@ export default function SocHub() {
           }
           paragraphs={H.whatIs.paragraphs}
           points={H.whatIs.points}
+        />
+        {/* SOC as a service in Saudi Arabia: how to compare providers */}
+        <IntroBlock
+          id="soc-as-a-service"
+          eyebrow="SOC as a service"
+          title={
+            <>
+              {H.asAService.title} <em>{H.asAService.titleAccent}</em>
+            </>
+          }
+          paragraphs={H.asAService.paragraphs}
+          points={H.asAService.points}
+          tone="light2"
         />
         {/* 3. Why SOC Management Is Important */}
         <CardGrid

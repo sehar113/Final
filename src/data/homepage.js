@@ -19,14 +19,14 @@ export const HOME_SERVICES = {
       desc: 'Vulnerability assessment and penetration testing that shows exactly where attackers could get in, ranked by risk, with clear fixes and retesting.',
       points: ['Web, mobile & API testing', 'Network & cloud testing', 'Microsoft 365 assessment', 'Reports regulators accept'],
       href: '/vapt',
-      cta: 'Explore VAPT',
+      cta: 'Explore VAPT services',
     },
     {
-      title: 'SOC Management',
+      title: 'Managed SOC',
       desc: 'A 24/7 Security Operations Center that monitors your systems, confirms real threats and responds before they become breaches.',
       points: ['24/7 monitoring', 'SIEM & XDR', 'Threat detection & response', 'Incident management'],
       href: '/soc-management',
-      cta: 'Explore SOC Management',
+      cta: 'Explore managed SOC services',
     },
   ],
 };

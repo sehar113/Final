@@ -33,7 +33,7 @@ export default {
     ] },
     { h: 'How to start well', blocks: [
       { steps: ['Choose the ten most important log sources, not all of them.', 'Write down who may isolate a computer or lock an account.', 'Agree on phone numbers for nights and weekends.', 'Test the service with a harmless simulated attack.', 'Review the first month together and adjust the rules.'] },
-      'Our [SOC management service](/soc-management) offers all three models and runs on our own platform, [Raptor Eye](/services/raptor-eye). If your analysts already have too many alerts, read about the [agentic SOC](/solutions/agentic-soc-transformation).',
+      'Our [managed SOC service in Saudi Arabia](/soc-management) offers all three models and runs on our own platform, [Raptor Eye](/services/raptor-eye). If your analysts already have too many alerts, read about the [agentic SOC](/solutions/agentic-soc-transformation).',
     ] },
   ],
   faqs: [
@@ -42,5 +42,5 @@ export default {
     { q: 'What is the difference between a SOC and MDR?', a: 'A SOC is the team and process behind security monitoring. MDR is a managed service that focuses on detecting and responding to attacks. The two often overlap.' },
   ],
   sources: [{ label: 'NIST SP 800-61, incident response recommendations', url: 'https://csrc.nist.gov/pubs/sp/800/61/r3/final' }, { label: 'National Cybersecurity Authority (NCA)', url: 'https://nca.gov.sa' }],
-  related: [{ label: 'SOC management', href: '/soc-management' }, { label: 'Raptor Eye', href: '/services/raptor-eye' }],
+  related: [{ label: 'Managed SOC services', href: '/soc-management' }, { label: 'Raptor Eye', href: '/services/raptor-eye' }],
 };

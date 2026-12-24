@@ -41,5 +41,5 @@ export default {
     { q: 'Do we need all three?', a: 'You need the abilities, not necessarily three products. Many platforms and managed services combine them.' },
   ],
   sources: [{ label: 'MITRE ATT&CK', url: 'https://attack.mitre.org' }, { label: 'NIST SP 800-92, log management', url: 'https://csrc.nist.gov/pubs/sp/800/92/final' }],
-  related: [{ label: 'Raptor Eye', href: '/services/raptor-eye' }, { label: 'SOC management', href: '/soc-management' }],
+  related: [{ label: 'Raptor Eye', href: '/services/raptor-eye' }, { label: 'Managed SOC services', href: '/soc-management' }],
 };

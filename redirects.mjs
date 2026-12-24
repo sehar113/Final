@@ -147,4 +147,10 @@ const GUIDES = [
 const AR_CATS = 'business-applications|banking-finance|healthcare|infrastructure|enterprise-solutions';
 const ARABIC = [r(`/ar/:cat(${AR_CATS})/:slug*`, '/ar')];
 
-export const REDIRECTS = [...LEGACY_SLUGS, ...COUNTRY_PAGES, ...OLD_HUBS, ...OLD_SERVICES, ...OLD_INDUSTRIES, ...INTERIM, ...MERGED, ...GUIDES, ...ARABIC];
+/* 8. Old-style homepage addresses */
+const HOMEPAGE = [
+  ...['/index.html', '/index.htm', '/index.php', '/home'].map((s) => r(s, HOME)),
+  ...['/ar/index.html', '/ar/index.htm', '/ar/index.php', '/ar/home'].map((s) => r(s, '/ar')),
+];
+
+export const REDIRECTS = [...HOMEPAGE, ...LEGACY_SLUGS, ...COUNTRY_PAGES, ...OLD_HUBS, ...OLD_SERVICES, ...OLD_INDUSTRIES, ...INTERIM, ...MERGED, ...GUIDES, ...ARABIC];

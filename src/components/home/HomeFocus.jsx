@@ -112,7 +112,7 @@ export function SocSection() {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-end">
           <div>
             <div className="reveal">
-              <Eyebrow>SOC Management</Eyebrow>
+              <Eyebrow>Managed SOC services</Eyebrow>
             </div>
             <h2 className="reveal mt-7 text-[clamp(34px,4.6vw,64px)] font-medium leading-[1.02]" style={{ '--d': '80ms' }}>
               Eyes on your environment, <span className="text-brand">24/7</span>
@@ -125,7 +125,7 @@ export function SocSection() {
             </p>
             <div className="reveal mt-6 flex flex-wrap gap-3" style={{ '--d': '200ms' }}>
               <a href={SOC_PATH} className={BTN_PRIMARY}>
-                Explore SOC Management
+                Explore managed SOC services
               </a>
               <a href="#contact" className={BTN_GREY}>
                 {CTA_LABEL}

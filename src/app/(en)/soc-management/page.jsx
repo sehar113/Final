@@ -11,7 +11,7 @@ export default function Page() {
       <JsonLd
         data={detailLd({
           path: H.path,
-          name: 'SOC Management Services',
+          name: 'Managed SOC Services',
           description: H.metaDescription,
           offers: SOC_PAGES.map((p) => p.navLabel),
           faqs: SOC_FAQS,

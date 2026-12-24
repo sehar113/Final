@@ -36,7 +36,7 @@ const INFRA = VAPT;
 const r = (source, destination) => ({ source, destination, permanent: true });
 
 /* 1. Legacy flat slugs (old ab-sol.net site) */
-const LEGACY_SLUGS = [
+const OLD_SLUGS = [
   ...['/best-inventory', '/inventory-management-system', '/document-management-system', '/dms', '/time-attendance', '/Time-Attendance', '/time-attendance-system', '/attendance-management-system', '/procurement-automation'].map((s) => r(s, HOME)),
   ...['/ai-development-outsourcing', '/maximo-outsourcing', '/ibm-solutions', '/quality-assurance-testing-services', '/visage-erp', '/case-management-system', '/legal-case-management-system', '/Software-Development', '/Web-Development', '/web-development', '/mobile-app'].map((s) => r(s, HOME)),
   r('/healthcare-services-outsourcing', HEALTH),
@@ -55,6 +55,13 @@ const LEGACY_SLUGS = [
   ...['/our-team', '/team', '/leadership', '/about/leadership'].map((s) => r(s, '/about')),
   r('/certifications', '/compliance-certificates'),
   r('/get-quote', '/contact'),
+];
+// The old site also used .html addresses, which Google still remembers (/careers.html, /contact.html).
+const CURRENT_AS_HTML = ['/about', '/contact', '/privacy-policy', '/compliance-certificates'];
+const LEGACY_SLUGS = [
+  ...OLD_SLUGS,
+  ...OLD_SLUGS.map(({ source, destination }) => r(`${source}.html`, destination)),
+  ...CURRENT_AS_HTML.map((s) => r(`${s}.html`, s)),
 ];
 
 /* 2. Retired country pages */
